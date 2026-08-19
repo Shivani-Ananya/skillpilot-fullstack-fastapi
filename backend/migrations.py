@@ -1,20 +1,15 @@
-"""
-One-shot SQL migrations for evolving the schema without Alembic.
 
-Execution order (see `main.lifespan`):
-1. `Base.metadata.create_all` creates `users` and related tables from ORM.
-2. This module runs raw SQL that is safe to repeat:
-   - Add `preferred_study_method` to `user_onboarding` if missing.
-   - If legacy table `Login_credential` exists, copy rows into `users` (provider=local).
-     Usernames are `full_name` + `_` + first 8 chars of md5(email) so duplicates like two
-     "Shivani" rows do not violate `ix_users_username`.
-   - Drop/recreate `user_onboarding` FK so `email` references `users.email` (not the legacy table).
-"""
 from sqlalchemy import text
 from sqlalchemy.engine import Engine
 
 
 def run_auth_migrations(engine: Engine) -> None:
+    # SQLite is used for the lightweight Render demo.
+    # The ORM already creates the current schema with create_all().
+    # The raw migrations below are PostgreSQL-specific.
+    if engine.dialect.name == "sqlite":
+        return
+
     with engine.begin() as conn:
         conn.execute(
             text(
