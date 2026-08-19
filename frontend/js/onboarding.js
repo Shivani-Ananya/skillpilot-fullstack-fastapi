@@ -638,7 +638,7 @@ function renderTimeGoal() {
   (async function hydrateFromServer() {
     try {
       // Fetch dynamic domains from the backend
-      const d_res = await fetch(api.url('/domains'), {
+      const d_res = await fetch(api.url('/api/domains'), {
         headers: { Authorization: `Bearer ${authToken}` },
       });
       if (d_res.ok) {
