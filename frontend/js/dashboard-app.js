@@ -684,7 +684,7 @@
     document.getElementById('greetingName').innerText = '…';
 
     try {
-      const userRes = await fetch(apiUrl('/api/user/me'), { headers });
+      const userRes = await fetch(apiUrl(cfg.paths.userMe), { headers });
       if (userRes.status === 401 || userRes.status === 403) {
         localStorage.removeItem('authToken');
         window.location.href = 'login.html';

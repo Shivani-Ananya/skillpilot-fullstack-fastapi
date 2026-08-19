@@ -21,7 +21,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/users/me', { headers });
+            const res = await fetch('/api/v1/user/me', { headers });
             if (res.status === 401 || res.status === 403) {
                 localStorage.removeItem('authToken');
                 window.location.href = 'login.html';
@@ -57,7 +57,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/dashboard/state', { headers });
+            const res = await fetch('/api/v1/dashboard/me', { headers });
             if (!res.ok) return null;
             return await res.json();
         } catch (err) {
@@ -70,7 +70,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/dashboard/state', {
+            const res = await fetch('/api/v1/dashboard/update', {
                 method: 'PATCH',
                 headers,
                 body: JSON.stringify(updates)
@@ -134,7 +134,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/today-plan', { headers });
+            const res = await fetch('/api/v1/tasks', { headers });
             if (res.status === 404) return null;
             if (!res.ok) return null;
             return await res.json();
@@ -148,7 +148,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/create-plan', {
+            const res = await fetch('/api/v1/tasks', {
                 method: 'POST',
                 headers,
                 body: JSON.stringify({ topic_id: topicId, topic_name: topicName })
@@ -165,7 +165,7 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch('/api/v1/create-task', {
+            const res = await fetch('/api/v1/tasks', {
                 method: 'POST',
                 headers,
                 body: JSON.stringify(taskData)
@@ -182,8 +182,8 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch(`/api/v1/complete-task/${taskId}`, {
-                method: 'PATCH',
+            const res = await fetch(`/api/v1/tasks/${taskId}`, {
+                method: 'PUT',
                 headers
             });
             if (!res.ok) throw new Error("Failed to complete task sync");
@@ -198,8 +198,8 @@ window.SkillPilotDashboard = {
         const headers = this.getAuthHeaders();
         if (!headers) return null;
         try {
-            const res = await fetch(`/api/v1/complete-plan/${planId}`, {
-                method: 'PATCH',
+            const res = await fetch(`/api/v1/tasks/${planId}`, {
+                method: 'PUT',
                 headers
             });
             if (!res.ok) {

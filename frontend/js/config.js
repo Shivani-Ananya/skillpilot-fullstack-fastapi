@@ -12,23 +12,27 @@
     googleFromMeta.trim();
 
   const defaultPaths = {
-    login: '/api/v1/auth/login',
-    register: '/api/v1/auth/register',
-    authGoogle: '/api/v1/auth/google',
-    onboardingMe: '/api/v1/onboarding/me',
-    userMe: '/api/v1/user/me',
-    dynamicUser: '/api/user',
-    todayTasks: '/api/tasks/today',
-    roadmapDynamic: '/api/roadmap',
-    generateTasks: '/api/tasks/generate',
-    reflections: '/api/v1/reflections',
-    resources: '/api/resources',
-    roadmapMe: '/api/v1/roadmap/me',
-    dashboardMe: '/api/v1/dashboard/me',
-    dashboardUpdate: '/api/v1/dashboard/update',
-    tasks: '/api/v1/tasks',
-    tasksSeed: '/api/v1/tasks/seed',
-  };
+        login: '/api/v1/auth/login',
+        register: '/api/v1/auth/register',
+        authGoogle: '/api/v1/auth/google',
+        onboardingMe: '/api/v1/onboarding/me',
+        userMe: '/api/v1/user/me',
+
+        domains: '/api/domains',
+        dynamicUser: '/api/user',
+        todayTasks: '/api/tasks/today',
+        roadmapDynamic: '/api/roadmap',
+        generateTasks: '/api/tasks/generate',
+        resources: '/api/resources',
+        quiz: '/api/quiz',
+
+        roadmapMe: '/api/v1/roadmap/me',
+        dashboardMe: '/api/v1/dashboard/me',
+        dashboardUpdate: '/api/v1/dashboard/update',
+        tasks: '/api/v1/tasks',
+        tasksSeed: '/api/v1/tasks/seed',
+      };
+
   const existingConfig =
     window.SkillPilotConfig && typeof window.SkillPilotConfig === 'object'
       ? window.SkillPilotConfig

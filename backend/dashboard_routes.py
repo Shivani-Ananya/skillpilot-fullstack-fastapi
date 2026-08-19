@@ -455,7 +455,7 @@ def update_task(
     
     all_completed = len(all_tasks) > 0 and all(t.status == "completed" for t in all_tasks)
     
-    from backend.db_table import StreakHistory, DashboardState
+    from db_table import StreakHistory, DashboardState
     history_row = db.query(StreakHistory).filter_by(user_email=user.email, date=task_date).first()
     if all_completed:
         if not history_row:

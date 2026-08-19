@@ -46,6 +46,7 @@ app.add_middleware(
         "http://localhost:5500",
         "http://127.0.0.1:1234",
         "http://localhost:1234",
+        "https://skillpilot-fullstack-fastapi.onrender.com",
     ],
     allow_credentials=True,
     allow_methods=["*"],
