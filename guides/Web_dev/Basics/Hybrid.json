@@ -1,0 +1,327 @@
+{
+  "domain": "web_development",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_basic_1",
+      "title": "Internet & How Websites Work",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "How the Internet Works in 5 Minutes",
+          "url": "https://www.youtube.com/watch?v=7_LPdttKXPc",
+          "duration": 6,
+          "goal": "quick understanding",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "How the Web Works (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+          "read_time": 10,
+          "goal": "deeper clarity",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Draw Client-Server Diagram",
+          "goal": "reinforce concept",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_2",
+      "title": "HTML Basics",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "HTML in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=salY_Sm6mv4",
+          "duration": 15,
+          "goal": "learn structure",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "HTML Basics (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics",
+          "read_time": 15,
+          "goal": "understand tags deeply",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build Personal Profile Page",
+          "goal": "apply HTML structure",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_3",
+      "title": "HTML Forms & Inputs",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "HTML Forms Tutorial",
+          "url": "https://www.youtube.com/watch?v=fNcJuPIZ2WE",
+          "duration": 20,
+          "goal": "learn form basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "HTML Forms Guide (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms",
+          "read_time": 20,
+          "goal": "understand validation",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build Login Form",
+          "goal": "apply forms",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_4",
+      "title": "CSS Basics",
+      "order": 4,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "CSS in 20 Minutes",
+          "url": "https://www.youtube.com/watch?v=1PnVor36_40",
+          "duration": 20,
+          "goal": "learn styling",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "CSS First Steps (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps",
+          "read_time": 20,
+          "goal": "understand concepts",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Style Profile Page",
+          "goal": "apply CSS",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_5",
+      "title": "CSS Layout (Flexbox & Grid)",
+      "order": 5,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Flexbox in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=JJSoEo8JSnc",
+          "duration": 15,
+          "goal": "learn layout",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Flexbox Guide (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox",
+          "read_time": 20,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build Navbar using Flexbox",
+          "goal": "apply layout",
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_6",
+      "title": "Responsive Design",
+      "order": 6,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Responsive Design Tutorial",
+          "url": "https://www.youtube.com/watch?v=srvUrASNj0s",
+          "duration": 15,
+          "goal": "learn responsiveness",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Responsive Design (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+          "read_time": 15,
+          "goal": "understand breakpoints",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Make Page Responsive",
+          "goal": "apply responsiveness",
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_7",
+      "title": "JavaScript Basics",
+      "order": 7,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "JavaScript in 10 Minutes",
+          "url": "https://www.youtube.com/watch?v=upDLs1sn7g4",
+          "duration": 10,
+          "goal": "quick intro",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "JavaScript First Steps (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps",
+          "read_time": 25,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build Counter App",
+          "goal": "apply JS logic",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_8",
+      "title": "DOM Manipulation",
+      "order": 8,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "DOM Basics",
+          "url": "https://www.youtube.com/watch?v=0ik6X4DJKCc",
+          "duration": 15,
+          "goal": "learn DOM",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "DOM Introduction (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction",
+          "read_time": 15,
+          "goal": "understand structure",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build To-Do List",
+          "goal": "apply DOM",
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_9",
+      "title": "Debugging & Dev Tools",
+      "order": 9,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "DevTools Tutorial",
+          "url": "https://www.youtube.com/watch?v=x4q86IjJFag",
+          "duration": 30,
+          "goal": "learn debugging",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Chrome DevTools Docs",
+          "url": "https://developer.chrome.com/docs/devtools/",
+          "read_time": 15,
+          "goal": "deepen debugging",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Fix Broken Page",
+          "goal": "practice debugging",
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Build Landing Page",
+          "url": "https://www.youtube.com/watch?v=gYzHS-n2gqU",
+          "duration": 120,
+          "goal": "see full build",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Build Website Guide (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web",
+          "read_time": 30,
+          "goal": "reference",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Build Full Portfolio Website",
+          "goal": "final application",
+          "energy_required": "high"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "domain": "cybersecurity",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "cybersecurity_bas_1",
+      "title": "Cybersecurity Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Cybersecurity Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Cybersecurity Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cybersecurity+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Cybersecurity Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of cybersecurity fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "cybersecurity fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_bas_2",
+      "title": "Networking for Security",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Networking for Security — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Networking for Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Networking+for+Security+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Networking for Security Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of networking for security",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "networking for security",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_bas_3",
+      "title": "Authentication and Access Control",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Authentication and Access Control — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Authentication and Access Control — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Authentication+and+Access+Control+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Authentication and Access Control Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of authentication and access control",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "authentication and access control",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

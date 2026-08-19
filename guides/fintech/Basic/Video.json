@@ -1,0 +1,76 @@
+{
+  "domain": "fintech",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_bas_1",
+      "title": "FinTech Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "FinTech Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=FinTech+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "FinTech Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=FinTech+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_2",
+      "title": "Digital Payments",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Digital Payments — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Digital+Payments+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "Digital Payments — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Digital+Payments+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_3",
+      "title": "Personal Finance Technology",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Personal Finance Technology — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Personal+Finance+Technology+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "Personal Finance Technology — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Personal+Finance+Technology+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

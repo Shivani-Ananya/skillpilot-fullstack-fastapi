@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_int_1",
+      "title": "AR Tracking and Anchors",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "AR Tracking and Anchors — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "AR Tracking and Anchors — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_2",
+      "title": "VR Interaction Design",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "VR Interaction Design — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "VR Interaction Design — Further Reading",
+          "url": "https://developer.apple.com/augmented-reality/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_3",
+      "title": "XR User Interfaces",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "XR User Interfaces — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "XR User Interfaces — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

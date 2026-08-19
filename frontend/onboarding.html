@@ -1,0 +1,36 @@
+<!-- Onboarding wizard: step UI and fields are driven by js/onboarding.js -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>SkillPilot — Set up your learning path</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/onboarding.css">
+</head>
+<body>
+  <div class="doodles-bg" id="doodlesContainer"></div>
+
+  <div class="app">
+    <p class="onboarding-welcome" id="onboardingWelcome" aria-live="polite"></p>
+    <div class="steps-header">
+      <div class="step-progress-row" id="topStepsContainer"></div>
+    </div>
+
+    <div class="main-card">
+      <div class="step-title-area">
+        <div class="step-title" id="stepMainTitle">Choose your focus</div>
+        <div class="step-sub" id="stepSubText">Choose specialization (16 domains)</div>
+      </div>
+      <div class="step-content" id="stepContent"></div>
+      <div class="nav-buttons">
+        <button class="back-btn" id="backBtn">← Back</button>
+        <button class="next-btn" id="nextBtn">Continue →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/onboarding.js" defer></script>
+</body>
+</html>

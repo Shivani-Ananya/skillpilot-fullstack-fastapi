@@ -1,0 +1,18 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.git/
+.vscode/
+.cursor/
+.agents/
+.stfolder/
+
+"@ | Set-Content .gitignore
+
+Add-Content .gitignore "`nbackend/client_secret_*.json"
+backend/client_secret_*.json

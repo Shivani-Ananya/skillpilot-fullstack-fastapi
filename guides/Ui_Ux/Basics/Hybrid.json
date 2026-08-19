@@ -1,0 +1,255 @@
+{
+  "domain": "ui_ux",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_basic_1",
+      "title": "UI vs UX",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "UI vs UX Explained",
+          "url": "https://www.youtube.com/watch?v=3Y7KU3bXn1E",
+          "duration": 10,
+          "difficulty": 1,
+          "goal": "understand difference",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Difference Between UI and UX",
+          "url": "https://careerfoundry.com/en/blog/ux-design/the-difference-between-ux-and-ui-design/",
+          "read_time": 12,
+          "difficulty": 1,
+          "goal": "reinforce understanding",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Analyze an App",
+          "goal": "identify UI vs UX",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "list UI elements",
+            "analyze UX flow"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Concept Check",
+          "goal": "validate understanding",
+          "success_criteria": [
+            "clear distinction between UI and UX",
+            "correct examples provided"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_2",
+      "title": "Design Thinking",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Design Thinking Explained",
+          "url": "https://www.youtube.com/watch?v=_r0VX-aU_T8",
+          "duration": 12,
+          "difficulty": 1,
+          "goal": "learn process",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Design Thinking Guide",
+          "url": "https://www.interaction-design.org/literature/topics/design-thinking",
+          "read_time": 12,
+          "difficulty": 1,
+          "goal": "deep understanding",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Solve a UX Problem",
+          "goal": "apply design thinking",
+          "difficulty": 1,
+          "energy_required": "medium",
+          "requirements": [
+            "define user problem",
+            "propose solution"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Process Validation",
+          "goal": "check thinking flow",
+          "success_criteria": [
+            "clear problem definition",
+            "logical solution steps"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_3",
+      "title": "User Research",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "User Research Basics",
+          "url": "https://www.youtube.com/watch?v=u44pBnAn7cM",
+          "duration": 15,
+          "difficulty": 1,
+          "goal": "understand research",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "User Research Methods",
+          "url": "https://www.interaction-design.org/literature/article/user-research-methods",
+          "read_time": 15,
+          "difficulty": 1,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Create Persona",
+          "goal": "apply research",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "define user goals",
+            "identify pain points"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Persona Review",
+          "goal": "validate research",
+          "success_criteria": [
+            "realistic persona",
+            "clear user needs"
+          ]
+        }
+      ]
+    },
+
+    {
+      "subtopic_id": "uiux_basic_4",
+      "title": "Information Architecture",
+      "order": 4,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "User Flow Basics",
+          "url": "https://www.youtube.com/watch?v=3q3FV65ZrUs",
+          "duration": 18,
+          "difficulty": 1,
+          "goal": "learn structure",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "User Flow Guide",
+          "url": "https://careerfoundry.com/en/blog/ux-design/user-flow/",
+          "read_time": 12,
+          "difficulty": 1,
+          "goal": "deep understanding",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Design User Flow",
+          "goal": "structure app flow",
+          "difficulty": 1,
+          "energy_required": "medium",
+          "requirements": [
+            "map steps",
+            "design flow diagram"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Flow Review",
+          "goal": "validate navigation",
+          "success_criteria": [
+            "logical flow",
+            "no dead ends"
+          ]
+        }
+      ]
+    },
+
+    {
+      "subtopic_id": "uiux_basic_5",
+      "title": "Wireframing",
+      "order": 5,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Wireframing Basics",
+          "url": "https://www.youtube.com/watch?v=qpH7-KFWZRI",
+          "duration": 15,
+          "difficulty": 1,
+          "goal": "learn layout design",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Wireframing Guide",
+          "url": "https://www.interaction-design.org/literature/topics/wireframing",
+          "read_time": 10,
+          "difficulty": 1,
+          "goal": "reinforce concepts",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Create Wireframe",
+          "goal": "design structure",
+          "difficulty": 1,
+          "energy_required": "medium",
+          "requirements": [
+            "focus on layout",
+            "avoid visual styling"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Wireframe Review",
+          "goal": "check structure",
+          "success_criteria": [
+            "clear layout",
+            "logical placement"
+          ]
+        }
+      ]
+    }
+
+  ]
+}

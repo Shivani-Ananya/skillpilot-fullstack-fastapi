@@ -1,0 +1,106 @@
+{
+  "domain": "ml",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "ml_int_1",
+      "title": "Feature Engineering",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Feature Engineering — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Feature Engineering — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Feature+Engineering+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Feature Engineering Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of feature engineering",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "feature engineering",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_int_2",
+      "title": "Model Evaluation and Selection",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Model Evaluation and Selection — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Model Evaluation and Selection — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Model+Evaluation+and+Selection+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Model Evaluation and Selection Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of model evaluation and selection",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "model evaluation and selection",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_int_3",
+      "title": "Ensemble Learning",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Ensemble Learning — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Ensemble Learning — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Ensemble+Learning+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Ensemble Learning Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of ensemble learning",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "ensemble learning",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

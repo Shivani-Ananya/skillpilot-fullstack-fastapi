@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_adv_1",
+      "title": "Advanced Game Architecture",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Advanced Game Architecture — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Advanced Game Architecture — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_2",
+      "title": "Multiplayer Networking",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Multiplayer Networking — Reference Guide",
+          "url": "https://docs.godotengine.org/en/stable/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Multiplayer Networking — Further Reading",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_3",
+      "title": "Game Optimization",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Game Optimization — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Game Optimization — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

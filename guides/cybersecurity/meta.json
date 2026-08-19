@@ -1,0 +1,12 @@
+{
+  "id": "cybersecurity",
+  "name": "Cybersecurity",
+  "desc": "Network security, ethical hacking, cryptography",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83d\udd12"
+}

@@ -1,0 +1,127 @@
+{
+  "domain": "ar_vr",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_adv_1",
+      "title": "Spatial Computing",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Spatial Computing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Spatial+Computing+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of spatial computing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Spatial Computing — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to spatial computing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Spatial Computing Mini Project",
+          "goal": "apply spatial computing through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of spatial computing",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_2",
+      "title": "Advanced XR Development",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Advanced XR Development — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Advanced+XR+Development+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of advanced xr development",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Advanced XR Development — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to advanced xr development",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Advanced XR Development Mini Project",
+          "goal": "apply advanced xr development through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of advanced xr development",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_3",
+      "title": "XR Performance Optimization",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "XR Performance Optimization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=XR+Performance+Optimization+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of xr performance optimization",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "XR Performance Optimization — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to xr performance optimization",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "XR Performance Optimization Mini Project",
+          "goal": "apply xr performance optimization through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of xr performance optimization",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

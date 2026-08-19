@@ -1,0 +1,82 @@
+{
+  "domain": "robotics",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_int_1",
+      "title": "Robot Kinematics",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Robot Kinematics Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of robot kinematics.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of robot kinematics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "robot kinematics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_2",
+      "title": "Computer Vision for Robots",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Computer Vision for Robots Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of computer vision for robots.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of computer vision for robots",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "computer vision for robots",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_3",
+      "title": "ROS Fundamentals",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "ROS Fundamentals Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of ros fundamentals.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of ros fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ros fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

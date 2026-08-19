@@ -1,0 +1,82 @@
+{
+  "domain": "game_development",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_bas_1",
+      "title": "Game Development Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Game Development Fundamentals Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of game development fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of game development fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "game development fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_2",
+      "title": "Game Design and Game Loops",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Game Design and Game Loops Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of game design and game loops.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of game design and game loops",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "game design and game loops",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_3",
+      "title": "Unity Basics",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Unity Basics Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of unity basics.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of unity basics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "unity basics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

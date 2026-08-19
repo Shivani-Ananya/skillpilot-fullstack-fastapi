@@ -1,0 +1,237 @@
+{
+  "domain": "ui_ux",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_basic_1",
+      "title": "Introduction to UI vs UX",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "What is UX Design?",
+          "url": "https://www.interaction-design.org/literature/topics/ux-design",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_2",
+          "title": "Difference Between UI and UX",
+          "url": "https://careerfoundry.com/en/blog/ux-design/the-difference-between-ux-and-ui-design/",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_2",
+      "title": "Design Thinking Process",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "What is Design Thinking?",
+          "url": "https://www.interaction-design.org/literature/topics/design-thinking",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Design Thinking Process Explained",
+          "url": "https://www.ideou.com/blogs/inspiration/what-is-design-thinking",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_3",
+      "title": "User Research Basics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_5",
+          "title": "User Research Methods",
+          "url": "https://www.interaction-design.org/literature/article/user-research-methods",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "How to Create User Personas",
+          "url": "https://www.usability.gov/how-to-and-tools/methods/personas.html",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_4",
+      "title": "Information Architecture",
+      "order": 4,
+      "articles": [
+        {
+          "id": "art_7",
+          "title": "Information Architecture Basics",
+          "url": "https://www.interaction-design.org/literature/topics/information-architecture",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_8",
+          "title": "User Flow Guide",
+          "url": "https://careerfoundry.com/en/blog/ux-design/user-flow/",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_5",
+      "title": "Wireframing",
+      "order": 5,
+      "articles": [
+        {
+          "id": "art_9",
+          "title": "What is Wireframing?",
+          "url": "https://www.interaction-design.org/literature/topics/wireframing",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_10",
+          "title": "Low vs High Fidelity Wireframes",
+          "url": "https://careerfoundry.com/en/blog/ux-design/low-fidelity-vs-high-fidelity-wireframes/",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_6",
+      "title": "UI Design Basics",
+      "order": 6,
+      "articles": [
+        {
+          "id": "art_11",
+          "title": "Color Theory in UI Design",
+          "url": "https://www.interaction-design.org/literature/topics/color-theory",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_12",
+          "title": "Typography in UI Design",
+          "url": "https://www.interaction-design.org/literature/topics/typography",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_7",
+      "title": "Figma Basics",
+      "order": 7,
+      "articles": [
+        {
+          "id": "art_13",
+          "title": "Figma Beginner Guide",
+          "url": "https://help.figma.com/hc/en-us/articles/360040314193",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_14",
+          "title": "Figma Components Guide",
+          "url": "https://help.figma.com/hc/en-us/articles/360038662654",
+          "read_time": 12,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_8",
+      "title": "Prototyping",
+      "order": 8,
+      "articles": [
+        {
+          "id": "art_15",
+          "title": "What is Prototyping?",
+          "url": "https://www.interaction-design.org/literature/topics/prototyping",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_16",
+          "title": "Interactive Prototypes Guide",
+          "url": "https://careerfoundry.com/en/blog/ux-design/prototyping/",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_9",
+      "title": "Usability Principles",
+      "order": 9,
+      "articles": [
+        {
+          "id": "art_17",
+          "title": "Usability Heuristics",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_18",
+          "title": "What Makes Good UX",
+          "url": "https://careerfoundry.com/en/blog/ux-design/what-is-good-ux/",
+          "read_time": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "articles": [
+        {
+          "id": "art_19",
+          "title": "UX Case Study Guide",
+          "url": "https://careerfoundry.com/en/blog/ux-design/ux-case-study/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_20",
+          "title": "Beginner UX Project Ideas",
+          "url": "https://www.interaction-design.org/literature/article/ux-design-project-ideas",
+          "read_time": 12,
+          "difficulty": 2,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

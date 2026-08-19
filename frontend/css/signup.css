@@ -1,0 +1,326 @@
+/* signup.css – Dusty Blue Palette */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-offwhite: #FFFDFA;
+  --text-dark: #1F3B4C;          /* deep dusty navy for body text */
+  --accent-main: #6C8DAA;        /* dusty blue main – accent/highlight */
+  --accent-muted: #5B7C99;       /* muted dusty blue */
+  --border-light: #C2D5E6;       /* light dusty blue for borders/dots */
+  --logo-bg: #4A6E87;            /* logo background */
+  --footer-text: #8FABB8;        /* footer text */
+  --success-green: #2b7a4b;
+  --error-red: #c73a3a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-offwhite);
+  color: var(--text-dark);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Doodles background */
+.doodles-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.doodle {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes floatDoodle {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.doodle.float {
+  animation: floatDoodle 12s infinite ease-in-out;
+}
+
+/* Main container */
+.app-container {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Glass card */
+.glass-card {
+  background: rgba(255, 253, 250, 0.96);
+  backdrop-filter: blur(12px);
+  border-radius: 2rem;
+  border: 1px solid rgba(31, 59, 76, 0.15);
+  box-shadow: 0 15px 30px -12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.profile-card {
+  max-width: 520px;
+  width: 100%;
+  padding: 2rem 2rem 2.5rem;
+}
+
+/* Brand header */
+.brand-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: 1.75rem;
+  letter-spacing: -0.3px;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.brand-subtitle {
+  color: var(--accent-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Form inputs */
+.input-group {
+  margin-bottom: 1.25rem;
+}
+
+.input-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  border: 1.5px solid var(--border-light);
+  background: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--accent-main);
+  box-shadow: 0 0 0 3px rgba(108, 141, 170, 0.2);
+}
+
+.input-field.error {
+  border-color: var(--error-red);
+  background-color: #fff8f8;
+}
+
+.error-message {
+  font-size: 0.7rem;
+  color: var(--error-red);
+  margin-top: 0.35rem;
+  display: block;
+}
+
+/* Password strength */
+.password-strength {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.strength-bar {
+  height: 4px;
+  flex: 1;
+  background: var(--border-light);
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.strength-bar.active {
+  background: var(--accent-main);
+}
+
+.strength-text {
+  font-size: 0.65rem;
+  color: var(--accent-muted);
+}
+
+/* Primary button – dusty blue */
+.btn-primary {
+  background: var(--accent-main);
+  color: white;
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 1rem;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: 'Inter', sans-serif;
+  margin-top: 0.25rem;
+}
+
+.btn-primary:hover {
+  background: var(--accent-muted);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(108, 141, 170, 0.25);
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0;
+  color: var(--accent-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.divider::before {
+  margin-right: 1rem;
+}
+
+.divider::after {
+  margin-left: 1rem;
+}
+
+/* Social buttons (Google only) */
+.social-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-buttons--single .social-btn {
+  width: 100%;
+  flex: none;
+}
+
+.social-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  border: 1.5px solid var(--border-light);
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+}
+
+.social-btn:hover {
+  border-color: var(--accent-main);
+  background: rgba(108, 141, 170, 0.05);
+  transform: translateY(-1px);
+  color: var(--accent-main);
+}
+
+.google-sign-in-wrap {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.google-sign-in-mount {
+  margin-bottom: 0.75rem;
+  min-height: 44px;
+}
+
+.google-oauth-hint {
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--footer-text);
+  text-align: center;
+  margin: 0 0 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.google-oauth-hint code {
+  font-size: 0.68rem;
+  background: rgba(194, 213, 230, 0.45);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  color: var(--accent-muted);
+}
+
+.social-btn.google-sign-in-pending {
+  opacity: 0.92;
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--footer-text);
+}
+
+.login-link a {
+  color: var(--accent-main);
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-link a:hover {
+  color: var(--accent-muted);
+  text-decoration: underline;
+}
+
+/* Animation */
+.fade-in {
+  animation: slideFade 0.3s ease;
+}
+
+@keyframes slideFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 560px) {
+  .profile-card {
+    padding: 1.5rem;
+  }
+}

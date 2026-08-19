@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_int_1",
+      "title": "Timers Interrupts and PWM",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Timers Interrupts and PWM — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Timers Interrupts and PWM — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_2",
+      "title": "UART SPI and I2C",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "UART SPI and I2C — Reference Guide",
+          "url": "https://www.freertos.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "UART SPI and I2C — Further Reading",
+          "url": "https://www.kernel.org/doc/html/latest/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_3",
+      "title": "RTOS Fundamentals",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "RTOS Fundamentals — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "RTOS Fundamentals — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

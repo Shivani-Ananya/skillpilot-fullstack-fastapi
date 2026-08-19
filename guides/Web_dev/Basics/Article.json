@@ -1,0 +1,237 @@
+{
+  "domain": "web_development",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_basic_1",
+      "title": "Internet & How Websites Work",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "How the Web Works",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_2",
+          "title": "What Happens When You Type a URL",
+          "url": "https://www.freecodecamp.org/news/what-happens-when-you-type-a-url-into-your-browser/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_2",
+      "title": "HTML Basics",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "HTML Basics (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Introduction to HTML",
+          "url": "https://www.freecodecamp.org/news/html-basics-beginners-guide/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_3",
+      "title": "HTML Forms & Inputs",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_5",
+          "title": "HTML Forms Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "HTML Input Types Explained",
+          "url": "https://www.w3schools.com/html/html_form_input_types.asp",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_4",
+      "title": "CSS Basics",
+      "order": 4,
+      "articles": [
+        {
+          "id": "art_7",
+          "title": "CSS First Steps (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_8",
+          "title": "CSS Box Model Explained",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model",
+          "read_time": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_5",
+      "title": "CSS Layout (Flexbox & Grid)",
+      "order": 5,
+      "articles": [
+        {
+          "id": "art_9",
+          "title": "Flexbox Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_10",
+          "title": "CSS Grid Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_6",
+      "title": "Responsive Design",
+      "order": 6,
+      "articles": [
+        {
+          "id": "art_11",
+          "title": "Responsive Design Basics",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_12",
+          "title": "Media Queries Guide",
+          "url": "https://www.freecodecamp.org/news/css-media-queries-breakpoints-media-types-standard-resolutions-and-more/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_7",
+      "title": "JavaScript Basics",
+      "order": 7,
+      "articles": [
+        {
+          "id": "art_13",
+          "title": "JavaScript First Steps (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_14",
+          "title": "JavaScript Basics Guide",
+          "url": "https://www.freecodecamp.org/news/javascript-basics/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_8",
+      "title": "DOM Manipulation",
+      "order": 8,
+      "articles": [
+        {
+          "id": "art_15",
+          "title": "DOM Introduction (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_16",
+          "title": "JavaScript DOM Manipulation Guide",
+          "url": "https://www.freecodecamp.org/news/dom-manipulation-in-javascript/",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_9",
+      "title": "Debugging & Dev Tools",
+      "order": 9,
+      "articles": [
+        {
+          "id": "art_17",
+          "title": "Chrome DevTools Guide",
+          "url": "https://developer.chrome.com/docs/devtools/",
+          "read_time": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_18",
+          "title": "Debugging JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/JavaScript",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "articles": [
+        {
+          "id": "art_19",
+          "title": "Build Your First Website Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_20",
+          "title": "Beginner Web Project Ideas",
+          "url": "https://www.freecodecamp.org/news/web-development-projects-for-beginners/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "domain": "fintech",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_adv_1",
+      "title": "Algorithmic Trading",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Algorithmic Trading — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Algorithmic+Trading+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Algorithmic Trading — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Algorithmic+Trading+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_2",
+      "title": "Risk Analytics",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Risk Analytics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Risk+Analytics+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Risk Analytics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Risk+Analytics+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_3",
+      "title": "RegTech and Financial Security",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "RegTech and Financial Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=RegTech+and+Financial+Security+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "RegTech and Financial Security — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=RegTech+and+Financial+Security+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

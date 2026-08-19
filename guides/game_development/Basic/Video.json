@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_bas_1",
+      "title": "Game Development Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Game Development Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+Development+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "Game Development Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Game+Development+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_2",
+      "title": "Game Design and Game Loops",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Game Design and Game Loops — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+Design+and+Game+Loops+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "Game Design and Game Loops — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Game+Design+and+Game+Loops+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_3",
+      "title": "Unity Basics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Unity Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Unity+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "Unity Basics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Unity+Basics+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

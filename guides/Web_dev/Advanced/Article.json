@@ -1,0 +1,237 @@
+{
+  "domain": "web_development",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_adv_1",
+      "title": "Advanced JavaScript (Execution & Event Loop)",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "JavaScript Event Loop",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_2",
+          "title": "Understanding Execution Context",
+          "url": "https://www.freecodecamp.org/news/javascript-execution-context/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_2",
+      "title": "JavaScript Design Patterns",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "JavaScript Design Patterns Guide",
+          "url": "https://www.patterns.dev/posts/classic-design-patterns/",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Module and Observer Patterns",
+          "url": "https://www.freecodecamp.org/news/javascript-design-patterns-explained/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_3",
+      "title": "Frontend Architecture",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_5",
+          "title": "Frontend Architecture Guide",
+          "url": "https://martinfowler.com/architecture/",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Scaling Frontend Applications",
+          "url": "https://www.freecodecamp.org/news/scaling-your-frontend/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_4",
+      "title": "Advanced React (Performance)",
+      "order": 4,
+      "articles": [
+        {
+          "id": "art_7",
+          "title": "Optimizing React Performance",
+          "url": "https://react.dev/learn/render-and-commit",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_8",
+          "title": "React Performance Patterns",
+          "url": "https://www.freecodecamp.org/news/react-performance-optimization-techniques/",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_5",
+      "title": "Advanced State Management",
+      "order": 5,
+      "articles": [
+        {
+          "id": "art_9",
+          "title": "Redux Fundamentals",
+          "url": "https://redux.js.org/introduction/getting-started",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_10",
+          "title": "State Management Patterns",
+          "url": "https://www.freecodecamp.org/news/state-management-in-react/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_6",
+      "title": "System Design (Frontend)",
+      "order": 6,
+      "articles": [
+        {
+          "id": "art_11",
+          "title": "Frontend System Design Basics",
+          "url": "https://www.freecodecamp.org/news/system-design-for-front-end-developers/",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_12",
+          "title": "Scalable Web Architecture",
+          "url": "https://martinfowler.com/articles/web-architecture.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_7",
+      "title": "Web Security",
+      "order": 7,
+      "articles": [
+        {
+          "id": "art_13",
+          "title": "Web Security Basics",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_14",
+          "title": "XSS & CSRF Explained",
+          "url": "https://owasp.org/www-community/attacks/xss/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_8",
+      "title": "Frontend Testing",
+      "order": 8,
+      "articles": [
+        {
+          "id": "art_15",
+          "title": "Testing JavaScript Applications",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_16",
+          "title": "Frontend Testing Guide",
+          "url": "https://www.freecodecamp.org/news/front-end-testing/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_9",
+      "title": "CI/CD & Deployment",
+      "order": 9,
+      "articles": [
+        {
+          "id": "art_17",
+          "title": "CI/CD Explained",
+          "url": "https://www.freecodecamp.org/news/ci-cd-pipeline/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_18",
+          "title": "Deployment Strategies",
+          "url": "https://martinfowler.com/articles/continuousIntegration.html",
+          "read_time": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_10",
+      "title": "Production-Level Project",
+      "order": 10,
+      "articles": [
+        {
+          "id": "art_19",
+          "title": "Building Scalable Web Apps",
+          "url": "https://www.freecodecamp.org/news/how-to-build-scalable-web-apps/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "art_20",
+          "title": "System Design Case Studies",
+          "url": "https://martinfowler.com/articles/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    }
+  ]
+}

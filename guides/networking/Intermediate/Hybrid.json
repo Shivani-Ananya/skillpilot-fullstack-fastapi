@@ -1,0 +1,127 @@
+{
+  "domain": "networking",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_int_1",
+      "title": "Routing and Switching",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Routing and Switching — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Routing+and+Switching+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of routing and switching",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Routing and Switching — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to routing and switching",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Routing and Switching Mini Project",
+          "goal": "apply routing and switching through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of routing and switching",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_2",
+      "title": "DNS DHCP and NAT",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "DNS DHCP and NAT — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=DNS+DHCP+and+NAT+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of dns dhcp and nat",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "DNS DHCP and NAT — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to dns dhcp and nat",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "DNS DHCP and NAT Mini Project",
+          "goal": "apply dns dhcp and nat through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of dns dhcp and nat",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_3",
+      "title": "Network Security Fundamentals",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Network Security Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Network+Security+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of network security fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Network Security Fundamentals — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to network security fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Network Security Fundamentals Mini Project",
+          "goal": "apply network security fundamentals through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of network security fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

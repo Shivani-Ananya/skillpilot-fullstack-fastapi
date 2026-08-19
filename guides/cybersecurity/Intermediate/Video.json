@@ -1,0 +1,106 @@
+{
+  "domain": "cybersecurity",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "cybersecurity_int_1",
+      "title": "Web Application Security",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Web Application Security — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Web Application Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Web+Application+Security+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Web Application Security Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of web application security",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "web application security",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_int_2",
+      "title": "Cryptography Fundamentals",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Cryptography Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Cryptography Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cryptography+Fundamentals+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Cryptography Fundamentals Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of cryptography fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "cryptography fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_int_3",
+      "title": "Security Monitoring",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Security Monitoring — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Security Monitoring — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Security+Monitoring+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Security Monitoring Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of security monitoring",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "security monitoring",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

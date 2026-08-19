@@ -1,0 +1,12 @@
+{
+  "id": "networking",
+  "name": "Networking",
+  "desc": "Routing, switching, network protocols, CCNA",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83c\udf0d"
+}

@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>SkillPilot · Profile Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #FFFDFA;
+      font-family: 'Inter', sans-serif;
+      color: #1F3B4C;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ----- DOODLES BACKGROUND (same as dashboard) ----- */
+    .doodles-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .doodle {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+    }
+    @keyframes floatDoodle {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-12px) rotate(3deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    .doodle.float {
+      animation: floatDoodle 12s infinite ease-in-out;
+    }
+
+    /* ----- APP WRAPPER (sidebar + main) ----- */
+    .app-wrapper {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* ========= SIDEBAR (identical to dashboard) ========= */
+    .sidebar {
+      width: 80px;
+      background: rgba(255, 253, 250, 0.88);
+      backdrop-filter: blur(14px);
+      border-right: 1px solid #C2D5E6;
+      transition: width 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      overflow-x: hidden;
+      white-space: nowrap;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      z-index: 30;
+      height: 100vh;
+      position: sticky;
+      top: 0;
+      padding: 1rem 0 1rem 0;
+      box-shadow: 4px 0 18px rgba(108,141,170,0.08);
+    }
+    .sidebar:hover {
+      width: 250px;
+      background: rgba(255, 253, 250, 0.96);
+    }
+
+    .sidebar-logo {
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin-top: 12px;
+            margin-bottom: 0;
+            height: 120px;
+            min-height: 120px;
+            overflow: visible;
+        }
+
+        .logo-collapsed,
+        .logo-expanded {
+            position: absolute;
+            object-fit: contain;
+            transition:
+                opacity 0.5s ease,
+                transform 0.5s ease;
+        }
+
+        .logo-collapsed {
+            width: 90px;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .logo-expanded {
+            width: 190px;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-collapsed {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-expanded {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+    .sidebar-nav {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.7rem 1.4rem;
+      border-radius: 2.5rem;
+      color: #1F3B4C;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      opacity: 0.8;
+      width: 100%;
+      margin: 0.2rem 0;
+      position: relative;
+    }
+    .sidebar:hover .nav-item {
+      justify-content: flex-start;
+    }
+    .nav-item .nav-icon {
+      font-size: 1.2rem;
+      min-width: 28px;
+      text-align: center;
+    }
+    .nav-item:hover .nav-icon {
+      transform: scale(1.1);
+      color: #6C8DAA;
+    }
+    .nav-item .nav-label {
+      font-size: 0.9rem;
+      opacity: 0;
+      transform: translateX(-8px);
+      transition: opacity 0.25s ease, transform 0.2s ease;
+    }
+    .sidebar:hover .nav-label {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .nav-item.active {
+      background: #6C8DAA;
+      color: white;
+      opacity: 1;
+      box-shadow: 0 8px 18px rgba(108,141,170,0.3);
+    }
+    .nav-item.active::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      width: 4px;
+      height: 60%;
+      background: #FFFFFF;
+      border-radius: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      box-shadow: 0 0 8px rgba(255,255,255,0.6);
+    }
+
+    /* ----- MAIN CONTENT (same card styling as dashboard) ----- */
+    .main-dashboard {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 2rem 2rem 2rem 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .depth-card {
+      background: rgba(255, 253, 250, 0.92);
+      backdrop-filter: blur(8px);
+      border-radius: 1.8rem;
+      border: 1px solid #C2D5E6;
+      padding: 1.5rem;
+      transition: all 0.25s ease;
+    }
+    .depth-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 30px -14px rgba(108,141,170,0.2);
+    }
+
+    .profile-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .avatar-area {
+      position: relative;
+      display: inline-block;
+    }
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #6C8DAA;
+      background: #E9EFF4;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+    .change-photo-btn {
+      position: absolute;
+      bottom: 5px;
+      right: 5px;
+      background: #6C8DAA;
+      border: none;
+      border-radius: 40px;
+      padding: 5px 10px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      backdrop-filter: blur(2px);
+      transition: 0.2s;
+    }
+    .change-photo-btn:hover {
+      background: #4A6E87;
+    }
+
+    .info-fields {
+      flex: 1;
+    }
+    .info-row {
+      margin-bottom: 1rem;
+    }
+    .info-label {
+      font-weight: 600;
+      color: #5B7C99;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .info-value {
+      font-size: 1.2rem;
+      font-weight: 500;
+      word-break: break-word;
+    }
+    .inline-input {
+      background: transparent;
+      border: 1px solid #6C8DAA;
+      border-radius: 0.7rem;
+      padding: 0.5rem 0.8rem;
+      font-size: 1rem;
+      width: 100%;
+      color: #1F3B4C;
+      font-family: inherit;
+    }
+    .edit-actions {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.8rem;
+    }
+    .btn-action {
+      background: #F0F4F9;
+      border: none;
+      padding: 0.6rem 1rem;
+      border-radius: 2.5rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-primary {
+      background: #6C8DAA;
+      color: white;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #6C8DAA;
+      color: #6C8DAA;
+    }
+    .danger-btn {
+      border-color: #c17a6e;
+      color: #c17a6e;
+      background: transparent;
+      border: 1.5px solid #c17a6e;
+    }
+    .danger-btn:hover {
+      background: #c17a6e;
+      color: white;
+    }
+
+    /* Grid for preference cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 24px;
+    }
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider-round {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #C2D5E6;
+      border-radius: 34px;
+    }
+    .slider-round:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      border-radius: 50%;
+      transition: .4s;
+    }
+    input:checked + .slider-round {
+      background-color: #6C8DAA;
+    }
+    input:checked + .slider-round:before {
+      transform: translateX(24px);
+    }
+
+    .range-slider {
+      width: 100%;
+      margin: 0.5rem 0;
+      accent-color: #6C8DAA;
+    }
+    .pref-item {
+      margin: 1rem 0;
+    }
+
+    .notif-ctrl-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #C2D5E6;
+    }
+    .notif-ctrl-item:last-child {
+      border-bottom: none;
+    }
+    .notif-text small {
+      color: #5B7C99;
+      font-size: 0.7rem;
+      display: block;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid #C2D5E6;
+    }
+    .accordion-header {
+      background: none;
+      border: none;
+      width: 100%;
+      text-align: left;
+      padding: 1rem 0;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      justify-content: space-between;
+      cursor: pointer;
+      color: #1F3B4C;
+      font-family: 'Inter', sans-serif;
+    }
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0;
+    }
+    .accordion-content.show {
+      max-height: 320px;
+      padding-bottom: 1rem;
+    }
+
+    .danger-zone {
+      margin-top: 1rem;
+      border-top: 2px dashed #C2D5E6;
+      padding-top: 1rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .danger-btn-soft {
+      background: none;
+      border: none;
+      color: #c17a6e;
+      font-weight: 500;
+      cursor: pointer;
+      opacity: 0.6;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+    .danger-btn-soft:hover {
+      opacity: 1;
+      color: #cc5f4a;
+      text-decoration: underline;
+    }
+
+    select, input[type="number"] {
+      background: transparent;
+      border: 1px solid #C2D5E6;
+      border-radius: 2rem;
+      padding: 0.3rem 1rem;
+      color: #1F3B4C;
+      font-family: inherit;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #8FABB8;
+    }
+
+    /* remove any extra spacing at top */
+    .main-dashboard > *:first-child {
+      margin-top: 0;
+    }
+    h2, h3 {
+      font-family: 'Inter', sans-serif;
+    }
+    h2 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      background: linear-gradient(120deg, #1F3B4C, #6C8DAA);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+    hr {
+      border-color: #C2D5E6;
+      margin: 0.5rem 0;
+    }
+    /* small badge style */
+    .badge-glow {
+      background: rgba(108,141,170,0.12);
+      backdrop-filter: blur(4px);
+      border-radius: 60px;
+      padding: 0.2rem 1rem;
+      font-weight: 600;
+      font-size: 0.7rem;
+      border: 0.5px solid rgba(108,141,170,0.4);
+      display: inline-block;
+    }
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 9999;
+    }
+    .toast {
+      background: #1F3B4C;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      font-size: 0.9rem;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .toast.error {
+      background: #c17a6e;
+    }
+  </style>
+</head>
+<body>
+<div id="toastContainer" class="toast-container"></div>
+<div class="doodles-bg" id="doodlesContainer"></div>
+<div class="app-wrapper">
+  <!-- SIDEBAR: identical to dashboard -->
+  <div class="sidebar">
+    <div class="sidebar-logo">
+      <img src="Logo-2.png" alt="SkillPilot Icon" class="logo-collapsed">
+      <img src="Logo-1.png" alt="SkillPilot Logo" class="logo-expanded">
+  </div>
+    <div class="sidebar-nav">
+      <div class="nav-item " onclick="window.location.href='dashboard.html'"><span class="nav-icon"><i class="fas fa-tachometer-alt"></i></span><span class="nav-label">Dashboard</span></div>
+      <div class="nav-item" onclick="window.location.href='planner.html'"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-label">Planner</span></div>
+      <div class="nav-item" onclick="window.location.href='roadmap.html'"><span class="nav-icon"><i class="fas fa-map"></i></span><span class="nav-label">Roadmap</span></div>
+      <div class="nav-item" onclick="window.location.href='reports.html'"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-label">Reports</span></div>
+      <div class="nav-item active" onclick="window.location.href='profile.html'"><span class="nav-icon"><i class="fas fa-user-circle"></i></span><span class="nav-label">Profile</span></div>
+    </div>
+  </div>
+
+  <div class="main-dashboard">
+    <!-- header / title -->
+    <div style="margin-bottom: 1.5rem;">
+      <h2><i class="fas fa-user-astronaut"></i> Profile Studio</h2>
+    </div>
+
+    <!-- 1. Account Info Card -->
+    <div class="depth-card" style="margin-bottom: 1.8rem;">
+      <div class="profile-flex">
+        <div class="avatar-area">
+          <img id="profileImg" class="avatar" src="https://ui-avatars.com/api/?background=4A6E87&color=fff&name=Alex+J" alt="profile">
+          <button id="changePhotoBtn" class="change-photo-btn" aria-label="Change photo"><i class="fas fa-camera"></i></button>
+          <input type="file" id="photoUpload" accept="image/*" style="display: none;">
+        </div>
+        <div class="info-fields" id="accountInfoContainer">
+          <div class="info-row">
+            <div class="info-label"><i class="fas fa-user"></i> FULL NAME</div>
+            <div id="nameDisplay" class="info-value">Alex Johnson</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label"><i class="fas fa-at"></i> USERNAME</div>
+            <div id="usernameDisplay" class="info-value">alexj</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label"><i class="fas fa-envelope"></i> EMAIL</div>
+            <div id="emailDisplay" class="info-value">alex.johnson@edustudy.me</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label"><i class="fas fa-globe"></i> TIMEZONE</div>
+            <div id="timezoneDisplay" class="info-value">UTC</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label"><i class="fas fa-pen-fancy"></i> SHORT BIO</div>
+            <div id="bioDisplay" class="info-value">📚 Lifelong learner | coding & design enthusiast | pomodoro master 🍅</div>
+          </div>
+          <div class="edit-actions" id="editActions">
+            <button id="editButton" class="btn-action btn-primary"><i class="fas fa-pen"></i> Edit Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Preference cards (grid) -->
+    <div class="grid-3">
+      <div class="depth-card">
+        <h3 style="margin-bottom: 1rem;"><i class="fas fa-palette"></i> Appearance</h3>
+        <div class="pref-item">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span><i class="fas fa-moon"></i> Dark / Light mode</span>
+            <label class="toggle-switch">
+              <input type="checkbox" id="themeToggle">
+              <span class="slider-round"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="depth-card">
+        <h3 style="margin-bottom: 1rem;"><i class="fas fa-stopwatch"></i> Productivity</h3>
+        <div class="pref-item">
+          <label><i class="fas fa-hourglass-half"></i> Default focus session (min)</label>
+          <input type="range" id="focusSlider" class="range-slider" min="5" max="90" step="5" value="25">
+          <div><span id="focusValue">25</span> minutes</div>
+        </div>
+        <div class="pref-item">
+          <label><i class="fas fa-bullseye"></i> Daily goal</label>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 6px;">
+            <select id="goalType">
+              <option value="hours">Hours</option>
+              <option value="tasks">Tasks</option>
+            </select>
+            <input type="number" id="goalValue" value="4" step="0.5" style="width: 90px;">
+            <span id="goalUnitLabel">hours</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="depth-card">
+        <h3 style="margin-bottom: 1rem;"><i class="fas fa-bell"></i> Notifications</h3>
+        <div class="pref-item">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span>Master alerts</span>
+            <label class="toggle-switch">
+              <input type="checkbox" id="masterNotifToggle" checked>
+              <span class="slider-round"></span>
+            </label>
+          </div>
+          <small style="color: #5B7C99;">Enable / disable all reminders</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Detailed Notifications -->
+    <div class="depth-card" id="detailedNotifCard" style="margin-bottom: 1.8rem;">
+      <h3 style="margin-bottom: 0.75rem;"><i class="fas fa-inbox"></i> Reminders & summaries</h3>
+      <div id="notifControlsList">
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-book-reader"></i> Study reminders</strong><small>Gentle nudge to start focus sessions</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="studyReminder" checked><span class="slider-round"></span></label>
+        </div>
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-coffee"></i> Break reminders</strong><small>Remind to rest, stretch & recharge</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="breakReminder" checked><span class="slider-round"></span></label>
+        </div>
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-chart-bar"></i> Daily summary</strong><small>Recap goals & progress each evening</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="dailySummary"><span class="slider-round"></span></label>
+        </div>
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-trophy"></i> Achievement alerts</strong><small>Celebrate milestones and new badges</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="achievementAlerts" checked><span class="slider-round"></span></label>
+        </div>
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-users"></i> Community updates</strong><small>Mentions, messages, and friend activity</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="communityUpdates" checked><span class="slider-round"></span></label>
+        </div>
+        <div class="notif-ctrl-item">
+          <div class="notif-text"><strong><i class="fas fa-envelope-open-text"></i> Weekly digest</strong><small>A weekly overview of your performance</small></div>
+          <label class="toggle-switch"><input type="checkbox" class="detailNotif" data-key="weeklyDigest"><span class="slider-round"></span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Security Settings Accordion -->
+    <div class="depth-card" style="margin-bottom: 1.8rem;">
+      <h3 style="margin-bottom: 0.5rem;"><i class="fas fa-shield-alt"></i> Security Settings</h3>
+      <div id="accordionSecurity">
+        <div class="accordion-item">
+          <button class="accordion-header" data-target="changePwdPanel"><i class="fas fa-lock"></i> Change password <span>▼</span></button>
+          <div id="changePwdPanel" class="accordion-content">
+            <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+              <input type="password" placeholder="Current password" class="inline-input" style="width: 100%;">
+              <input type="password" placeholder="New password" class="inline-input">
+              <input type="password" placeholder="Confirm new password" class="inline-input">
+              <button class="btn-action btn-primary" style="width: fit-content;" id="mockChangePwd">Update password</button>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" data-target="logoutPanel"><i class="fas fa-sign-out-alt"></i> Logout <span>▼</span></button>
+          <div id="logoutPanel" class="accordion-content">
+            <p style="margin-bottom: 10px;">End current session securely.</p>
+            <button id="logoutBtnConfirm" class="btn-action danger-btn">Logout from this device</button>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" data-target="sessionsPanel"><i class="fas fa-laptop"></i> Active sessions <span>▼</span></button>
+          <div id="sessionsPanel" class="accordion-content">
+            <ul style="margin-left: 0; padding-left: 0; list-style: none; color: #5B7C99; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="fas fa-check-circle" style="color: #6C8DAA;"></i> Chrome on Windows · Current session</li>
+              <li><i class="fas fa-mobile-alt"></i> iPhone (Safari) · 2 hours ago</li>
+              <li><i class="fas fa-desktop"></i> MacBook · Yesterday</li>
+            </ul>
+            <button class="btn-action btn-outline" id="revokeMockBtn" style="margin-top: 5px;">Revoke other sessions</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Danger Zone -->
+    <div class="depth-card">
+      <div class="danger-zone">
+        <button id="deleteAccountBtn" class="danger-btn-soft"><i class="fas fa-trash-alt"></i> Delete account (irreversible)</button>
+        <button id="signOutBottomBtn" class="danger-btn-soft"><i class="fas fa-sign-out-alt"></i> Sign out</button>
+      </div>
+    </div>
+    <div class="footer-text">SkillPilot • study smarter, achieve daily flow</div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script>
+  // Called after all handlers are attached
+  document.addEventListener('DOMContentLoaded', () => { loadUserProfile(); });
+
+  function showToast(message, type = 'success') {
+    const container = document.getElementById('toastContainer');
+    const toast = document.createElement('div');
+    toast.className = `toast ${type === 'error' ? 'error' : ''}`;
+    toast.innerHTML = `<i class="fas ${type === 'error' ? 'fa-exclamation-circle' : 'fa-check-circle'}"></i> ${message}`;
+    container.appendChild(toast);
+    
+    // trigger animation
+    setTimeout(() => toast.classList.add('show'), 10);
+    
+    setTimeout(() => {
+      toast.classList.remove('show');
+      setTimeout(() => toast.remove(), 300);
+    }, 3000);
+  }
+
+  const nameSpan = document.getElementById('nameDisplay');
+  const usernameSpan = document.getElementById('usernameDisplay');
+  const emailSpan = document.getElementById('emailDisplay');
+  const timezoneSpan = document.getElementById('timezoneDisplay');
+  const bioSpan = document.getElementById('bioDisplay');
+  const editBtn = document.getElementById('editButton');
+  const profileImg = document.getElementById('profileImg');
+  const photoUpload = document.getElementById('photoUpload');
+  const changePhotoBtn = document.getElementById('changePhotoBtn');
+
+  const themeToggle = document.getElementById('themeToggle');
+  const focusSlider = document.getElementById('focusSlider');
+  const focusValueSpan = document.getElementById('focusValue');
+  const goalTypeSelect = document.getElementById('goalType');
+  const goalValueInput = document.getElementById('goalValue');
+  const goalUnitSpan = document.getElementById('goalUnitLabel');
+  const masterNotif = document.getElementById('masterNotifToggle');
+  const detailNotifCheckboxes = document.querySelectorAll('.detailNotif');
+
+  let editModeActive = false;
+  let currentName = "";
+  let currentUsername = "";
+  let currentEmail = "";
+  let currentBio = "";
+  let currentTimezone = "UTC";
+
+  // Common fetch utility
+  async function apiFetch(endpoint, options = {}) {
+    const token = localStorage.getItem('authToken') || localStorage.getItem('access_token');
+    const base = (window.SkillPilotConfig && window.SkillPilotConfig.apiBaseUrl) || '';
+    
+    const headers = {
+      'Authorization': `Bearer ${token}`,
+      ...options.headers
+    };
+    
+    const response = await fetch(`${base}${endpoint}`, {
+      ...options,
+      headers
+    });
+    
+    if (response.status === 401) {
+      localStorage.removeItem('authToken');
+      localStorage.removeItem('access_token');
+      window.location.href = 'login.html';
+      throw new Error('Unauthorized');
+    }
+    
+    return response;
+  }
+
+  function updateGoalUnit() {
+    let type = goalTypeSelect.value;
+    goalUnitSpan.innerText = type === 'hours' ? 'hours' : 'tasks';
+  }
+  goalTypeSelect.addEventListener('change', updateGoalUnit);
+  updateGoalUnit();
+
+  focusSlider.addEventListener('input', () => {
+    focusValueSpan.innerText = focusSlider.value;
+  });
+
+  async function saveProfileAPI(payload) {
+    try {
+      const resp = await apiFetch('/api/v1/user/me', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (resp.ok) {
+        showToast('Profile updated successfully');
+        return true;
+      } else {
+        const errorData = await resp.json();
+        showToast(errorData.detail || 'Failed to update profile', 'error');
+        return false;
+      }
+    } catch (e) {
+      showToast('Network error', 'error');
+      return false;
+    }
+  }
+
+  // Inline editing logic
+  async function exitEditMode(save = true) {
+    if (!editModeActive) return;
+    
+    const nameInput = document.getElementById('inlineNameInput');
+    const usernameInput = document.getElementById('inlineUsernameInput');
+    const timezoneSelect = document.getElementById('inlineTimezoneSelect');
+    const bioInput = document.getElementById('inlineBioInput');
+    
+    if (save) {
+      const payload = {
+        full_name: nameInput.value,
+        username: usernameInput.value,
+        bio: bioInput.value,
+        timezone: timezoneSelect.value
+      };
+      
+      const success = await saveProfileAPI(payload);
+      if (success) {
+        currentName = nameInput.value;
+        currentUsername = usernameInput.value;
+        currentBio = bioInput.value;
+        currentTimezone = timezoneSelect.value;
+      } else {
+        return; // stay in edit mode on failure
+      }
+    }
+    
+    nameSpan.innerText = currentName;
+    usernameSpan.innerText = currentUsername;
+    bioSpan.innerText = currentBio;
+    timezoneSpan.innerText = currentTimezone;
+    
+    const infoContainer = document.getElementById('accountInfoContainer');
+    const oldInputs = infoContainer.querySelectorAll('.inline-input, .edit-cancel-btn, .edit-save-btn');
+    oldInputs.forEach(el => el.remove());
+    
+    nameSpan.style.display = 'block';
+    usernameSpan.style.display = 'block';
+    bioSpan.style.display = 'block';
+    timezoneSpan.style.display = 'block';
+    
+    editBtn.innerHTML = '<i class="fas fa-pen"></i> Edit Profile';
+    editBtn.className = 'btn-action btn-primary';
+    editBtn.style.display = 'inline-block';
+    editModeActive = false;
+  }
+
+  function enterEditMode() {
+    if (editModeActive) return;
+    editModeActive = true;
+    
+    const nameInput = document.createElement('input');
+    nameInput.id = 'inlineNameInput';
+    nameInput.className = 'inline-input';
+    nameInput.value = currentName;
+    
+    const usernameInput = document.createElement('input');
+    usernameInput.id = 'inlineUsernameInput';
+    usernameInput.className = 'inline-input';
+    usernameInput.value = currentUsername;
+    
+    const timezoneSelect = document.createElement('select');
+    timezoneSelect.id = 'inlineTimezoneSelect';
+    timezoneSelect.className = 'inline-input';
+    // simple list of common timezones, or use Intl
+    const timezones = Intl.supportedValuesOf ? Intl.supportedValuesOf('timeZone') : ['UTC', 'America/New_York', 'Europe/London', 'Asia/Kolkata'];
+    timezones.forEach(tz => {
+      const opt = document.createElement('option');
+      opt.value = tz;
+      opt.innerText = tz;
+      if (tz === currentTimezone) opt.selected = true;
+      timezoneSelect.appendChild(opt);
+    });
+    // add current if not in list
+    if (!timezones.includes(currentTimezone)) {
+        const opt = document.createElement('option');
+        opt.value = currentTimezone;
+        opt.innerText = currentTimezone;
+        opt.selected = true;
+        timezoneSelect.appendChild(opt);
+    }
+    
+    const bioInput = document.createElement('textarea');
+    bioInput.id = 'inlineBioInput';
+    bioInput.className = 'inline-input';
+    bioInput.rows = 2;
+    bioInput.value = currentBio;
+
+    nameSpan.style.display = 'none';
+    usernameSpan.style.display = 'none';
+    bioSpan.style.display = 'none';
+    timezoneSpan.style.display = 'none';
+
+    nameSpan.parentNode.insertBefore(nameInput, nameSpan.nextSibling);
+    usernameSpan.parentNode.insertBefore(usernameInput, usernameSpan.nextSibling);
+    bioSpan.parentNode.insertBefore(bioInput, bioSpan.nextSibling);
+    timezoneSpan.parentNode.insertBefore(timezoneSelect, timezoneSpan.nextSibling);
+
+    const saveBtn = document.createElement('button');
+    saveBtn.innerHTML = '<i class="fas fa-save"></i> Save';
+    saveBtn.className = 'btn-action btn-primary edit-save-btn';
+    const cancelBtn = document.createElement('button');
+    cancelBtn.innerText = 'Cancel';
+    cancelBtn.className = 'btn-action btn-outline edit-cancel-btn';
+    cancelBtn.style.marginLeft = '8px';
+    const actionDiv = document.querySelector('.edit-actions');
+    editBtn.style.display = 'none';
+    actionDiv.appendChild(saveBtn);
+    actionDiv.appendChild(cancelBtn);
+    
+    saveBtn.addEventListener('click', () => exitEditMode(true));
+    cancelBtn.addEventListener('click', () => exitEditMode(false));
+  }
+  editBtn.addEventListener('click', () => enterEditMode());
+
+  // photo upload
+  changePhotoBtn.addEventListener('click', () => photoUpload.click());
+  photoUpload.addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (file) {
+      if (!file.type.startsWith('image/')) {
+        showToast('Please select an image file', 'error');
+        return;
+      }
+      if (file.size > 5 * 1024 * 1024) {
+        showToast('Image size must be less than 5MB', 'error');
+        return;
+      }
+      
+      const formData = new FormData();
+      formData.append('file', file);
+      
+      try {
+        const resp = await apiFetch('/api/v1/user/avatar', {
+          method: 'POST',
+          body: formData
+        });
+        if (resp.ok) {
+          const data = await resp.json();
+          profileImg.src = (window.SkillPilotConfig && window.SkillPilotConfig.apiBaseUrl || '') + data.avatar_url;
+          showToast('Avatar updated');
+        } else {
+          showToast('Failed to upload avatar', 'error');
+        }
+      } catch (err) {
+        showToast('Upload failed', 'error');
+      }
+    }
+  });
+
+  // Theme toggling (visual only immediately, then API)
+  function setTheme(theme) {
+    if (theme === 'dark') document.body.classList.add('dark');
+    else document.body.classList.remove('dark');
+  }
+  
+  function toggleDetailedNotifs(enable) {
+    detailNotifCheckboxes.forEach(cb => {
+      cb.disabled = !enable;
+      if (!enable) cb.checked = false;
+    });
+  }
+  
+  // API persistence for preferences with rollback
+  async function persistPreferences(oldPreferences = null) {
+    const theme = themeToggle.checked ? 'dark' : 'light';
+    const detail = {
+      studyReminder: document.querySelector('[data-key="studyReminder"]')?.checked,
+      breakReminder: document.querySelector('[data-key="breakReminder"]')?.checked,
+      dailySummary: document.querySelector('[data-key="dailySummary"]')?.checked,
+      achievementAlerts: document.querySelector('[data-key="achievementAlerts"]')?.checked,
+      communityUpdates: document.querySelector('[data-key="communityUpdates"]')?.checked,
+      weeklyDigest: document.querySelector('[data-key="weeklyDigest"]')?.checked,
+    };
+    
+    const payload = {
+      theme: theme,
+      notifications_enabled: masterNotif.checked,
+      preferences: {
+        theme: theme,
+        productivity: {
+          focus_session: parseInt(focusSlider.value, 10),
+          goal_type: goalTypeSelect.value,
+          goal_value: parseFloat(goalValueInput.value)
+        },
+        notifications: {
+          master: masterNotif.checked,
+          ...detail
+        }
+      }
+    };
+    
+    try {
+      const resp = await apiFetch('/api/v1/user/me', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      if (!resp.ok) throw new Error('API Error');
+      showToast('Preferences saved');
+    } catch (e) {
+      showToast('Failed to save preferences, rolling back', 'error');
+      if (oldPreferences) {
+        // rollback visual states
+        if (oldPreferences.theme !== undefined) {
+           themeToggle.checked = oldPreferences.theme === 'dark';
+           setTheme(oldPreferences.theme);
+        }
+        if (oldPreferences.focus !== undefined) {
+            focusSlider.value = oldPreferences.focus;
+            focusValueSpan.innerText = oldPreferences.focus;
+        }
+        if (oldPreferences.goal_type !== undefined) {
+            goalTypeSelect.value = oldPreferences.goal_type;
+            goalValueInput.value = oldPreferences.goal_value;
+            updateGoalUnit();
+        }
+        if (oldPreferences.master !== undefined) {
+            masterNotif.checked = oldPreferences.master;
+            toggleDetailedNotifs(oldPreferences.master);
+        }
+      }
+    }
+  }
+
+  // Bind change events to capture old state and trigger save
+  function bindPreferenceChange(element, action) {
+    element.addEventListener('change', () => {
+      // Snapshot state not easily captured dynamically, so we just pass a simple rollback object if needed, 
+      // but for full robustness, we should track it. Since it's a small app, we'll simplify rollback.
+      const oldState = {
+         theme: document.body.classList.contains('dark') ? 'light' : 'dark', // inverted since change happened
+         focus: parseInt(focusValueSpan.innerText, 10)
+      };
+      // action applies visual
+      action();
+      // persist applies to API
+      persistPreferences(oldState);
+    });
+  }
+
+  bindPreferenceChange(themeToggle, () => setTheme(themeToggle.checked ? 'dark' : 'light'));
+  bindPreferenceChange(focusSlider, () => {}); 
+  bindPreferenceChange(goalValueInput, () => {});
+  bindPreferenceChange(goalTypeSelect, () => updateGoalUnit());
+  bindPreferenceChange(masterNotif, () => toggleDetailedNotifs(masterNotif.checked));
+  detailNotifCheckboxes.forEach(cb => bindPreferenceChange(cb, () => {}));
+
+  // accordion
+  const accordionHeaders = document.querySelectorAll('.accordion-header');
+  accordionHeaders.forEach(header => {
+    header.addEventListener('click', () => {
+      const targetId = header.getAttribute('data-target');
+      const contentPanel = document.getElementById(targetId);
+      if (!contentPanel) return;
+      const isShowing = contentPanel.classList.contains('show');
+      document.querySelectorAll('.accordion-content').forEach(panel => panel.classList.remove('show'));
+      if (!isShowing) contentPanel.classList.add('show');
+    });
+  });
+
+  // ---- Load real user data from API ----
+  async function loadUserProfile() {
+    try {
+      const resp = await apiFetch('/api/v1/user/me');
+      if (resp.ok) {
+        const user = await resp.json();
+        
+        currentUsername = user.username || '';
+        currentName = user.full_name || currentUsername;
+        currentEmail = user.email || '';
+        currentBio = user.bio || '📚 Lifelong learner | coding & design enthusiast | pomodoro master 🍅';
+        currentTimezone = user.timezone || 'UTC';
+        
+        nameSpan.innerText = currentName;
+        usernameSpan.innerText = currentUsername;
+        emailSpan.innerText = currentEmail;
+        bioSpan.innerText = currentBio;
+        timezoneSpan.innerText = currentTimezone;
+        
+        if (user.avatar_url) {
+            const base = (window.SkillPilotConfig && window.SkillPilotConfig.apiBaseUrl) || '';
+            profileImg.src = base + user.avatar_url;
+        } else {
+            profileImg.src = `https://ui-avatars.com/api/?background=4A6E87&color=fff&name=${encodeURIComponent(currentName)}`;
+        }
+
+        // Load Preferences
+        if (user.theme) {
+            setTheme(user.theme);
+            themeToggle.checked = (user.theme === 'dark');
+        }
+        if (user.notifications_enabled !== undefined) {
+            masterNotif.checked = user.notifications_enabled;
+            toggleDetailedNotifs(user.notifications_enabled);
+        }
+        
+        if (user.preferences) {
+            if (user.preferences.productivity) {
+                const prod = user.preferences.productivity;
+                if (prod.focus_session) {
+                    focusSlider.value = prod.focus_session;
+                    focusValueSpan.innerText = prod.focus_session;
+                }
+                if (prod.goal_type) {
+                    goalTypeSelect.value = prod.goal_type;
+                    updateGoalUnit();
+                }
+                if (prod.goal_value) {
+                    goalValueInput.value = prod.goal_value;
+                }
+            }
+            if (user.preferences.notifications) {
+                const notif = user.preferences.notifications;
+                ['studyReminder', 'breakReminder', 'dailySummary', 'achievementAlerts', 'communityUpdates', 'weeklyDigest'].forEach(key => {
+                    const el = document.querySelector(`[data-key="${key}"]`);
+                    if (el && notif[key] !== undefined) {
+                        el.checked = notif[key];
+                    }
+                });
+            }
+        }
+      }
+    } catch (err) {
+      console.warn('Profile load failed:', err);
+    }
+  }
+
+  function performLogout() {
+    localStorage.removeItem('authToken');
+    localStorage.removeItem('access_token');
+    localStorage.removeItem('user');
+    localStorage.removeItem('skillPilotUserId');
+    localStorage.removeItem('skillPilotDomain');
+    window.location.href = 'login.html';
+  }
+
+  // button handlers
+  document.getElementById('mockChangePwd')?.addEventListener('click', async () => {
+    const current = document.querySelector('#changePwdPanel input[placeholder="Current password"]')?.value;
+    const newPw = document.querySelector('#changePwdPanel input[placeholder="New password"]')?.value;
+    const confirm = document.querySelector('#changePwdPanel input[placeholder="Confirm new password"]')?.value;
+    
+    if (!current || !newPw || !confirm) { showToast('Please fill all password fields.', 'error'); return; }
+    if (newPw !== confirm) { showToast('New passwords do not match.', 'error'); return; }
+    
+    try {
+      const resp = await apiFetch('/api/v1/auth/change-password', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ current_password: current, new_password: newPw })
+      });
+      if (resp.ok) {
+        showToast('Password updated successfully');
+        document.querySelectorAll('#changePwdPanel input').forEach(i => i.value = '');
+      } else {
+        const data = await resp.json();
+        showToast(data.detail || 'Password change failed', 'error');
+      }
+    } catch(e) {
+      showToast('Network error', 'error');
+    }
+  });
+
+  document.getElementById('logoutBtnConfirm')?.addEventListener('click', () => performLogout());
+  document.getElementById('revokeMockBtn')?.addEventListener('click', () => showToast('Other sessions revoked (mock)'));
+  document.getElementById('deleteAccountBtn')?.addEventListener('click', async () => { 
+    const conf = prompt('Type DELETE to permanently delete your account. This cannot be undone.');
+    if (conf === 'DELETE') {
+      try {
+        const resp = await apiFetch('/api/v1/user/me', { method: 'DELETE' });
+        if (resp.ok || resp.status === 204) {
+          performLogout();
+        } else {
+          showToast('Failed to delete account', 'error');
+        }
+      } catch(e) {
+        showToast('Network error', 'error');
+      }
+    }
+  });
+  document.getElementById('signOutBottomBtn')?.addEventListener('click', () => performLogout());
+
+  // doodles generator
+  const doodleContainer = document.getElementById('doodlesContainer');
+  const doodleShapes = [
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M5 12v5c0 1.5 3 3 7 3s7-1.5 7-3v-5"/><path d="M5 12v3c0 1.5 3 3 7 3s7-1.5 7-3v-3"/></svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16v12H4z"/><path d="M8 6v12"/><path d="M12 6v12"/><path d="M16 6v12"/></svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="2"/><path d="M12 6c-2.5 0-4.5 1-6 2.5S4 12 4 12c0 0 1 3 3 4.5s3.5 2.5 6 2.5 4.5-1 6-2.5 3-4.5 3-4.5-1-3-3-4.5S14.5 6 12 6z"/></svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>`
+  ];
+  const doodleColors = ['#1F3B4C', '#5B7C99', '#6C8DAA', '#C2D5E6'];
+  for (let i=0; i<48; i++) {
+    const div = document.createElement('div');
+    div.className = `doodle ${Math.random() > 0.65 ? 'float' : ''}`;
+    const size = 24 + Math.random() * 64;
+    div.style.cssText = `left:${Math.random()*100}%; top:${Math.random()*100}%; width:${size}px; height:${size}px; color:${doodleColors[Math.floor(Math.random()*doodleColors.length)]}; opacity:0.12; transform:rotate(${(Math.random()-0.5)*35}deg); animation-delay:${Math.random()*12}s;`;
+    div.innerHTML = doodleShapes[Math.floor(Math.random()*doodleShapes.length)];
+    doodleContainer.appendChild(div);
+  }
+
+  const styleDark = document.createElement('style');
+  styleDark.textContent = `body.dark { background-color: #17242e; } body.dark .depth-card, body.dark .sidebar { background: rgba(23,36,46,0.92); backdrop-filter: blur(14px); border-color: #2D485C; color: #E9F0F5; } body.dark .info-value, body.dark .info-label, body.dark .notif-text strong, body.dark .accordion-header { color: #E9F0F5; } body.dark .task-card, body.dark .btn-outline { border-color: #3D5A6E; } body.dark .inline-input, body.dark select, body.dark input { background: #2D3E4A; border-color: #5B7C99; color: white; }`;
+  document.head.appendChild(styleDark);
+</script>
+</body>
+</html>

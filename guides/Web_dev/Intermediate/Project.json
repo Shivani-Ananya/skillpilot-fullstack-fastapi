@@ -1,0 +1,212 @@
+{
+  "domain": "web_development",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_int_1",
+      "title": "Advanced JavaScript",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Async Data Loader",
+          "description": "Fetch and display data using async/await with error handling",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["async/await", "promises", "error handling"]
+        },
+        {
+          "id": "proj_2",
+          "title": "Closure-based Counter System",
+          "description": "Build a counter using closures to manage private state",
+          "difficulty": 3,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "skills_covered": ["closures", "scope"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_2",
+      "title": "DOM Deep Dive & Events",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Dynamic List Manager",
+          "description": "Create a list where items can be added, removed, and edited dynamically",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["dom manipulation", "event handling"]
+        },
+        {
+          "id": "proj_4",
+          "title": "Event Delegation App",
+          "description": "Build a UI using event delegation for performance optimization",
+          "difficulty": 3,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["event delegation"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_3",
+      "title": "Git & GitHub",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_5",
+          "title": "Collaborative Repo Setup",
+          "description": "Set up a GitHub repo with branching, pull requests, and merging",
+          "difficulty": 2,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["git workflow"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_4",
+      "title": "Advanced CSS & UI",
+      "order": 4,
+      "projects": [
+        {
+          "id": "proj_6",
+          "title": "Animated Landing Page",
+          "description": "Create a landing page with animations and transitions",
+          "difficulty": 2,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["css animations"]
+        },
+        {
+          "id": "proj_7",
+          "title": "Reusable UI Components",
+          "description": "Build reusable UI components like cards, modals, buttons",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["ui design"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_5",
+      "title": "APIs & Fetch",
+      "order": 5,
+      "projects": [
+        {
+          "id": "proj_8",
+          "title": "Weather App",
+          "description": "Fetch weather data from API and display dynamically",
+          "difficulty": 2,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["api integration"]
+        },
+        {
+          "id": "proj_9",
+          "title": "Search App with API",
+          "description": "Build a search interface using external API",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["fetch api", "ui update"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_6",
+      "title": "Error Handling & Debugging",
+      "order": 6,
+      "projects": [
+        {
+          "id": "proj_10",
+          "title": "Bug Fixing Challenge",
+          "description": "Fix a broken app with multiple JS errors",
+          "difficulty": 3,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["debugging"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_7",
+      "title": "React Basics",
+      "order": 7,
+      "projects": [
+        {
+          "id": "proj_11",
+          "title": "React To-Do App",
+          "description": "Build a to-do app using React components and state",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "skills_covered": ["components", "state"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_8",
+      "title": "State Management",
+      "order": 8,
+      "projects": [
+        {
+          "id": "proj_12",
+          "title": "Multi-Component State App",
+          "description": "Build an app where multiple components share state",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "skills_covered": ["state flow"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_9",
+      "title": "Authentication Basics",
+      "order": 9,
+      "projects": [
+        {
+          "id": "proj_13",
+          "title": "Login System UI",
+          "description": "Build login/signup UI with validation",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["auth ui"]
+        },
+        {
+          "id": "proj_14",
+          "title": "JWT Auth Integration",
+          "description": "Simulate authentication using tokens",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["jwt"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_10",
+      "title": "Intermediate Project",
+      "order": 10,
+      "projects": [
+        {
+          "id": "proj_15",
+          "title": "Full Dashboard App",
+          "description": "Build a dashboard with API, authentication, and UI",
+          "difficulty": 3,
+          "estimated_time": 300,
+          "energy_required": "high",
+          "skills_covered": ["full integration"]
+        }
+      ]
+    }
+  ]
+}

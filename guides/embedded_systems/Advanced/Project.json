@@ -1,0 +1,82 @@
+{
+  "domain": "embedded_systems",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_adv_1",
+      "title": "Embedded Linux",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Embedded Linux Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of embedded linux.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of embedded linux",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "embedded linux",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_2",
+      "title": "Real-Time System Design",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Real-Time System Design Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of real-time system design.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of real-time system design",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "real-time system design",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_3",
+      "title": "Embedded System Security",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Embedded System Security Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of embedded system security.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of embedded system security",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "embedded system security",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "domain": "ar_vr",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_int_1",
+      "title": "AR Tracking and Anchors",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "AR Tracking and Anchors — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AR+Tracking+and+Anchors+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of ar tracking and anchors",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "AR Tracking and Anchors — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to ar tracking and anchors",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "AR Tracking and Anchors Mini Project",
+          "goal": "apply ar tracking and anchors through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of ar tracking and anchors",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_2",
+      "title": "VR Interaction Design",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "VR Interaction Design — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=VR+Interaction+Design+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of vr interaction design",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "VR Interaction Design — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to vr interaction design",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "VR Interaction Design Mini Project",
+          "goal": "apply vr interaction design through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of vr interaction design",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_3",
+      "title": "XR User Interfaces",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "XR User Interfaces — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=XR+User+Interfaces+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of xr user interfaces",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "XR User Interfaces — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to xr user interfaces",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "XR User Interfaces Mini Project",
+          "goal": "apply xr user interfaces through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of xr user interfaces",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

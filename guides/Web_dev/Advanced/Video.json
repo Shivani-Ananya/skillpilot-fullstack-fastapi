@@ -1,0 +1,237 @@
+{
+  "domain": "web_development",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_adv_1",
+      "title": "Advanced JavaScript (Execution & Event Loop)",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "JavaScript Event Loop Explained",
+          "url": "https://www.youtube.com/watch?v=8aGhZQkoFbQ",
+          "duration": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_2",
+          "title": "JS Execution Context Deep Dive",
+          "url": "https://www.youtube.com/watch?v=iLWTnMzWtj4",
+          "duration": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_2",
+      "title": "JavaScript Design Patterns",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "JavaScript Design Patterns Overview",
+          "url": "https://www.youtube.com/watch?v=tv-_1er1mWI",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Module & Observer Patterns",
+          "url": "https://www.youtube.com/watch?v=YJVj4XNASDk",
+          "duration": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_3",
+      "title": "Frontend Architecture",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_5",
+          "title": "Frontend Architecture for Large Apps",
+          "url": "https://www.youtube.com/watch?v=3pXfC9jV0sE",
+          "duration": 40,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_6",
+          "title": "Scalable React App Structure",
+          "url": "https://www.youtube.com/watch?v=7K1sB05pE0A",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_4",
+      "title": "Advanced React (Performance)",
+      "order": 4,
+      "videos": [
+        {
+          "id": "vid_7",
+          "title": "React Performance Optimization",
+          "url": "https://www.youtube.com/watch?v=0ZJgIjIuY7U",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_8",
+          "title": "useMemo & useCallback Explained",
+          "url": "https://www.youtube.com/watch?v=THL1OPn72vo",
+          "duration": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_5",
+      "title": "Advanced State Management",
+      "order": 5,
+      "videos": [
+        {
+          "id": "vid_9",
+          "title": "Redux in 30 Minutes",
+          "url": "https://www.youtube.com/watch?v=poQXNp9ItL4",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_10",
+          "title": "Global State Patterns",
+          "url": "https://www.youtube.com/watch?v=RZPA2kS4z6E",
+          "duration": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_6",
+      "title": "System Design (Frontend)",
+      "order": 6,
+      "videos": [
+        {
+          "id": "vid_11",
+          "title": "Frontend System Design Basics",
+          "url": "https://www.youtube.com/watch?v=V3ZPPPKEipA",
+          "duration": 40,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_12",
+          "title": "Scaling Web Applications",
+          "url": "https://www.youtube.com/watch?v=Zr3zJ2eY9bQ",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_7",
+      "title": "Web Security",
+      "order": 7,
+      "videos": [
+        {
+          "id": "vid_13",
+          "title": "Web Security Fundamentals",
+          "url": "https://www.youtube.com/watch?v=3Kq1MIfTWCE",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_14",
+          "title": "XSS & CSRF Explained",
+          "url": "https://www.youtube.com/watch?v=1Yc3uZ2hW4g",
+          "duration": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_8",
+      "title": "Frontend Testing",
+      "order": 8,
+      "videos": [
+        {
+          "id": "vid_15",
+          "title": "Testing React Apps (Jest)",
+          "url": "https://www.youtube.com/watch?v=7r4xVDI2vho",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_16",
+          "title": "Frontend Testing Strategy",
+          "url": "https://www.youtube.com/watch?v=MLTRHc5dk6s",
+          "duration": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_9",
+      "title": "CI/CD & Deployment",
+      "order": 9,
+      "videos": [
+        {
+          "id": "vid_17",
+          "title": "CI/CD Pipeline Explained",
+          "url": "https://www.youtube.com/watch?v=1i25WgVnA3M",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_18",
+          "title": "Deploying Web Apps (Vercel/Netlify)",
+          "url": "https://www.youtube.com/watch?v=Qw6g3V0J0qU",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_10",
+      "title": "Production-Level Project",
+      "order": 10,
+      "videos": [
+        {
+          "id": "vid_19",
+          "title": "Build Scalable Web App",
+          "url": "https://www.youtube.com/watch?v=9J7m3e9u6Z8",
+          "duration": 120,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_20",
+          "title": "Advanced Dashboard Project",
+          "url": "https://www.youtube.com/watch?v=SBvmnHTQIPY",
+          "duration": 90,
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    }
+  ]
+}

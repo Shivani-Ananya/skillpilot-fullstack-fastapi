@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_adv_1",
+      "title": "Advanced Game Architecture",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Advanced Game Architecture — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Advanced+Game+Architecture+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Advanced Game Architecture — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Advanced+Game+Architecture+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_2",
+      "title": "Multiplayer Networking",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Multiplayer Networking — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Multiplayer+Networking+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Multiplayer Networking — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Multiplayer+Networking+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_3",
+      "title": "Game Optimization",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Game Optimization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+Optimization+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Game Optimization — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Game+Optimization+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

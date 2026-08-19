@@ -1,0 +1,237 @@
+{
+  "domain": "web_development",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_int_1",
+      "title": "Advanced JavaScript (ES6+)",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "JavaScript Advanced Concepts",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_2",
+          "title": "Understanding Closures in JavaScript",
+          "url": "https://www.freecodecamp.org/news/closures-in-javascript/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_2",
+      "title": "DOM Deep Dive & Events",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "DOM Manipulation Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Event Delegation Explained",
+          "url": "https://www.freecodecamp.org/news/event-delegation-javascript/",
+          "read_time": 15,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_3",
+      "title": "Git & GitHub",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_5",
+          "title": "Git Basics and Workflow",
+          "url": "https://www.atlassian.com/git/tutorials",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Branching Strategies in Git",
+          "url": "https://www.freecodecamp.org/news/git-branching-strategies/",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_4",
+      "title": "Advanced CSS & UI",
+      "order": 4,
+      "articles": [
+        {
+          "id": "art_7",
+          "title": "CSS Animations Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_8",
+          "title": "Modern CSS Techniques",
+          "url": "https://www.freecodecamp.org/news/learn-css/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_5",
+      "title": "APIs & Fetch",
+      "order": 5,
+      "articles": [
+        {
+          "id": "art_9",
+          "title": "Using Fetch API",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_10",
+          "title": "REST API Concepts",
+          "url": "https://www.freecodecamp.org/news/rest-api-tutorial/",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_6",
+      "title": "Error Handling & Debugging",
+      "order": 6,
+      "articles": [
+        {
+          "id": "art_11",
+          "title": "JavaScript Error Handling",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_12",
+          "title": "Debugging JavaScript Effectively",
+          "url": "https://www.freecodecamp.org/news/debugging-javascript/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_7",
+      "title": "React Basics",
+      "order": 7,
+      "articles": [
+        {
+          "id": "art_13",
+          "title": "React Introduction (Docs)",
+          "url": "https://react.dev/learn",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_14",
+          "title": "Understanding React Components",
+          "url": "https://www.freecodecamp.org/news/react-components/",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_8",
+      "title": "State Management Basics",
+      "order": 8,
+      "articles": [
+        {
+          "id": "art_15",
+          "title": "React State and Lifecycle",
+          "url": "https://react.dev/learn/state-a-components-memory",
+          "read_time": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_16",
+          "title": "Lifting State Up",
+          "url": "https://react.dev/learn/sharing-state-between-components",
+          "read_time": 15,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_9",
+      "title": "Authentication Basics",
+      "order": 9,
+      "articles": [
+        {
+          "id": "art_17",
+          "title": "Authentication vs Authorization",
+          "url": "https://www.freecodecamp.org/news/authentication-vs-authorization/",
+          "read_time": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_18",
+          "title": "JWT Authentication Explained",
+          "url": "https://jwt.io/introduction",
+          "read_time": 15,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_10",
+      "title": "Intermediate Project",
+      "order": 10,
+      "articles": [
+        {
+          "id": "art_19",
+          "title": "Build a Full Web App Guide",
+          "url": "https://www.freecodecamp.org/news/how-to-build-a-web-app/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_20",
+          "title": "Frontend Project Ideas (Intermediate)",
+          "url": "https://www.freecodecamp.org/news/intermediate-web-projects/",
+          "read_time": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

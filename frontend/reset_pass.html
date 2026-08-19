@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillPilot · Create New Password</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Covered+By+Your+Grace&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6C8DAA;
+            --primary-dark: #4F6F8F;
+            --primary-light: #C2D5E6;
+            --text-dark: #1F3B4C;
+            --text-mid: #5B7C99;
+            --bg: #FFFDFA;
+            --border: #C2D5E6;
+            --card-bg: rgba(255, 253, 250, 0.78);
+        }
+
+        body {
+            background-color: var(--bg);
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ===== DOODLES BACKGROUND ===== */
+        .doodles-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .doodle {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @keyframes floatDoodle {
+            0% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-14px) rotate(4deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        @keyframes floatDoodleReverse {
+            0% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(10px) rotate(-3deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        .doodle.float {
+            animation: floatDoodle 11s infinite ease-in-out;
+        }
+
+        .doodle.float2 {
+            animation: floatDoodleReverse 14s infinite ease-in-out;
+        }
+
+        /* ===== PAGE LAYOUT ===== */
+        .page-wrapper {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+
+        /* ===== GLASS CARD ===== */
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 2.4rem;
+            padding: 2.8rem 2.6rem 2.4rem;
+            width: 100%;
+            max-width: 440px;
+            box-shadow:
+                0 30px 60px -20px rgba(31, 59, 76, 0.14),
+                0 8px 24px -8px rgba(108, 141, 170, 0.12),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            animation: cardEnter 0.55s cubic-bezier(0.22, 0.97, 0.36, 1) both;
+        }
+
+        @keyframes cardEnter {
+            from {
+                opacity: 0;
+                transform: translateY(28px) scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* ===== BRAND ===== */
+        .brand {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            /* reduced from 2rem to help spacing */
+            animation: fadeUp 0.5s 0.1s both;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: -0.8rem;
+            /* pull up to reduce top space */
+        }
+
+        .brand img {
+            max-width: 140px;
+            /* adjust size as needed, smaller than full width */
+            height: auto;
+            object-fit: contain;
+            margin-bottom: -0.2rem;
+            /* snugger fit to subtitle */
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .brand-icon {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), #8FABB8);
+            border-radius: 1.3rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 1rem;
+            box-shadow: 0 8px 20px -6px rgba(108, 141, 170, 0.45);
+        }
+
+        .brand-name {
+            font-size: 1.75rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, var(--text-dark), var(--primary));
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.02em;
+            line-height: 1;
+        }
+
+        .brand-sub {
+            font-family: 'Inter', sans-serif;
+            color: var(--primary);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+            opacity: 0.8;
+            text-align: center;
+            white-space: nowrap;
+            width: 100%;
+            display: block;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        /* ===== DIVIDER ===== */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border), transparent);
+            margin: 1.6rem 0;
+            animation: fadeUp 0.5s 0.15s both;
+        }
+
+        /* ===== SECTION LABEL ===== */
+        .section-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-mid);
+            margin-bottom: 1rem;
+            animation: fadeUp 0.5s 0.2s both;
+        }
+
+        /* ===== FORM ===== */
+        .form-group {
+            margin-bottom: 1rem;
+            animation: fadeUp 0.5s both;
+        }
+
+        .form-group:nth-child(1) {
+            animation-delay: 0.22s;
+        }
+
+        .form-group:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .form-group:nth-child(3) {
+            animation-delay: 0.38s;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.45rem;
+            letter-spacing: 0.01em;
+        }
+
+        .input-wrap {
+            position: relative;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-light);
+            font-size: 0.9rem;
+            transition: color 0.25s;
+            pointer-events: none;
+        }
+
+        .toggle-eye {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-light);
+            font-size: 0.88rem;
+            cursor: pointer;
+            transition: color 0.2s;
+            background: none;
+            border: none;
+            padding: 0;
+            line-height: 1;
+        }
+
+        .toggle-eye:hover {
+            color: var(--primary);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.72rem 2.8rem 0.72rem 2.6rem;
+            border-radius: 1.1rem;
+            border: 1.5px solid var(--border);
+            background: rgba(255, 255, 255, 0.65);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            color: var(--text-dark);
+            transition: border-color 0.25s, box-shadow 0.25s, background 0.25s;
+            outline: none;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .form-input::placeholder {
+            color: #B0C4D4;
+        }
+
+        .form-input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 0 0 4px rgba(108, 141, 170, 0.14);
+        }
+
+        .form-input:focus+.input-icon,
+        .input-wrap:focus-within .input-icon {
+            color: var(--primary);
+        }
+
+        /* OTP input special style */
+        .otp-input {
+            letter-spacing: 0.2em;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* ===== STRENGTH BAR ===== */
+        .strength-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .strength-bars {
+            display: flex;
+            gap: 4px;
+            flex: 1;
+        }
+
+        .strength-bar {
+            height: 3px;
+            flex: 1;
+            border-radius: 99px;
+            background: #E5EEF5;
+            transition: background 0.35s ease;
+        }
+
+        .strength-bar.weak {
+            background: #F4A261;
+        }
+
+        .strength-bar.medium {
+            background: #82C4A0;
+        }
+
+        .strength-bar.strong {
+            background: #4AADA6;
+        }
+
+        .strength-label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-mid);
+            min-width: 44px;
+            text-align: right;
+            transition: color 0.3s;
+        }
+
+        /* ===== MATCH HINT ===== */
+        .match-hint {
+            font-size: 0.72rem;
+            margin-top: 0.4rem;
+            font-weight: 500;
+            min-height: 1rem;
+            transition: color 0.3s;
+        }
+
+        .match-ok {
+            color: #4AADA6;
+        }
+
+        .match-err {
+            color: #E07B7B;
+        }
+
+        /* ===== REQUIREMENTS ===== */
+        .requirements {
+            background: rgba(108, 141, 170, 0.06);
+            border: 1px solid rgba(194, 213, 230, 0.5);
+            border-radius: 1rem;
+            padding: 0.8rem 1rem;
+            margin-bottom: 1.2rem;
+            animation: fadeUp 0.5s 0.42s both;
+        }
+
+        .req-title {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-mid);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+        }
+
+        .req-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.28rem 0.5rem;
+        }
+
+        .req-item {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.74rem;
+            color: #A8BFCC;
+            transition: color 0.3s;
+        }
+
+        .req-item.met {
+            color: #4AADA6;
+        }
+
+        .req-item i {
+            font-size: 0.6rem;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 1.5px solid currentColor;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: background 0.3s, border-color 0.3s;
+        }
+
+        .req-item.met i {
+            background: #4AADA6;
+            border-color: #4AADA6;
+            color: white;
+        }
+
+        /* ===== BUTTON ===== */
+        .btn-primary {
+            width: 100%;
+            padding: 0.85rem;
+            border-radius: 1.2rem;
+            border: none;
+            background: linear-gradient(135deg, var(--primary) 0%, #4F6F8F 100%);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 700;
+            cursor: pointer;
+            letter-spacing: 0.01em;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s;
+            box-shadow: 0 8px 20px -6px rgba(108, 141, 170, 0.5);
+            position: relative;
+            overflow: hidden;
+            animation: fadeUp 0.5s 0.48s both;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.18) 50%, transparent 70%);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px -8px rgba(108, 141, 170, 0.45);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .btn-primary .btn-icon {
+            margin-right: 0.5rem;
+        }
+
+        /* ===== FOOTER NOTE ===== */
+        .footer-note {
+            text-align: center;
+            margin-top: 1.4rem;
+            animation: fadeUp 0.5s 0.54s both;
+        }
+
+        .footer-note p {
+            font-size: 0.76rem;
+            color: var(--text-mid);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .footer-note p i {
+            color: var(--primary-light);
+            font-size: 0.8rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--primary);
+            text-decoration: none;
+            margin-top: 0.7rem;
+            transition: gap 0.2s;
+            cursor: pointer;
+        }
+
+        .back-link:hover {
+            gap: 0.6rem;
+        }
+
+        /* ===== SUCCESS STATE ===== */
+        .success-state {
+            display: none;
+            text-align: center;
+            padding: 1rem 0;
+            animation: fadeUp 0.5s both;
+        }
+
+        .success-icon {
+            width: 68px;
+            height: 68px;
+            background: linear-gradient(135deg, #4AADA6, #82C4A0);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 10px 24px -8px rgba(74, 173, 166, 0.4);
+            animation: popIn 0.5s cubic-bezier(0.22, 0.97, 0.36, 1.4) both;
+        }
+
+        @keyframes popIn {
+            from {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .success-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .success-sub {
+            font-size: 0.84rem;
+            color: var(--text-mid);
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        /* ===== LOADING SPINNER ===== */
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.35);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Doodles Background -->
+    <div class="doodles-bg" id="doodlesContainer"></div>
+
+    <!-- Page -->
+    <div class="page-wrapper">
+        <div class="card" id="mainCard">
+
+            <!-- Brand -->
+            <div class="brand">
+                <img src="Logo-1.png" alt="SkillPilot Logo">
+                <div class="brand-sub">Verify OTP · Create New Password</div>
+            </div>
+
+            <!-- Form State -->
+            <div id="formState">
+                <div class="divider"></div>
+                <div class="section-label">Reset Credentials</div>
+
+                <!-- OTP -->
+                <div class="form-group">
+                    <label class="form-label" for="otpInput">OTP Code</label>
+                    <div class="input-wrap">
+                        <input type="text" id="otpInput" class="form-input otp-input" placeholder="· · · · · ·"
+                            maxlength="6" inputmode="numeric" autocomplete="one-time-code">
+                        <span class="input-icon"><i class="fas fa-shield-alt"></i></span>
+                    </div>
+                </div>
+
+                <!-- New Password -->
+                <div class="form-group">
+                    <label class="form-label" for="newPass">New Password</label>
+                    <div class="input-wrap">
+                        <input type="password" id="newPass" class="form-input" placeholder="Create a strong password"
+                            autocomplete="new-password">
+                        <span class="input-icon"><i class="fas fa-lock"></i></span>
+                        <button class="toggle-eye" type="button" onclick="toggleVisibility('newPass', this)"
+                            aria-label="Toggle password">
+                            <i class="fas fa-eye-slash"></i>
+                        </button>
+                    </div>
+                    <!-- Strength bar -->
+                    <div class="strength-row" id="strengthRow" style="display:none;">
+                        <div class="strength-bars">
+                            <div class="strength-bar" id="sb1"></div>
+                            <div class="strength-bar" id="sb2"></div>
+                            <div class="strength-bar" id="sb3"></div>
+                            <div class="strength-bar" id="sb4"></div>
+                        </div>
+                        <span class="strength-label" id="strengthLabel">—</span>
+                    </div>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label class="form-label" for="confirmPass">Confirm Password</label>
+                    <div class="input-wrap">
+                        <input type="password" id="confirmPass" class="form-input" placeholder="Re-enter your password"
+                            autocomplete="new-password">
+                        <span class="input-icon"><i class="fas fa-lock"></i></span>
+                        <button class="toggle-eye" type="button" onclick="toggleVisibility('confirmPass', this)"
+                            aria-label="Toggle confirm password">
+                            <i class="fas fa-eye-slash"></i>
+                        </button>
+                    </div>
+                    <div class="match-hint" id="matchHint"></div>
+                </div>
+
+                <!-- Password Requirements -->
+                <div class="requirements" id="requirementsBlock" style="display:none;">
+                    <div class="req-title">Password must contain</div>
+                    <div class="req-list">
+                        <div class="req-item" id="req-len"><i class="fas fa-check"></i> At least 8 characters</div>
+                        <div class="req-item" id="req-upper"><i class="fas fa-check"></i> 1 uppercase letter</div>
+                        <div class="req-item" id="req-num"><i class="fas fa-check"></i> 1 number</div>
+                        <div class="req-item" id="req-special"><i class="fas fa-check"></i> 1 special character</div>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <button class="btn-primary" id="submitBtn" onclick="handleSubmit()" disabled>
+                    <i class="fas fa-key btn-icon"></i> Update Password
+                </button>
+
+                <!-- Footer -->
+                <div class="footer-note">
+                    <p><i class="fas fa-shield-alt"></i> Secure your account with a strong password</p>
+                    <a class="back-link" href="login.html"><i class="fas fa-arrow-left"></i> Back to login</a>
+                </div>
+            </div>
+
+            <!-- Success State (hidden initially) -->
+            <div class="success-state" id="successState">
+                <div class="success-icon"><i class="fas fa-check"></i></div>
+                <div class="success-title">Password Updated! 🎉</div>
+                <div class="success-sub">Your password has been reset successfully.<br>You can now log in with your new
+                    credentials.</div>
+                <button class="btn-primary" onclick="window.location.href='login.html'">
+                    <i class="fas fa-arrow-right btn-icon"></i> Continue to Login
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script>
+        // ===== DOODLES =====
+        function generateDoodles() {
+            const container = document.getElementById('doodlesContainer');
+            const shapes = [
+                // Book / graduation cap
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M5 12v5c0 1.5 3 3 7 3s7-1.5 7-3v-5"/><path d="M5 12v3c0 1.5 3 3 7 3s7-1.5 7-3v-3"/></svg>`,
+                // Pencil
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>`,
+                // Star
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
+                // Cloud
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg>`,
+                // Sparkle / diamond
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><polygon points="12 2 14 10 22 12 14 14 12 22 10 14 2 12 10 10"/></svg>`,
+                // Moon
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
+                // Hexagon
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><polygon points="12 2 20.5 7 20.5 17 12 22 3.5 17 3.5 7"/></svg>`,
+                // Circle dots (atom)
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="2"/><path d="M12 6c-2.5 0-4.5 1-6 2.5S4 12 4 12c0 0 1 3 3 4.5s3.5 2.5 6 2.5 4.5-1 6-2.5 3-4.5 3-4.5-1-3-3-4.5S14.5 6 12 6z"/></svg>`,
+                // Chart bars
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>`,
+                // Lock
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
+                // Circle
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="9"/></svg>`,
+                // Eye
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+            ];
+            const colors = ['#1F3B4C', '#5B7C99', '#6C8DAA', '#C2D5E6', '#8FABB8'];
+            const floatClasses = ['float', 'float2', ''];
+
+            for (let i = 0; i < 44; i++) {
+                const div = document.createElement('div');
+                const fc = floatClasses[Math.floor(Math.random() * floatClasses.length)];
+                div.className = `doodle${fc ? ' ' + fc : ''}`;
+                const size = 20 + Math.random() * 70;
+                const opacity = 0.05 + Math.random() * 0.09;
+                div.style.cssText = `
+            left:${Math.random() * 100}%;
+            top:${Math.random() * 100}%;
+            width:${size}px; height:${size}px;
+            color:${colors[Math.floor(Math.random() * colors.length)]};
+            opacity:${opacity};
+            transform:rotate(${(Math.random() - 0.5) * 40}deg);
+            animation-delay:${Math.random() * 14}s;
+        `;
+                div.innerHTML = shapes[Math.floor(Math.random() * shapes.length)];
+                container.appendChild(div);
+            }
+        }
+        generateDoodles();
+
+
+        // ===== TOGGLE PASSWORD VISIBILITY =====
+        function toggleVisibility(fieldId, btn) {
+            const input = document.getElementById(fieldId);
+            const icon = btn.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fas fa-eye';
+            } else {
+                input.type = 'password';
+                icon.className = 'fas fa-eye-slash';
+            }
+        }
+
+        // ===== PASSWORD STRENGTH =====
+        function getStrength(pw) {
+            let score = 0;
+            if (pw.length >= 8) score++;
+            if (pw.length >= 12) score++;
+            if (/[A-Z]/.test(pw)) score++;
+            if (/[0-9]/.test(pw)) score++;
+            if (/[^A-Za-z0-9]/.test(pw)) score++;
+            return score; // 0-5
+        }
+
+        const newPassEl = document.getElementById('newPass');
+        const confirmEl = document.getElementById('confirmPass');
+        const otpEl = document.getElementById('otpInput');
+        const submitBtn = document.getElementById('submitBtn');
+        const strengthRow = document.getElementById('strengthRow');
+        const strengthLbl = document.getElementById('strengthLabel');
+        const matchHint = document.getElementById('matchHint');
+        const bars = [document.getElementById('sb1'), document.getElementById('sb2'), document.getElementById('sb3'), document.getElementById('sb4')];
+
+        const reqLen = document.getElementById('req-len');
+        const reqUpper = document.getElementById('req-upper');
+        const reqNum = document.getElementById('req-num');
+        const reqSpecial = document.getElementById('req-special');
+
+        function setReq(el, met) { if (el) el.classList.toggle('met', met); }
+
+        function updateStrengthBar(pw) {
+            const reqBlock = document.getElementById('requirementsBlock');
+            if (!pw) {
+                strengthRow.style.display = 'none';
+                if (reqBlock) reqBlock.style.display = 'none';
+                return;
+            }
+            strengthRow.style.display = 'flex';
+            if (reqBlock) reqBlock.style.display = 'block';
+
+            setReq(reqLen, pw.length >= 8);
+            setReq(reqUpper, /[A-Z]/.test(pw));
+            setReq(reqNum, /[0-9]/.test(pw));
+            setReq(reqSpecial, /[^A-Za-z0-9]/.test(pw));
+
+            const score = getStrength(pw);
+            const filled = score <= 1 ? 1 : score <= 2 ? 2 : score <= 3 ? 3 : 4;
+            const cls = score <= 2 ? 'weak' : score <= 3 ? 'medium' : 'strong';
+            const label = score <= 2 ? 'Weak' : score <= 3 ? 'Fair' : score <= 4 ? 'Good' : 'Strong';
+
+            bars.forEach((b, i) => {
+                b.className = 'strength-bar';
+                if (i < filled) b.classList.add(cls);
+            });
+            strengthLbl.textContent = label;
+            strengthLbl.style.color = cls === 'weak' ? '#F4A261' : cls === 'medium' ? '#82C4A0' : '#4AADA6';
+        }
+
+        function updateMatchHint() {
+            const pw = newPassEl.value;
+            const cpw = confirmEl.value;
+            if (!cpw) { matchHint.textContent = ''; return; }
+            if (pw === cpw) {
+                matchHint.textContent = '✓ Passwords match';
+                matchHint.className = 'match-hint match-ok';
+            } else {
+                matchHint.textContent = '✗ Passwords do not match';
+                matchHint.className = 'match-hint match-err';
+            }
+        }
+
+        function validateForm() {
+            const otp = otpEl.value.trim();
+            const pw = newPassEl.value;
+            const cpw = confirmEl.value;
+            const strong = getStrength(pw) >= 3;
+            const allReqs = pw.length >= 8 && /[A-Z]/.test(pw) && /[0-9]/.test(pw) && /[^A-Za-z0-9]/.test(pw);
+            submitBtn.disabled = !(otp.length >= 4 && pw && pw === cpw && allReqs);
+        }
+
+        newPassEl.addEventListener('input', () => { updateStrengthBar(newPassEl.value); updateMatchHint(); validateForm(); });
+        confirmEl.addEventListener('input', () => { updateMatchHint(); validateForm(); });
+        otpEl.addEventListener('input', () => {
+            otpEl.value = otpEl.value.replace(/\D/g, '').slice(0, 6);
+            validateForm();
+        });
+
+        // ===== SUBMIT =====
+        async function handleSubmit() {
+            if (submitBtn.disabled) return;
+            const otp = otpEl.value.trim();
+            if (otp.length < 6) { otpEl.focus(); return; }
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const email = urlParams.get('email');
+            if (!email) {
+                alert("Email not found in URL. Please go back and try again.");
+                return;
+            }
+
+            const new_password = newPassEl.value;
+
+            // Loading state
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="spinner"></span> Updating...';
+
+            try {
+                const response = await fetch(window.SkillPilotApi.url('/auth/forgot-password/reset'), {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, otp, new_password })
+                });
+
+                let responseData;
+                const contentType = response.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    responseData = await response.json();
+                } else {
+                    responseData = { detail: await response.text() };
+                }
+
+                if (response.ok) {
+                    document.getElementById('formState').style.display = 'none';
+                    const success = document.getElementById('successState');
+                    success.style.display = 'block';
+                } else {
+                    const errorMsg = window.SkillPilotApi.errorMessage(responseData);
+                    alert("Error: " + errorMsg);
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<i class="fas fa-key btn-icon"></i> Update Password';
+                }
+            } catch (err) {
+                console.error(err);
+                alert("Network error. Please try again.");
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-key btn-icon"></i> Update Password';
+            }
+        }
+    </script>
+</body>
+
+</html>

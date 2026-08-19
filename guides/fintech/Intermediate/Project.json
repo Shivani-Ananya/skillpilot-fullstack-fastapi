@@ -1,0 +1,82 @@
+{
+  "domain": "fintech",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_int_1",
+      "title": "Banking APIs and Open Banking",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Banking APIs and Open Banking Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of banking apis and open banking.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of banking apis and open banking",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "banking apis and open banking",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_2",
+      "title": "Fraud Detection",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Fraud Detection Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of fraud detection.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of fraud detection",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "fraud detection",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_3",
+      "title": "Financial Data Analytics",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Financial Data Analytics Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of financial data analytics.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of financial data analytics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "financial data analytics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

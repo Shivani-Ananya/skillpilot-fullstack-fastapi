@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_bas_1",
+      "title": "Game Development Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Game Development Fundamentals — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Game Development Fundamentals — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_2",
+      "title": "Game Design and Game Loops",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Game Design and Game Loops — Reference Guide",
+          "url": "https://docs.godotengine.org/en/stable/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Game Design and Game Loops — Further Reading",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_3",
+      "title": "Unity Basics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Unity Basics — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Unity Basics — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

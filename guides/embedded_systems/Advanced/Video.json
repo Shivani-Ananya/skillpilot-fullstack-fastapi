@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_adv_1",
+      "title": "Embedded Linux",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Embedded Linux — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Embedded+Linux+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Embedded Linux — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Embedded+Linux+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_2",
+      "title": "Real-Time System Design",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Real-Time System Design — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Real-Time+System+Design+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Real-Time System Design — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Real-Time+System+Design+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_3",
+      "title": "Embedded System Security",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Embedded System Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Embedded+System+Security+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Embedded System Security — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Embedded+System+Security+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

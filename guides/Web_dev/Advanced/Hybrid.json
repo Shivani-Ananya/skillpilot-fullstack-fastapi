@@ -1,0 +1,307 @@
+{
+  "domain": "web_development",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_adv_1",
+      "title": "Advanced JavaScript",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "JavaScript Event Loop Explained",
+          "url": "https://www.youtube.com/watch?v=8aGhZQkoFbQ",
+          "duration": 20,
+          "difficulty": 3,
+          "goal": "understand runtime behavior",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Execution Context Deep Dive",
+          "url": "https://www.freecodecamp.org/news/javascript-execution-context/",
+          "read_time": 20,
+          "difficulty": 3,
+          "goal": "deep conceptual clarity",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Event Loop Visualizer",
+          "goal": "implement core concept",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "simulate call stack and queue",
+            "visualize async behavior"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Performance Analysis",
+          "goal": "analyze execution efficiency",
+          "success_criteria": [
+            "correct async execution order",
+            "clear visualization",
+            "no blocking behavior"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_2",
+      "title": "Design Patterns",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "JS Design Patterns Overview",
+          "url": "https://www.youtube.com/watch?v=tv-_1er1mWI",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "learn patterns",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Design Patterns Guide",
+          "url": "https://www.patterns.dev/posts/classic-design-patterns/",
+          "read_time": 25,
+          "difficulty": 3,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Pattern Library",
+          "goal": "implement reusable patterns",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement singleton, factory, observer",
+            "ensure modular structure"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Code Quality Review",
+          "goal": "evaluate architecture",
+          "success_criteria": [
+            "patterns correctly implemented",
+            "code modularity",
+            "reusability ensured"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_3",
+      "title": "Frontend Architecture",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Frontend Architecture Guide",
+          "url": "https://www.youtube.com/watch?v=3pXfC9jV0sE",
+          "duration": 40,
+          "difficulty": 3,
+          "goal": "understand structure",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Scalable Architecture",
+          "url": "https://martinfowler.com/architecture/",
+          "read_time": 25,
+          "difficulty": 3,
+          "goal": "deep architecture insight",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "App Architecture Setup",
+          "goal": "design scalable structure",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "modular folder structure",
+            "clear separation of concerns"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Architecture Review",
+          "goal": "assess scalability",
+          "success_criteria": [
+            "clean structure",
+            "scalable design",
+            "maintainability"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_4",
+      "title": "Advanced React",
+      "order": 4,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "React Performance Optimization",
+          "url": "https://www.youtube.com/watch?v=0ZJgIjIuY7U",
+          "duration": 35,
+          "difficulty": 3,
+          "goal": "learn optimization",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "React Optimization Guide",
+          "url": "https://react.dev/learn/render-and-commit",
+          "read_time": 20,
+          "difficulty": 3,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Optimized React App",
+          "goal": "apply performance techniques",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "use memoization",
+            "implement lazy loading"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Performance Audit",
+          "goal": "measure improvements",
+          "success_criteria": [
+            "reduced re-renders",
+            "improved load time"
+          ]
+        }
+      ]
+    },
+
+    {
+      "subtopic_id": "wd_adv_5",
+      "title": "State Management",
+      "order": 5,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Redux Basics",
+          "url": "https://www.youtube.com/watch?v=poQXNp9ItL4",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "learn global state",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Redux Docs",
+          "url": "https://redux.js.org/introduction/getting-started",
+          "read_time": 25,
+          "difficulty": 3,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Global State App",
+          "goal": "implement complex state",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "normalize state",
+            "manage global store"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "State Flow Review",
+          "goal": "evaluate state logic",
+          "success_criteria": [
+            "no redundant state",
+            "clean data flow"
+          ]
+        }
+      ]
+    },
+
+    {
+      "subtopic_id": "wd_adv_6",
+      "title": "System Design",
+      "order": 6,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Frontend System Design",
+          "url": "https://www.youtube.com/watch?v=V3ZPPPKEipA",
+          "duration": 40,
+          "difficulty": 3,
+          "goal": "learn scaling",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "System Design Guide",
+          "url": "https://martinfowler.com/articles/web-architecture.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "deep architecture",
+          "energy_required": "high"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Design Scalable App",
+          "goal": "design architecture",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "handle high traffic",
+            "optimize performance"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "evaluation",
+          "title": "Scalability Review",
+          "goal": "evaluate system design",
+          "success_criteria": [
+            "scalable architecture",
+            "efficient resource usage"
+          ]
+        }
+      ]
+    }
+
+  ]
+}

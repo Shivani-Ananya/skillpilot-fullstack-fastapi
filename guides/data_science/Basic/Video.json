@@ -1,0 +1,106 @@
+{
+  "domain": "data_science",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "data_science_bas_1",
+      "title": "Data Science Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Data Science Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Data Science Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Data+Science+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Data Science Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of data science fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "data science fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_bas_2",
+      "title": "Python for Data Science",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Python for Data Science — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Python for Data Science — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Python+for+Data+Science+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Python for Data Science Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of python for data science",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "python for data science",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_bas_3",
+      "title": "Statistics Fundamentals",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Statistics Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Statistics Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Statistics+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Statistics Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of statistics fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "statistics fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

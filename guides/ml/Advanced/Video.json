@@ -1,0 +1,106 @@
+{
+  "domain": "ml",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ml_adv_1",
+      "title": "Deep Learning",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Deep Learning — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Deep Learning — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Deep+Learning+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Deep Learning Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of deep learning",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "deep learning",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_adv_2",
+      "title": "MLOps",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "MLOps — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "MLOps — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=MLOps+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "MLOps Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of mlops",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "mlops",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_adv_3",
+      "title": "Model Explainability and Monitoring",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Model Explainability and Monitoring — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Model Explainability and Monitoring — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Model+Explainability+and+Monitoring+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Model Explainability and Monitoring Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of model explainability and monitoring",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "model explainability and monitoring",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "domain": "ui_ux",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ui_ux_adv_1",
+      "title": "Usability Testing",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Usability Testing — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Usability Testing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Usability+Testing+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Usability Testing Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of usability testing",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "usability testing",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_adv_2",
+      "title": "UX Strategy and Information Architecture",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "UX Strategy and Information Architecture — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "UX Strategy and Information Architecture — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=UX+Strategy+and+Information+Architecture+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "UX Strategy and Information Architecture Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of ux strategy and information architecture",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "ux strategy and information architecture",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_adv_3",
+      "title": "Accessibility and Inclusive Design",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Accessibility and Inclusive Design — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Accessibility and Inclusive Design — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Accessibility+and+Inclusive+Design+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Accessibility and Inclusive Design Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of accessibility and inclusive design",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "accessibility and inclusive design",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

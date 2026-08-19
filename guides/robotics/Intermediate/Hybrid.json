@@ -1,0 +1,127 @@
+{
+  "domain": "robotics",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_int_1",
+      "title": "Robot Kinematics",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Robot Kinematics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Kinematics+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of robot kinematics",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Robot Kinematics — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to robot kinematics",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Robot Kinematics Mini Project",
+          "goal": "apply robot kinematics through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of robot kinematics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_2",
+      "title": "Computer Vision for Robots",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Computer Vision for Robots — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Computer+Vision+for+Robots+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of computer vision for robots",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Computer Vision for Robots — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to computer vision for robots",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Computer Vision for Robots Mini Project",
+          "goal": "apply computer vision for robots through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of computer vision for robots",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_3",
+      "title": "ROS Fundamentals",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "ROS Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=ROS+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of ros fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "ROS Fundamentals — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to ros fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "ROS Fundamentals Mini Project",
+          "goal": "apply ros fundamentals through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of ros fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

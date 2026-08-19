@@ -1,0 +1,127 @@
+{
+  "domain": "robotics",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_bas_1",
+      "title": "Robotics Fundamentals",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Robotics Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robotics+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of robotics fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Robotics Fundamentals — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to robotics fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Robotics Fundamentals Mini Project",
+          "goal": "apply robotics fundamentals through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of robotics fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_2",
+      "title": "Robot Sensors and Actuators",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Robot Sensors and Actuators — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Sensors+and+Actuators+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of robot sensors and actuators",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Robot Sensors and Actuators — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to robot sensors and actuators",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Robot Sensors and Actuators Mini Project",
+          "goal": "apply robot sensors and actuators through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of robot sensors and actuators",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_3",
+      "title": "Arduino Robotics",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Arduino Robotics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Arduino+Robotics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of arduino robotics",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Arduino Robotics — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to arduino robotics",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Arduino Robotics Mini Project",
+          "goal": "apply arduino robotics through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of arduino robotics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

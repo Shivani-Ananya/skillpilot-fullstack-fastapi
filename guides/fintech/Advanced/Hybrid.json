@@ -1,0 +1,127 @@
+{
+  "domain": "fintech",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_adv_1",
+      "title": "Algorithmic Trading",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Algorithmic Trading — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Algorithmic+Trading+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of algorithmic trading",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Algorithmic Trading — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to algorithmic trading",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Algorithmic Trading Mini Project",
+          "goal": "apply algorithmic trading through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of algorithmic trading",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_2",
+      "title": "Risk Analytics",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Risk Analytics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Risk+Analytics+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of risk analytics",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Risk Analytics — Reference Guide",
+          "url": "https://www.investor.gov/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to risk analytics",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Risk Analytics Mini Project",
+          "goal": "apply risk analytics through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of risk analytics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_3",
+      "title": "RegTech and Financial Security",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "RegTech and Financial Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=RegTech+and+Financial+Security+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of regtech and financial security",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "RegTech and Financial Security — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to regtech and financial security",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "RegTech and Financial Security Mini Project",
+          "goal": "apply regtech and financial security through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of regtech and financial security",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "domain": "blockchain",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_bas_1",
+      "title": "Blockchain Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Blockchain Fundamentals — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Blockchain Fundamentals — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_bas_2",
+      "title": "Cryptography and Hashing",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Cryptography and Hashing — Reference Guide",
+          "url": "https://ethereum.org/en/developers/docs/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Cryptography and Hashing — Further Reading",
+          "url": "https://docs.openzeppelin.com/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_bas_3",
+      "title": "Wallets and Transactions",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Wallets and Transactions — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Wallets and Transactions — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

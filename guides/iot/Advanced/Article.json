@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_adv_1",
+      "title": "IoT Security",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "IoT Security — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "IoT Security — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_2",
+      "title": "Industrial IoT",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Industrial IoT — Reference Guide",
+          "url": "https://aws.amazon.com/iot/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Industrial IoT — Further Reading",
+          "url": "https://azure.microsoft.com/en-us/products/azure-iot/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_3",
+      "title": "AI at the Edge",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "AI at the Edge — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "AI at the Edge — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

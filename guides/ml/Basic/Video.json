@@ -1,0 +1,106 @@
+{
+  "domain": "ml",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ml_bas_1",
+      "title": "Machine Learning Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Machine Learning Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Machine Learning Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Machine+Learning+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Machine Learning Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of machine learning fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "machine learning fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_bas_2",
+      "title": "Data Preprocessing",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Data Preprocessing — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Data Preprocessing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Data+Preprocessing+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Data Preprocessing Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of data preprocessing",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "data preprocessing",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ml_bas_3",
+      "title": "Supervised and Unsupervised Learning",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Supervised and Unsupervised Learning — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Supervised and Unsupervised Learning — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Supervised+and+Unsupervised+Learning+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Supervised and Unsupervised Learning Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of supervised and unsupervised learning",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "supervised and unsupervised learning",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

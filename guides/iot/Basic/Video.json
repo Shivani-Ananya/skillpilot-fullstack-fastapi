@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_bas_1",
+      "title": "IoT Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "IoT Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IoT+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "IoT Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=IoT+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_2",
+      "title": "Sensors and Actuators",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Sensors and Actuators — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Sensors+and+Actuators+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "Sensors and Actuators — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Sensors+and+Actuators+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_3",
+      "title": "ESP32 and ESP8266",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "ESP32 and ESP8266 — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=ESP32+and+ESP8266+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "ESP32 and ESP8266 — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=ESP32+and+ESP8266+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

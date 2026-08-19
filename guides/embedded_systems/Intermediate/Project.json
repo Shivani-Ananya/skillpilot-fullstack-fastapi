@@ -1,0 +1,82 @@
+{
+  "domain": "embedded_systems",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_int_1",
+      "title": "Timers Interrupts and PWM",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Timers Interrupts and PWM Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of timers interrupts and pwm.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of timers interrupts and pwm",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "timers interrupts and pwm",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_2",
+      "title": "UART SPI and I2C",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "UART SPI and I2C Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of uart spi and i2c.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of uart spi and i2c",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "uart spi and i2c",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_3",
+      "title": "RTOS Fundamentals",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "RTOS Fundamentals Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of rtos fundamentals.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of rtos fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "rtos fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

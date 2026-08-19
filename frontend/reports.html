@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SkillPilot · Reports — Consistency Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FFFDFA;
+            font-family: 'Inter', sans-serif;
+            color: #1F3B4C;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* DOODLES BG — exactly from dashboard */
+        .doodles-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .doodle {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+        }
+        @keyframes floatDoodle {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(3deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .doodle.float {
+            animation: floatDoodle 12s infinite ease-in-out;
+        }
+
+        .app-wrapper {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ========= SIDEBAR — exactly like dashboard ========= */
+        .sidebar {
+            width: 80px;
+            background: rgba(255, 253, 250, 0.88);
+            backdrop-filter: blur(14px);
+            border-right: 1px solid #C2D5E6;
+            transition: width 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            overflow-x: hidden;
+            white-space: nowrap;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            z-index: 30;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 1rem 0 1rem 0;
+            box-shadow: 4px 0 18px rgba(108,141,170,0.08);
+        }
+        .sidebar:hover {
+            width: 250px;
+            background: rgba(255, 253, 250, 0.96);
+        }
+
+        .sidebar-logo {
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin-top: 12px;
+            margin-bottom: 0;
+            height: 120px;
+            min-height: 120px;
+            overflow: visible;
+        }
+
+        .logo-collapsed,
+        .logo-expanded {
+            position: absolute;
+            object-fit: contain;
+            transition:
+                opacity 0.5s ease,
+                transform 0.5s ease;
+        }
+
+        .logo-collapsed {
+            width: 90px;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .logo-expanded {
+            width: 190px;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-collapsed {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-expanded {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .sidebar-nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            align-items: center;
+            gap: 0.25rem;
+        }
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.7rem 1.4rem;
+            border-radius: 2.5rem;
+            color: #1F3B4C;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            opacity: 0.8;
+            width: 100%;
+            margin: 0.2rem 0;
+            position: relative;
+        }
+        .sidebar:hover .nav-item {
+            justify-content: flex-start;
+        }
+        .nav-item .nav-icon {
+            font-size: 1.2rem;
+            min-width: 28px;
+            text-align: center;
+        }
+        .nav-item:hover .nav-icon {
+            transform: scale(1.1);
+            color: #6C8DAA;
+        }
+        .nav-item .nav-label {
+            font-size: 0.9rem;
+            opacity: 0;
+            transform: translateX(-8px);
+            transition: opacity 0.25s ease, transform 0.2s ease;
+        }
+        .sidebar:hover .nav-label {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .nav-item.active {
+            background: #6C8DAA;
+            color: white;
+            opacity: 1;
+            box-shadow: 0 8px 18px rgba(108,141,170,0.3);
+        }
+        .nav-item.active::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 4px;
+            height: 60%;
+            background: #FFFFFF;
+            border-radius: 4px;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 0 8px rgba(255,255,255,0.6);
+        }
+
+        /* MAIN CONTENT — matches dashboard card style */
+        .main-content {
+            flex: 1;
+            padding: 2rem 2rem 2rem 1.8rem;
+            max-width: calc(100% - 80px);
+        }
+
+        .card {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(8px);
+            border-radius: 1.8rem;
+            border: 1px solid #C2D5E6;
+            transition: all 0.25s ease;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02), 0 2px 4px rgba(0, 0, 0, 0.03);
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 22px 30px -14px rgba(108,141,170,0.2);
+            border-color: #C2D5E6;
+        }
+
+        .stats-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.4rem;
+            margin-bottom: 2rem;
+        }
+        .stat-tile {
+            flex: 1;
+            min-width: 150px;
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(4px);
+            border-radius: 1.5rem;
+            padding: 1.2rem 0.8rem;
+            text-align: center;
+            border: 1px solid #C2D5E6;
+            transition: all 0.2s;
+        }
+        .stat-tile:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 253, 250, 0.98);
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #1F3B4C;
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 4px;
+        }
+        .stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            color: #6C8DAA;
+            margin-top: 8px;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 2rem;
+        }
+        .chart-pad {
+            padding: 1.2rem;
+        }
+        .section-title {
+            font-weight: 700;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #1F3B4C;
+            margin-bottom: 1rem;
+            border-left: 3px solid #6C8DAA;
+            padding-left: 0.7rem;
+        }
+        .insight-chip {
+            background: rgba(239, 243, 246, 0.8);
+            border-radius: 2rem;
+            padding: 0.3rem 1rem;
+            font-size: 0.7rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #4A6E87;
+            margin-top: 0.8rem;
+            backdrop-filter: blur(2px);
+        }
+
+        /* Radial heatmap */
+        .radial-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            min-height: 320px;
+        }
+        #radialHeatmapCanvas {
+            max-width: 280px;
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+            transition: filter 0.2s;
+        }
+        .radial-legend {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 16px;
+            font-size: 0.7rem;
+            background: rgba(249, 252, 254, 0.7);
+            padding: 6px 12px;
+            border-radius: 40px;
+            backdrop-filter: blur(2px);
+        }
+        .legend-dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 20px;
+            margin-right: 4px;
+        }
+
+        .progress-bar-bg {
+            background: #EFF3F6;
+            border-radius: 40px;
+            height: 8px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .progress-fill {
+            width: 0%;
+            background: linear-gradient(90deg, #6C8DAA, #8FABB8);
+            height: 100%;
+            border-radius: 40px;
+            transition: width 0.5s ease;
+        }
+        .ai-card {
+            background: rgba(249, 252, 254, 0.9);
+            border-radius: 1.2rem;
+            padding: 0.9rem;
+            border-left: 3px solid #6C8DAA;
+            flex: 1;
+            font-size: 0.85rem;
+            backdrop-filter: blur(4px);
+        }
+        textarea {
+            width: 100%;
+            background: #FFFDFA;
+            border: 1px solid #D6E3EA;
+            border-radius: 1rem;
+            padding: 0.8rem;
+            font-family: 'Inter', monospace;
+            font-size: 0.85rem;
+            resize: vertical;
+        }
+        .suggestion-badge {
+            background: rgba(239, 243, 248, 0.8);
+            padding: 0.25rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.7rem;
+            cursor: pointer;
+            transition: 0.1s;
+            font-weight: 500;
+            color: #3A627A;
+        }
+        .suggestion-badge:hover {
+            background: #D6E3EA;
+        }
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .btn-submit-reflection {
+            background: #6C8DAA;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            font-size: 0.8rem;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-submit-reflection:hover {
+            background: #5B7C99;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(108, 141, 170, 0.3);
+        }
+        .toast-msg {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #1F3B4C;
+            color: white;
+            padding: 0.7rem 1.2rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.2s;
+            pointer-events: none;
+            backdrop-filter: blur(8px);
+        }
+
+        @media (max-width: 800px) {
+            .sidebar {
+                display: none;
+            }
+            .main-content {
+                max-width: 100%;
+                padding: 1.2rem;
+            }
+            .app-wrapper {
+                flex-direction: column;
+            }
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="doodles-bg" id="doodlesContainer"></div>
+<div class="app-wrapper">
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <img src="Logo-2.png" alt="SkillPilot Icon" class="logo-collapsed">
+            <img src="Logo-1.png" alt="SkillPilot Logo" class="logo-expanded">
+        </div>
+        <div class="sidebar-nav">
+            <div class="nav-item" onclick="window.location.href='dashboard.html'"><span class="nav-icon"><i class="fas fa-tachometer-alt"></i></span><span class="nav-label">Dashboard</span></div>
+            <div class="nav-item" onclick="window.location.href='planner.html'"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-label">Planner</span></div>
+            <div class="nav-item" onclick="window.location.href='roadmap.html'"><span class="nav-icon"><i class="fas fa-map"></i></span><span class="nav-label">Roadmap</span></div>
+            <div class="nav-item active" onclick="window.location.href='reports.html'"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-label">Reports</span></div>
+            <div class="nav-item" onclick="window.location.href='profile.html'"><span class="nav-icon"><i class="fas fa-user-circle"></i></span><span class="nav-label">Profile</span></div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <!-- Weekly Summary Card -->
+        <div class="card" style="margin-bottom: 2rem; padding: 1.3rem 1.8rem;">
+            <div class="flex-between">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-robot" style="color: #6C8DAA; font-size: 1.4rem;"></i>
+                    <span style="font-weight: 700;">AI Weekly Summary</span>
+                </div>
+                <i class="fas fa-chart-line" style="color: #6C8DAA;"></i>
+            </div>
+            <div style="margin-top: 12px; font-size: 0.95rem; line-height: 1.45;" id="weeklySummaryText">Loading insights...</div>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="stats-grid">
+            <div class="stat-tile"><div class="stat-number"><span id="totalFocus">--</span><span style="font-size:0.9rem;">h</span></div><div class="stat-label"><i class="far fa-clock"></i> FOCUS TIME</div></div>
+            <div class="stat-tile"><div class="stat-number"><span id="tasksDone">--</span></div><div class="stat-label"><i class="fas fa-check-circle"></i> TASKS DONE</div></div>
+            <div class="stat-tile"><div class="stat-number"><span id="consistencyPct">--</span><span>%</span></div><div class="stat-label"><i class="fas fa-chart-simple"></i> CONSISTENCY</div></div>
+            <div class="stat-tile"><div class="stat-number"><span id="burnoutTrend"><i class="fas fa-arrow-down"></i></span><span style="margin-left:5px;" id="burnoutDelta">--</span></div><div class="stat-label"><i class="fas fa-heartbeat"></i> BURNOUT</div></div>
+        </div>
+
+        <!-- Focus + Burnout Graphs -->
+        <div class="two-col">
+            <div class="card chart-pad">
+                <div class="section-title"><i class="fas fa-chart-column"></i> Daily Focus Time</div>
+                <canvas id="focusChart" width="400" height="200" style="max-height: 200px; width:100%"></canvas>
+                <div class="insight-chip"><i class="fas fa-lightbulb"></i> You focus best between 7–9 PM · peak hours</div>
+            </div>
+            <div class="card chart-pad">
+                <div class="section-title"><i class="fas fa-waveform"></i> Burnout Trend</div>
+                <canvas id="burnoutChart" width="400" height="200" style="max-height: 200px; width:100%"></canvas>
+                <div class="insight-chip" id="burnoutInsight"><i class="fas fa-exclamation-triangle"></i> Most stressed on Wednesday</div>
+            </div>
+        </div>
+
+        <!-- Radial Heatmap + Task Breakdown -->
+        <div class="two-col">
+            <div class="card" style="padding: 1rem 1rem 1.2rem 1rem;">
+                <div class="section-title"><i class="fas fa-chart-pie"></i> Radial Consistency · 4-Week Heatmap</div>
+                <div class="radial-wrapper">
+                    <canvas id="radialHeatmapCanvas" width="400" height="400" style="max-width: 280px; width:100%; height: auto;"></canvas>
+                    <div class="radial-legend">
+                        <span><span class="legend-dot" style="background:#4A6E87;"></span> High</span>
+                        <span><span class="legend-dot" style="background:#6C8DAA;"></span> Medium-High</span>
+                        <span><span class="legend-dot" style="background:#9CB8D0;"></span> Medium</span>
+                        <span><span class="legend-dot" style="background:#C2D5E6;"></span> Low</span>
+                        <span><span class="legend-dot" style="background:#E9F0F4;"></span> Very Low</span>
+                    </div>
+                    <div class="insight-chip" style="margin-top: 8px;"><i class="fas fa-chart-line"></i> Outer rings = recent weeks · Wednesdays show strongest consistency</div>
+                </div>
+            </div>
+            <div class="card" style="padding: 1.2rem;">
+                <div class="section-title"><i class="fas fa-tasks"></i> Task Breakdown</div>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div><div style="font-size:0.7rem; font-weight:600;">CATEGORIES</div><canvas id="categoryDonut" style="max-height:130px;"></canvas></div>
+                    <div><div style="font-size:0.7rem;">COMPLETION RATE</div><div class="progress-bar-bg"><div class="progress-fill" id="completionFill" style="width: 0%;"></div></div><div class="flex-between" style="margin-top:5px;"><span id="completedCountSpan">✔ 0 completed</span><span id="skippedCountSpan">⏸ 0 skipped</span></div></div>
+                    <div style="background:#F9FCFE; border-radius:1rem; padding:0.6rem; font-size:0.75rem;" id="priorityInsight"><i class="fas fa-flag-checkered"></i> High priority: --% · Low priority: --% skipped</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Insights Section -->
+        <div class="card" style="padding: 1.3rem; margin-bottom: 2rem;">
+            <div class="section-title"><i class="fas fa-brain"></i> AI Coach Insights</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem;" id="dynamicAiInsights">
+                <div class="ai-card"><i class="fas fa-sun"></i> High-priority tasks completed 2x faster in the morning (before 11 AM).</div>
+                <div class="ai-card"><i class="fas fa-fire"></i> Burnout spikes after 3+ long tasks → schedule short breaks.</div>
+                <div class="ai-card"><i class="fas fa-trash-alt"></i> Low-priority tasks tend to be skipped → delegate or re-evaluate.</div>
+            </div>
+            <div class="insight-chip" style="margin-top: 12px;" id="extraInsight"><i class="fas fa-microphone-alt"></i> Deep work sessions are 34% longer when starting before 9 AM.</div>
+        </div>
+
+        <!-- Reflection Section -->
+        <div class="card" style="padding: 1.3rem;">
+            <div class="section-title"><i class="fas fa-journal-whills"></i> Reflection Space</div>
+            <div style="margin-bottom: 1rem;">
+                <label style="font-weight:500; font-size:0.85rem;"><i class="far fa-smile"></i> What went well this week?</label>
+                <textarea id="wellInput" rows="2" placeholder="e.g., consistent morning routine, deep work blocks..."></textarea>
+                <div class="flex-between" style="margin-top: 8px;">
+                    <span class="suggestion-badge" data-target="well">Fewer distractions on short tasks</span>
+                    <span class="suggestion-badge" data-target="well">Peak focus on Wednesday & Thursday</span>
+                </div>
+            </div>
+            <div>
+                <label style="font-weight:500; font-size:0.85rem;"><i class="fas fa-hourglass-half"></i> What slowed you down?</label>
+                <textarea id="slowInput" rows="2" placeholder="e.g., task switching, late meetings..."></textarea>
+                <div class="flex-between" style="margin-top: 8px;">
+                    <span class="suggestion-badge" data-target="slow">Burnout increased after 3+ deep work hours</span>
+                    <span class="suggestion-badge" data-target="slow">Afternoon distractions reduced focus by 20%</span>
+                </div>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 0.75rem; margin-top: 1rem;">
+                <span id="reflectionStatus" style="font-size: 0.75rem; color:#6C8DAA;">Your latest reflections will appear here.</span>
+                <button class="btn-submit-reflection" id="submitReflectionBtn">
+                    <i class="fas fa-paper-plane"></i> Submit Reflection
+                </button>
+            </div>
+            <div id="reflectionHistory" style="margin-top: 1rem; display: flex; flex-direction: column; gap: 0.75rem;"></div>
+            <div style="margin-top: 12px; font-size: 0.65rem; text-align: right; color:#7F9BC0;">AI-assisted suggestions</div>
+        </div>
+    </main>
+</div>
+<div id="toastMsg" class="toast-msg"></div>
+
+<script src="js/config.js"></script>
+<script>
+    // ---- Auth guard: same pattern as dashboard-app.js / planner.html ----
+    if (!localStorage.getItem('authToken') && !localStorage.getItem('access_token')) {
+        window.location.href = 'login.html';
+    }
+
+    // ---- Helpers ----
+    function _token() {
+        return localStorage.getItem('authToken') || localStorage.getItem('access_token') || '';
+    }
+    function _base() {
+        return (window.SkillPilotConfig && window.SkillPilotConfig.apiBaseUrl) || '';
+    }
+    function _authHdr() {
+        return { 'Authorization': `Bearer ${_token()}`, 'Content-Type': 'application/json' };
+    }
+
+    // Doodle generation — unchanged from original
+    function generateDoodles() {
+        const container = document.getElementById('doodlesContainer');
+        if (!container) return;
+        const doodleShapes = [
+            `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M5 12v5c0 1.5 3 3 7 3s7-1.5 7-3v-5"/><path d="M5 12v3c0 1.5 3 3 7 3s7-1.5 7-3v-3"/></svg>`,
+            `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16v12H4z"/><path d="M8 6v12"/><path d="M12 6v12"/><path d="M16 6v12"/></svg>`,
+            `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="2"/><path d="M12 6c-2.5 0-4.5 1-6 2.5S4 12 4 12c0 0 1 3 3 4.5s3.5 2.5 6 2.5 4.5-1 6-2.5 3-4.5 3-4.5-1-3-3-4.5S14.5 6 12 6z"/></svg>`,
+            `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>`
+        ];
+        const doodleColors = ['#1F3B4C', '#5B7C99', '#6C8DAA', '#C2D5E6'];
+        for(let i=0; i<42; i++){
+            const div=document.createElement('div');
+            div.className=`doodle ${Math.random()>0.65?'float':''}`;
+            const size = 24 + Math.random() * 64;
+            div.style.cssText=`left:${Math.random()*100}%; top:${Math.random()*100}%; width:${size}px; height:${size}px; color:${doodleColors[Math.floor(Math.random()*doodleColors.length)]}; opacity:0.1; transform:rotate(${(Math.random()-0.5)*35}deg); animation-delay:${Math.random()*12}s;`;
+            div.innerHTML=doodleShapes[Math.floor(Math.random()*doodleShapes.length)];
+            container.appendChild(div);
+        }
+    }
+
+    let focusChartInstance   = null;
+    let burnoutChartInstance = null;
+    let donutChartInstance   = null;
+
+    // ---- Toast (reuses existing #toastMsg element) ----
+    function showToast(msg, isError = false) {
+        const toast = document.getElementById('toastMsg');
+        toast.style.backgroundColor = isError ? '#B54C3C' : '#1E3B4F';
+        toast.textContent = msg;
+        toast.style.opacity = '1';
+        setTimeout(() => { toast.style.opacity = '0'; }, 3000);
+    }
+
+    // ---- Loading states ----
+    // Sets stat tiles to an animated pulse while data fetches.
+    // Reuses existing stat-number elements — no new DOM elements.
+    function showLoadingState() {
+        ['totalFocus','tasksDone','consistencyPct','burnoutDelta'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.style.opacity = '0.35';
+        });
+        document.getElementById('weeklySummaryText').innerHTML =
+            '<i class="fas fa-circle-notch fa-spin" style="color:#6C8DAA;"></i> Analysing your progress…';
+        document.getElementById('dynamicAiInsights').innerHTML =
+            '<div class="ai-card"><i class="fas fa-circle-notch fa-spin" style="color:#6C8DAA;"></i> Generating coach insights…</div>';
+        document.getElementById('extraInsight').innerHTML =
+            '<i class="fas fa-microphone-alt"></i> Loading…';
+    }
+
+    function clearLoadingState() {
+        ['totalFocus','tasksDone','consistencyPct','burnoutDelta'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.style.opacity = '1';
+        });
+    }
+
+    // ---- Empty state ----
+    function renderEmptyState() {
+        clearLoadingState();
+        document.getElementById('totalFocus').innerText = '0';
+        document.getElementById('tasksDone').innerText  = '0';
+        document.getElementById('consistencyPct').innerText = '0';
+        document.getElementById('burnoutDelta').innerText = '—';
+        document.getElementById('burnoutTrend').innerHTML = '<i class="fas fa-minus" style="color:#6C8DAA;"></i>';
+        document.getElementById('weeklySummaryText').innerHTML =
+            '💡 No tasks completed yet — head to the <a href="dashboard.html" style="color:#6C8DAA;font-weight:600;">Dashboard</a> to start your first session!';
+        document.getElementById('completionFill').style.width = '0%';
+        document.getElementById('completedCountSpan').innerHTML = '✔ 0 completed';
+        document.getElementById('skippedCountSpan').innerHTML  = '⏸ 0 skipped';
+        document.getElementById('priorityInsight').innerHTML   = '<i class="fas fa-flag-checkered"></i> Complete tasks to see priority analytics.';
+        document.getElementById('dynamicAiInsights').innerHTML =
+            '<div class="ai-card" style="width:100%;"><i class="fas fa-seedling"></i> Your AI coach is waiting — complete some tasks to unlock personalised insights!</div>';
+        document.getElementById('extraInsight').innerHTML =
+            '<i class="fas fa-microphone-alt"></i> Analytics will populate as you progress through your roadmap.';
+
+        const emptyRadial = [[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0]];
+        drawRadialHeatmap(emptyRadial);
+
+        ['focusChart','burnoutChart','categoryDonut'].forEach(id => {
+            const ctx = document.getElementById(id);
+            if (ctx) {
+                const c = ctx.getContext('2d');
+                c.clearRect(0, 0, ctx.width, ctx.height);
+                c.fillStyle = '#EFF3F6';
+                c.fillRect(0, 0, ctx.width, ctx.height);
+                c.fillStyle = '#6C8DAA';
+                c.font = '13px Inter';
+                c.textAlign = 'center';
+                c.fillText('No data yet', ctx.width / 2, ctx.height / 2);
+            }
+        });
+    }
+
+    // ---- Radial heatmap renderer — unchanged from original ----
+    function drawRadialHeatmap(matrix) {
+        const canvas = document.getElementById('radialHeatmapCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const size = canvas.clientWidth || 280;
+        canvas.width = size;
+        canvas.height = size;
+        const centerX = size/2, centerY = size/2;
+        const maxRadius = size/2 - 12;
+        const weeks = matrix.length;
+        const days = matrix[0]?.length || 7;
+        const angleStep = (Math.PI * 2) / days;
+        const startAngleOffset = -Math.PI/2;
+        const getColor = (val) => {
+            if (val >= 0.8) return '#4A6E87';
+            if (val >= 0.6) return '#6C8DAA';
+            if (val >= 0.4) return '#9CB8D0';
+            if (val >= 0.2) return '#C2D5E6';
+            return '#E9F0F4';
+        };
+        ctx.clearRect(0, 0, size, size);
+        for (let w = 0; w < weeks; w++) {
+            const outerR = maxRadius * (1 - (w / weeks) * 0.35);
+            const innerR = maxRadius * (1 - ((w+1) / weeks) * 0.35);
+            const weekVal = matrix[w];
+            for (let d = 0; d < days; d++) {
+                const start = startAngleOffset + d * angleStep;
+                const end = start + angleStep;
+                const intensity = weekVal[d];
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, outerR, start, end);
+                ctx.arc(centerX, centerY, innerR, end, start, true);
+                ctx.closePath();
+                ctx.fillStyle = getColor(intensity);
+                ctx.fill();
+                ctx.strokeStyle = '#FFFFFF';
+                ctx.lineWidth = 1;
+                ctx.stroke();
+            }
+        }
+        ctx.font = `bold ${Math.max(10, size * 0.035)}px "Inter"`;
+        ctx.fillStyle = '#2C4C6E';
+        const dayLabels = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+        for (let d = 0; d < days; d++) {
+            const angle = startAngleOffset + d * angleStep + angleStep/2;
+            const labelRadius = maxRadius + 12;
+            const x = centerX + labelRadius * Math.cos(angle);
+            const y = centerY + labelRadius * Math.sin(angle);
+            ctx.fillText(dayLabels[d], x-8, y+4);
+        }
+    }
+
+    // ---- Main renderer: populates all UI from the /dashboard API response ----
+    function renderDashboardData(data) {
+        clearLoadingState();
+
+        // Stat tiles
+        document.getElementById('totalFocus').innerText = data.focusTimeTotal;
+        document.getElementById('tasksDone').innerText  = data.tasksDone;
+        // consistencyPct is now an int from the backend — no extra % appended
+        document.getElementById('consistencyPct').innerText = data.consistencyPct;
+        document.getElementById('burnoutDelta').innerHTML = data.burnoutDelta;
+        if (data.burnoutDelta && data.burnoutDelta.includes('-')) {
+            document.getElementById('burnoutTrend').innerHTML = `<i class="fas fa-arrow-down" style="color:#2E7D64;"></i>`;
+        } else {
+            document.getElementById('burnoutTrend').innerHTML = `<i class="fas fa-arrow-up" style="color:#b3543c;"></i>`;
+        }
+
+        document.getElementById('weeklySummaryText').innerHTML = data.weeklySummary;
+
+        const focusDaily   = data.dailyFocus;
+        const burnoutDaily = data.burnoutTrend;
+        const daysArr      = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+
+        // Daily focus bar chart (reuses existing Chart.js instance)
+        if (focusChartInstance) focusChartInstance.destroy();
+        focusChartInstance = new Chart(document.getElementById('focusChart').getContext('2d'), {
+            type: 'bar',
+            data: {
+                labels: daysArr,
+                datasets: [{ label: 'Hours', data: focusDaily, backgroundColor: '#6C8DAA', borderRadius: 8 }]
+            },
+            options: { responsive: true, maintainAspectRatio: true, plugins: { legend: { display: false } } }
+        });
+
+        // Fix hardcoded "7–9 PM" chip — derive best day from real data
+        const maxFocus = Math.max(...focusDaily);
+        const focusChip = document.querySelector('#focusChart').parentElement.querySelector('.insight-chip');
+        if (focusChip) {
+            if (maxFocus > 0) {
+                const bestFocusDay = daysArr[focusDaily.indexOf(maxFocus)];
+                focusChip.innerHTML = `<i class="fas fa-lightbulb"></i> Your strongest focus day is ${bestFocusDay} · ${maxFocus.toFixed(1)}h`;
+            } else {
+                focusChip.innerHTML = `<i class="fas fa-lightbulb"></i> No focus data yet — start a session on the Dashboard`;
+            }
+        }
+
+        // Burnout trend line chart
+        if (burnoutChartInstance) burnoutChartInstance.destroy();
+        burnoutChartInstance = new Chart(document.getElementById('burnoutChart').getContext('2d'), {
+            type: 'line',
+            data: {
+                labels: daysArr,
+                datasets: [{ label: 'Burnout Index', data: burnoutDaily, borderColor: '#B5654A', backgroundColor: 'rgba(181,101,74,0.05)', fill: true, tension: 0.3 }]
+            },
+            options: { responsive: true }
+        });
+
+        // Fix hardcoded "Most stressed on Wednesday" chip
+        const maxBurn    = Math.max(...burnoutDaily);
+        const maxDayIdx  = burnoutDaily.indexOf(maxBurn);
+        document.getElementById('burnoutInsight').innerHTML =
+            maxBurn > 0
+                ? `<i class="fas fa-exclamation-triangle"></i> Most stressed on ${daysArr[maxDayIdx]} · take micro-breaks`
+                : `<i class="fas fa-check-circle" style="color:#2E7D64;"></i> Burnout under control this week`;
+
+        // Radial heatmap
+        drawRadialHeatmap(data.radialMatrix);
+
+        // Category donut chart
+        if (donutChartInstance) donutChartInstance.destroy();
+        donutChartInstance = new Chart(document.getElementById('categoryDonut').getContext('2d'), {
+            type: 'doughnut',
+            data: {
+                labels: data.categoryLabels,
+                datasets: [{ data: data.categoryValues, backgroundColor: ['#4A6E87','#6C8DAA','#9CB8D0','#C2D5E6'] }]
+            },
+            options: { responsive: true, maintainAspectRatio: true, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 9 } } } } }
+        });
+
+        // Completion progress bar
+        const completed  = data.completedTasks;
+        const skipped    = data.skippedTasks;
+        const totalTasks = completed + skipped;
+        const completionPercent = totalTasks > 0 ? Math.round((completed / totalTasks) * 100) : 0;
+        document.getElementById('completionFill').style.width      = `${completionPercent}%`;
+        document.getElementById('completedCountSpan').innerHTML    = `✔ ${completed} completed`;
+        document.getElementById('skippedCountSpan').innerHTML      = `⏸ ${skipped} skipped`;
+        document.getElementById('priorityInsight').innerHTML       =
+            `<i class="fas fa-flag-checkered"></i> High priority: ${data.highPriorityCompletion}% · Low priority: ${data.lowPrioritySkipRate}% skipped`;
+
+        // AI insights
+        const aiContainer = document.getElementById('dynamicAiInsights');
+        if (data.aiInsights && data.aiInsights.length) {
+            aiContainer.innerHTML = data.aiInsights
+                .map(txt => `<div class="ai-card"><i class="fas fa-brain"></i> ${txt}</div>`)
+                .join('');
+        }
+        document.getElementById('extraInsight').innerHTML =
+            `<i class="fas fa-microphone-alt"></i> ${data.extraInsight}`;
+    }
+
+    // ---- Wire /analytics endpoint — enriches the page with extended metrics ----
+    // Called after renderDashboardData() — updates productivity score, streak history,
+    // and the radial chip. All from real PostgreSQL data via the new endpoint.
+    function applyAnalyticsData(analytics) {
+        // Update productivity score in the streak/summary area if a tile exists
+        const prodEl = document.getElementById('productivityScore');
+        if (prodEl) prodEl.innerText = analytics.productivityScore;
+
+        // Fix hardcoded "Wednesdays show strongest consistency" radial chip
+        const radialChip = document.querySelector('.radial-wrapper .insight-chip');
+        if (radialChip) {
+            const days30 = analytics.dailyCompletion;
+            // Find most consistent weekday over last 30 days
+            const dayTotals = [0,0,0,0,0,0,0];
+            const dayDone   = [0,0,0,0,0,0,0];
+            Object.entries(days30).forEach(([dateStr, v]) => {
+                const wd = new Date(dateStr).getDay(); // 0=Sun
+                const idx = wd === 0 ? 6 : wd - 1;    // reindex Mon=0
+                dayTotals[idx] += v.total;
+                dayDone[idx]   += v.done;
+            });
+            const daysArr = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+            let bestDayIdx = 0, bestRate = 0;
+            dayTotals.forEach((total, i) => {
+                const rate = total > 0 ? dayDone[i] / total : 0;
+                if (rate > bestRate) { bestRate = rate; bestDayIdx = i; }
+            });
+            radialChip.innerHTML = bestRate > 0
+                ? `<i class="fas fa-chart-line"></i> Outer rings = recent weeks · ${daysArr[bestDayIdx]}s show strongest consistency`
+                : `<i class="fas fa-chart-line"></i> Outer rings = recent weeks · Complete tasks to see patterns`;
+        }
+
+        // Update weeklySummary chip with streak if present
+        if (analytics.streakDays > 0) {
+            const summary = document.getElementById('weeklySummaryText');
+            if (summary && !summary.innerHTML.includes('🔥')) {
+                summary.innerHTML += ` · 🔥 ${analytics.streakDays}-day streak`;
+            }
+        }
+    }
+
+    // ---- Primary data loader ----
+    async function loadDashboardData() {
+        if (!_token()) {
+            window.location.href = 'login.html';
+            return;
+        }
+
+        showLoadingState();
+
+        try {
+            // Fetch both endpoints in parallel for speed
+            const [dashResp, analyticsResp] = await Promise.all([
+                fetch(`${_base()}/api/reports/dashboard`,  { headers: _authHdr() }),
+                fetch(`${_base()}/api/reports/analytics`,  { headers: _authHdr() })
+            ]);
+
+            if (dashResp.status === 401 || analyticsResp.status === 401) {
+                localStorage.removeItem('authToken');
+                localStorage.removeItem('access_token');
+                window.location.href = 'login.html';
+                return;
+            }
+
+            if (!dashResp.ok) {
+                throw new Error(`Dashboard API returned ${dashResp.status}`);
+            }
+
+            const data = await dashResp.json();
+
+            // Empty state: no tasks at all
+            if (parseInt(data.tasksDone || '0', 10) === 0 && (data.completedTasks || 0) === 0) {
+                renderEmptyState();
+                return;
+            }
+
+            renderDashboardData(data);
+
+            // Enrich with extended analytics if available
+            if (analyticsResp.ok) {
+                const analytics = await analyticsResp.json();
+                applyAnalyticsData(analytics);
+            }
+
+        } catch (err) {
+            console.warn('Reports API failed:', err);
+            showToast('⚠️ Could not load reports — check your connection.', true);
+            clearLoadingState();
+        }
+    }
+
+    // ---- Auto-refresh when user tabs back ----
+    // Charts stay live: navigating to Dashboard → completing a task →
+    // switching back to Reports always shows fresh data.
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+            loadDashboardData();
+        }
+    });
+
+    function escapeHtml(value) {
+        return String(value)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function setReflectionStatus(message, isError = false) {
+        const el = document.getElementById('reflectionStatus');
+        if (!el) return;
+        el.textContent = message;
+        el.style.color = isError ? '#B54C3C' : '#6C8DAA';
+    }
+
+    function setReflectionButtonLoading(isLoading) {
+        const btn = document.getElementById('submitReflectionBtn');
+        if (!btn) return;
+        btn.disabled = isLoading;
+        btn.innerHTML = isLoading
+            ? '<i class="fas fa-circle-notch fa-spin"></i> Saving…'
+            : '<i class="fas fa-paper-plane"></i> Submit Reflection';
+    }
+
+    function renderReflectionHistory(entries) {
+        const container = document.getElementById('reflectionHistory');
+        if (!container) return;
+        if (!entries.length) {
+            container.innerHTML = '<div style="font-size:0.8rem;color:#6C8DAA;">No reflections yet. Your latest entries will appear here.</div>';
+            return;
+        }
+
+        container.innerHTML = entries.map(entry => {
+            const createdAt = entry.created_at ? new Date(entry.created_at).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'just now';
+            const feedback = entry.ai_feedback ? `<div style="margin-top:0.55rem; padding:0.75rem; border-radius:0.8rem; background:#F7FBFD; color:#2C4C6E; font-size:0.82rem;">${escapeHtml(entry.ai_feedback)}</div>` : '<div style="margin-top:0.55rem; font-size:0.8rem; color:#6C8DAA;">Tap “View coaching” to generate a personalised note.</div>';
+            return `
+                <div style="border:1px solid #E8F0F6; border-radius:1rem; padding:0.9rem; background:#fff;">
+                    <div style="display:flex; justify-content:space-between; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+                        <div style="font-size:0.76rem; color:#6C8DAA;">${escapeHtml(createdAt)}</div>
+                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+                            <button data-action="view" data-id="${entry.id}" style="border:none; border-radius:999px; padding:0.45rem 0.75rem; background:#EAF3F8; color:#2C4C6E; cursor:pointer;">View coaching</button>
+                            <button data-action="regenerate" data-id="${entry.id}" style="border:none; border-radius:999px; padding:0.45rem 0.75rem; background:#F2E7D5; color:#8A5A1F; cursor:pointer;">Regenerate</button>
+                            <button data-action="delete" data-id="${entry.id}" style="border:none; border-radius:999px; padding:0.45rem 0.75rem; background:#F9E7E7; color:#B54C3C; cursor:pointer;">Delete</button>
+                        </div>
+                    </div>
+                    <div style="margin-top:0.6rem; color:#2C4C6E; font-size:0.9rem; white-space:pre-wrap;">${escapeHtml(entry.content)}</div>
+                    ${feedback}
+                </div>
+            `;
+        }).join('');
+    }
+
+    async function loadReflectionHistory() {
+        const container = document.getElementById('reflectionHistory');
+        if (!container) return;
+        container.innerHTML = '<div style="font-size:0.8rem;color:#6C8DAA;"><i class="fas fa-circle-notch fa-spin"></i> Loading reflections…</div>';
+        try {
+            const resp = await fetch(`${_base()}/api/v1/reflections?limit=5`, {
+                headers: _authHdr()
+            });
+            if (!resp.ok) throw new Error(`Reflection history returned ${resp.status}`);
+            const entries = await resp.json();
+            renderReflectionHistory(entries);
+        } catch (err) {
+            console.warn('Reflection history failed:', err);
+            setReflectionStatus('Unable to load earlier reflections right now.', true);
+        }
+    }
+
+    async function fetchReflectionCoaching(reflectionId, isRegenerate = false) {
+        const container = document.getElementById('reflectionHistory');
+        if (!container) return;
+        const target = container.querySelector(`[data-id="${reflectionId}"]`)?.closest('div[style*="border:1px solid #E8F0F6"]');
+        if (!target) return;
+        const feedbackBlock = target.querySelector('div[style*="margin-top:0.55rem; padding:0.75rem;"]') || target.querySelector('div[style*="margin-top:0.55rem; font-size:0.8rem;"]');
+        if (feedbackBlock) {
+            feedbackBlock.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Generating coaching…';
+        }
+        try {
+            const path = isRegenerate ? `${_base()}/api/v1/reflections/${reflectionId}/coaching/regenerate` : `${_base()}/api/v1/reflections/${reflectionId}/coaching`;
+            const resp = await fetch(path, { headers: _authHdr(), method: isRegenerate ? 'POST' : 'GET' });
+            if (!resp.ok) throw new Error(`Coaching request returned ${resp.status}`);
+            const data = await resp.json();
+            if (feedbackBlock) {
+                feedbackBlock.innerHTML = `<div style="font-size:0.82rem; color:#2C4C6E; white-space:pre-wrap;">${escapeHtml(data.coaching || 'No coaching returned.')}</div>`;
+            }
+            setReflectionStatus(isRegenerate ? 'Fresh coaching generated.' : 'Coaching loaded.');
+        } catch (err) {
+            console.warn('Coaching fetch failed:', err);
+            if (feedbackBlock) {
+                feedbackBlock.innerHTML = '<div style="color:#B54C3C; font-size:0.8rem;">Coaching is unavailable right now.</div>';
+            }
+            setReflectionStatus('Coaching could not be generated.', true);
+        }
+    }
+
+    async function deleteReflection(reflectionId) {
+        try {
+            const resp = await fetch(`${_base()}/api/v1/reflections/${reflectionId}`, {
+                method: 'DELETE',
+                headers: _authHdr()
+            });
+            if (!resp.ok) throw new Error(`Delete returned ${resp.status}`);
+            setReflectionStatus('Reflection removed.');
+            await loadReflectionHistory();
+        } catch (err) {
+            console.warn('Delete reflection failed:', err);
+            setReflectionStatus('Unable to delete that reflection.', true);
+        }
+    }
+
+    async function submitReflection(wellText, slowText) {
+        if (!wellText.trim() && !slowText.trim()) {
+            showToast("Please write something before submitting.", true);
+            return;
+        }
+        setReflectionButtonLoading(true);
+        setReflectionStatus('Saving your reflection…');
+        const content = [wellText.trim(), slowText.trim()].filter(Boolean).join('\n\n');
+        try {
+            const resp = await fetch(`${_base()}/api/v1/reflections`, {
+                method: 'POST',
+                headers: _authHdr(),
+                body: JSON.stringify({ content })
+            });
+            if (!resp.ok) {
+                if (resp.status === 422) {
+                    showToast("Please add more detail before submitting.", true);
+                    return;
+                }
+                throw new Error(`Reflection save returned ${resp.status}`);
+            }
+            const entry = await resp.json();
+            showToast("✅ Reflection saved! Coaching is being prepared.", false);
+            document.getElementById('wellInput').value = '';
+            document.getElementById('slowInput').value = '';
+            await loadReflectionHistory();
+            await fetchReflectionCoaching(entry.id);
+            setReflectionStatus('Reflection saved and coaching loaded.');
+        } catch (err) {
+            console.warn('Reflection API failed:', err);
+            showToast("Reflection was not saved — please try again.", true);
+            setReflectionStatus('Reflection could not be saved.', true);
+        } finally {
+            setReflectionButtonLoading(false);
+        }
+    }
+
+    function attachSuggestionListeners() {
+        document.querySelectorAll('.suggestion-badge').forEach(badge => {
+            badge.addEventListener('click', () => {
+                const targetId = badge.getAttribute('data-target');
+                const text = badge.innerText;
+                const textarea = document.getElementById(targetId === 'well' ? 'wellInput' : 'slowInput');
+                if (textarea) {
+                    const current = textarea.value;
+                    textarea.value = current ? current + (current.endsWith('.') ? ' ' : '. ') + text : text;
+                }
+            });
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        generateDoodles();
+        loadDashboardData();
+        loadReflectionHistory();
+        attachSuggestionListeners();
+        document.getElementById('submitReflectionBtn').addEventListener('click', () => {
+            submitReflection(document.getElementById('wellInput').value, document.getElementById('slowInput').value);
+        });
+        document.getElementById('reflectionHistory').addEventListener('click', async (event) => {
+            const button = event.target.closest('button[data-action]');
+            if (!button) return;
+            const action = button.getAttribute('data-action');
+            const reflectionId = Number(button.getAttribute('data-id'));
+            if (action === 'view') {
+                await fetchReflectionCoaching(reflectionId, false);
+            } else if (action === 'regenerate') {
+                await fetchReflectionCoaching(reflectionId, true);
+            } else if (action === 'delete') {
+                await deleteReflection(reflectionId);
+            }
+        });
+    });
+</script>
+</body>
+</html>

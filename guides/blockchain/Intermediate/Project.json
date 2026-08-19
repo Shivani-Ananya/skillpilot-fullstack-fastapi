@@ -1,0 +1,82 @@
+{
+  "domain": "blockchain",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_int_1",
+      "title": "Ethereum and Smart Contracts",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Ethereum and Smart Contracts Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of ethereum and smart contracts.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of ethereum and smart contracts",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ethereum and smart contracts",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_2",
+      "title": "Solidity Programming",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Solidity Programming Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of solidity programming.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of solidity programming",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "solidity programming",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_3",
+      "title": "Decentralized Applications",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Decentralized Applications Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of decentralized applications.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of decentralized applications",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "decentralized applications",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

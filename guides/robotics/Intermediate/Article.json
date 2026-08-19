@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_int_1",
+      "title": "Robot Kinematics",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Robot Kinematics — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Robot Kinematics — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_2",
+      "title": "Computer Vision for Robots",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Computer Vision for Robots — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Computer Vision for Robots — Further Reading",
+          "url": "https://navigation.ros.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_3",
+      "title": "ROS Fundamentals",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "ROS Fundamentals — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "ROS Fundamentals — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

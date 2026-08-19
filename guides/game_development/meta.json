@@ -1,0 +1,12 @@
+{
+  "id": "game_development",
+  "name": "Game Development",
+  "desc": "Unity, Unreal, game mechanics, 3D assets",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83c\udfae"
+}

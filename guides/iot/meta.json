@@ -1,0 +1,12 @@
+{
+  "id": "iot",
+  "name": "IoT (Internet of Things)",
+  "desc": "Embedded devices, sensors, connectivity",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83d\udce1"
+}

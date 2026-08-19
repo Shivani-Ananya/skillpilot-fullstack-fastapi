@@ -1,0 +1,82 @@
+{
+  "domain": "embedded_systems",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_bas_1",
+      "title": "Embedded Systems Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Embedded Systems Fundamentals Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of embedded systems fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of embedded systems fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "embedded systems fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_2",
+      "title": "Microcontrollers and GPIO",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Microcontrollers and GPIO Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of microcontrollers and gpio.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of microcontrollers and gpio",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "microcontrollers and gpio",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_3",
+      "title": "Embedded C Basics",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Embedded C Basics Mini Project",
+          "description": "Build a practical Embedded_Systems project applying the core concepts of embedded c basics.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of embedded c basics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "embedded c basics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

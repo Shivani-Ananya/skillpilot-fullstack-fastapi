@@ -1,0 +1,127 @@
+{
+  "domain": "game_development",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_bas_1",
+      "title": "Game Development Fundamentals",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Game Development Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+Development+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of game development fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Game Development Fundamentals — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to game development fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Game Development Fundamentals Mini Project",
+          "goal": "apply game development fundamentals through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of game development fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_2",
+      "title": "Game Design and Game Loops",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Game Design and Game Loops — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+Design+and+Game+Loops+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of game design and game loops",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Game Design and Game Loops — Reference Guide",
+          "url": "https://docs.godotengine.org/en/stable/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to game design and game loops",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Game Design and Game Loops Mini Project",
+          "goal": "apply game design and game loops through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of game design and game loops",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_bas_3",
+      "title": "Unity Basics",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Unity Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Unity+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of unity basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Unity Basics — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to unity basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Unity Basics Mini Project",
+          "goal": "apply unity basics through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of unity basics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

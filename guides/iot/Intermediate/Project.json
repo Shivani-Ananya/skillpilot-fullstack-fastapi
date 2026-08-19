@@ -1,0 +1,82 @@
+{
+  "domain": "iot",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_int_1",
+      "title": "MQTT and IoT Communication",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "MQTT and IoT Communication Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of mqtt and iot communication.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of mqtt and iot communication",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "mqtt and iot communication",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_2",
+      "title": "IoT Cloud Platforms",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "IoT Cloud Platforms Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of iot cloud platforms.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of iot cloud platforms",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "iot cloud platforms",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_3",
+      "title": "Edge Computing",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Edge Computing Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of edge computing.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of edge computing",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "edge computing",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

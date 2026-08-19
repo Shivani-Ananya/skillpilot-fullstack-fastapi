@@ -1,0 +1,123 @@
+{
+  "default": {
+    "steps": [
+      { "icon": "fa-book", "label": "Core Fundamentals", "sub": "build foundations" },
+      { "icon": "fa-microchip", "label": "Guided Practice", "sub": "solve applied tasks" },
+      { "icon": "fa-flask", "label": "Capstone Build", "sub": "ship portfolio project" }
+    ]
+  },
+  "domains": {
+    "web_development": {
+      "steps": [
+        { "icon": "fa-code", "label": "HTML/CSS/JS Basics", "sub": "responsive UI foundations" },
+        { "icon": "fa-server", "label": "Backend + APIs", "sub": "auth, REST, databases" },
+        { "icon": "fa-laptop-code", "label": "Full Web Project", "sub": "deploy production app" }
+      ]
+    },
+    "ui_ux_design": {
+      "steps": [
+        { "icon": "fa-pencil-ruler", "label": "UX Research Basics", "sub": "personas, journeys, pain points" },
+        { "icon": "fa-object-group", "label": "Wireframes to Design System", "sub": "components, tokens, prototyping" },
+        { "icon": "fa-mobile-screen-button", "label": "Usability-tested Product Flow", "sub": "portfolio case study" }
+      ]
+    },
+    "ai_and_ml": {
+      "steps": [
+        { "icon": "fa-brain", "label": "Math + ML Foundations", "sub": "linear algebra, models, evaluation" },
+        { "icon": "fa-robot", "label": "Deep Learning + LLM Workflows", "sub": "training, prompting, fine-tuning basics" },
+        { "icon": "fa-flask", "label": "AI Product Capstone", "sub": "build and demo end-to-end solution" }
+      ]
+    },
+    "data_science": {
+      "steps": [
+        { "icon": "fa-database", "label": "Data Wrangling Basics", "sub": "SQL, pandas, cleaning" },
+        { "icon": "fa-chart-line", "label": "Analysis + Visualization", "sub": "EDA, dashboards, storytelling" },
+        { "icon": "fa-lightbulb", "label": "Business Insight Project", "sub": "decision-ready recommendations" }
+      ]
+    },
+    "cybersecurity": {
+      "steps": [
+        { "icon": "fa-shield-halved", "label": "Security Fundamentals", "sub": "threat model, auth, encryption" },
+        { "icon": "fa-bug", "label": "Vulnerability Practice", "sub": "network scans, OWASP, hardening" },
+        { "icon": "fa-user-shield", "label": "Security Audit Project", "sub": "report and mitigation roadmap" }
+      ]
+    },
+    "cloud_computing": {
+      "steps": [
+        { "icon": "fa-cloud", "label": "Cloud Fundamentals", "sub": "compute, storage, IAM" },
+        { "icon": "fa-network-wired", "label": "Scalable Architectures", "sub": "containers, serverless, observability" },
+        { "icon": "fa-rocket", "label": "Cloud Deployment Project", "sub": "monitor and optimize workload" }
+      ]
+    },
+    "devops": {
+      "steps": [
+        { "icon": "fa-gears", "label": "CI/CD Foundations", "sub": "version control and automation" },
+        { "icon": "fa-box", "label": "Containers + Orchestration", "sub": "Docker, Kubernetes, IaC" },
+        { "icon": "fa-infinity", "label": "Production Pipeline Project", "sub": "reliable release workflow" }
+      ]
+    },
+    "iot_internet_of_things": {
+      "steps": [
+        { "icon": "fa-microchip", "label": "Embedded + Sensor Basics", "sub": "devices, protocols, firmware" },
+        { "icon": "fa-wifi", "label": "Connected System Design", "sub": "MQTT, edge, cloud sync" },
+        { "icon": "fa-satellite-dish", "label": "IoT Prototype Project", "sub": "telemetry dashboard and alerts" }
+      ]
+    },
+    "game_development": {
+      "steps": [
+        { "icon": "fa-gamepad", "label": "Game Programming Basics", "sub": "loops, physics, mechanics" },
+        { "icon": "fa-cubes", "label": "Engine Workflows", "sub": "Unity/Unreal scenes and assets" },
+        { "icon": "fa-trophy", "label": "Playable Game Build", "sub": "publish polished prototype" }
+      ]
+    },
+    "blockchain": {
+      "steps": [
+        { "icon": "fa-link", "label": "Blockchain Fundamentals", "sub": "ledgers, consensus, wallets" },
+        { "icon": "fa-file-contract", "label": "Smart Contract Development", "sub": "Solidity, testing, security checks" },
+        { "icon": "fa-coins", "label": "Web3 dApp Project", "sub": "contract + frontend integration" }
+      ]
+    },
+    "networking": {
+      "steps": [
+        { "icon": "fa-diagram-project", "label": "Network Basics", "sub": "OSI, subnetting, routing" },
+        { "icon": "fa-router", "label": "Infrastructure Configuration", "sub": "switching, troubleshooting, security" },
+        { "icon": "fa-signal", "label": "Network Design Project", "sub": "resilient topology blueprint" }
+      ]
+    },
+    "embedded_systems": {
+      "steps": [
+        { "icon": "fa-memory", "label": "Embedded C Fundamentals", "sub": "timers, interrupts, interfaces" },
+        { "icon": "fa-sliders", "label": "Firmware + RTOS Practice", "sub": "drivers, tasks, optimization" },
+        { "icon": "fa-plug-circle-bolt", "label": "Device Firmware Project", "sub": "hardware-integrated prototype" }
+      ]
+    },
+    "fintech": {
+      "steps": [
+        { "icon": "fa-building-columns", "label": "Finance + Product Basics", "sub": "payments, KYC, risk concepts" },
+        { "icon": "fa-credit-card", "label": "Transaction Systems", "sub": "ledgers, reconciliation, APIs" },
+        { "icon": "fa-chart-column", "label": "FinTech Product Project", "sub": "secure payment workflow demo" }
+      ]
+    },
+    "robotics": {
+      "steps": [
+        { "icon": "fa-robot", "label": "Robotics Foundations", "sub": "kinematics, sensors, control loops" },
+        { "icon": "fa-compass-drafting", "label": "Autonomy + Planning", "sub": "ROS, perception, navigation" },
+        { "icon": "fa-industry", "label": "Robot Task Project", "sub": "simulation or hardware demo" }
+      ]
+    },
+    "ar_vr": {
+      "steps": [
+        { "icon": "fa-vr-cardboard", "label": "Immersive Design Basics", "sub": "3D space, interaction patterns" },
+        { "icon": "fa-cube", "label": "AR/VR Development", "sub": "Unity scenes, gestures, optimization" },
+        { "icon": "fa-glasses", "label": "Immersive Experience Project", "sub": "user-tested XR prototype" }
+      ]
+    },
+    "full_stack_development": {
+      "steps": [
+        { "icon": "fa-layer-group", "label": "Frontend + Backend Core", "sub": "UI, APIs, data modeling" },
+        { "icon": "fa-code-branch", "label": "System Integration", "sub": "auth, testing, deployment" },
+        { "icon": "fa-rocket", "label": "End-to-End App Project", "sub": "production-ready full stack build" }
+      ]
+    }
+  }
+}

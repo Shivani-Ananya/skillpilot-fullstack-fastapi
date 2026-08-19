@@ -1,0 +1,76 @@
+{
+  "domain": "blockchain",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_int_1",
+      "title": "Ethereum and Smart Contracts",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Ethereum and Smart Contracts — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Ethereum+and+Smart+Contracts+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Ethereum and Smart Contracts — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Ethereum+and+Smart+Contracts+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_2",
+      "title": "Solidity Programming",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Solidity Programming — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Solidity+Programming+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Solidity Programming — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Solidity+Programming+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_3",
+      "title": "Decentralized Applications",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Decentralized Applications — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Decentralized+Applications+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Decentralized Applications — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Decentralized+Applications+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

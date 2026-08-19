@@ -1,0 +1,127 @@
+{
+  "domain": "embedded_systems",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_int_1",
+      "title": "Timers Interrupts and PWM",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Timers Interrupts and PWM — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Timers+Interrupts+and+PWM+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of timers interrupts and pwm",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Timers Interrupts and PWM — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to timers interrupts and pwm",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Timers Interrupts and PWM Mini Project",
+          "goal": "apply timers interrupts and pwm through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of timers interrupts and pwm",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_2",
+      "title": "UART SPI and I2C",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "UART SPI and I2C — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=UART+SPI+and+I2C+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of uart spi and i2c",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "UART SPI and I2C — Reference Guide",
+          "url": "https://www.freertos.org/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to uart spi and i2c",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "UART SPI and I2C Mini Project",
+          "goal": "apply uart spi and i2c through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of uart spi and i2c",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_3",
+      "title": "RTOS Fundamentals",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "RTOS Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=RTOS+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of rtos fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "RTOS Fundamentals — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to rtos fundamentals",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "RTOS Fundamentals Mini Project",
+          "goal": "apply rtos fundamentals through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of rtos fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

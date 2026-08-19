@@ -1,0 +1,106 @@
+{
+  "domain": "devops",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "devops_bas_1",
+      "title": "DevOps Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "DevOps Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "DevOps Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=DevOps+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "DevOps Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of devops fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "devops fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_bas_2",
+      "title": "Linux and Shell Basics",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Linux and Shell Basics — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Linux and Shell Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Linux+and+Shell+Basics+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Linux and Shell Basics Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of linux and shell basics",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "linux and shell basics",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_bas_3",
+      "title": "Git and Version Control",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Git and Version Control — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Git and Version Control — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Git+and+Version+Control+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Git and Version Control Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of git and version control",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "git and version control",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

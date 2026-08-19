@@ -1,0 +1,82 @@
+{
+  "domain": "ar_vr",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_int_1",
+      "title": "AR Tracking and Anchors",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "AR Tracking and Anchors Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of ar tracking and anchors.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of ar tracking and anchors",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ar tracking and anchors",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_2",
+      "title": "VR Interaction Design",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "VR Interaction Design Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of vr interaction design.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of vr interaction design",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "vr interaction design",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_3",
+      "title": "XR User Interfaces",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "XR User Interfaces Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of xr user interfaces.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of xr user interfaces",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "xr user interfaces",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

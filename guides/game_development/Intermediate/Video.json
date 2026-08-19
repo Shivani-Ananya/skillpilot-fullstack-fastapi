@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_int_1",
+      "title": "2D Physics and Gameplay",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "2D Physics and Gameplay — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=2D+Physics+and+Gameplay+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "2D Physics and Gameplay — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=2D+Physics+and+Gameplay+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_int_2",
+      "title": "3D Game Development",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "3D Game Development — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=3D+Game+Development+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "3D Game Development — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=3D+Game+Development+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_int_3",
+      "title": "Game UI and Audio",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Game UI and Audio — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Game+UI+and+Audio+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Game UI and Audio — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Game+UI+and+Audio+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

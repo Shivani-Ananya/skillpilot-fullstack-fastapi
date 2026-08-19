@@ -1,0 +1,106 @@
+{
+  "domain": "data_science",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "data_science_adv_1",
+      "title": "Predictive Analytics",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Predictive Analytics — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Predictive Analytics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Predictive+Analytics+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Predictive Analytics Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of predictive analytics",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "predictive analytics",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_adv_2",
+      "title": "Big Data Fundamentals",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Big Data Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Big Data Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Big+Data+Fundamentals+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Big Data Fundamentals Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of big data fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "big data fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_adv_3",
+      "title": "Data Science Project Deployment",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Data Science Project Deployment — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Data Science Project Deployment — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Data+Science+Project+Deployment+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Data Science Project Deployment Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of data science project deployment",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "data science project deployment",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

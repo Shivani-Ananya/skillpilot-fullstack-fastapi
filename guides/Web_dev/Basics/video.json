@@ -1,0 +1,261 @@
+{
+  "domain": "web_development",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_basic_1",
+      "title": "Internet & How Websites Work",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "How the Internet Works in 5 Minutes",
+          "url": "https://www.youtube.com/watch?v=7_LPdttKXPc",
+          "duration": 6,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_2",
+          "title": "What Happens When You Type a URL",
+          "url": "https://www.youtube.com/watch?v=AlkDbnbv7Zk",
+          "duration": 12,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_2",
+      "title": "HTML Basics",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "HTML in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=salY_Sm6mv4",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "HTML Crash Course",
+          "url": "https://www.youtube.com/watch?v=UB1O30fR-EE",
+          "duration": 40,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "HTML Full Course",
+          "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+          "duration": 60,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_3",
+      "title": "HTML Forms & Inputs",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_6",
+          "title": "HTML Forms Basics",
+          "url": "https://www.youtube.com/watch?v=fNcJuPIZ2WE",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_7",
+          "title": "Advanced HTML Forms",
+          "url": "https://www.youtube.com/watch?v=3PHXvlpOkf4",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_4",
+      "title": "CSS Basics",
+      "order": 4,
+      "videos": [
+        {
+          "id": "vid_8",
+          "title": "CSS in 20 Minutes",
+          "url": "https://www.youtube.com/watch?v=1PnVor36_40",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_9",
+          "title": "CSS Crash Course",
+          "url": "https://www.youtube.com/watch?v=yfoY53QXEnI",
+          "duration": 90,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_10",
+          "title": "CSS Box Model Explained",
+          "url": "https://www.youtube.com/watch?v=rIO5326FgPE",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_5",
+      "title": "CSS Layout (Flexbox & Grid)",
+      "order": 5,
+      "videos": [
+        {
+          "id": "vid_11",
+          "title": "Flexbox in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=JJSoEo8JSnc",
+          "duration": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_12",
+          "title": "CSS Grid in 20 Minutes",
+          "url": "https://www.youtube.com/watch?v=jV8B24rSN5o",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_6",
+      "title": "Responsive Design",
+      "order": 6,
+      "videos": [
+        {
+          "id": "vid_13",
+          "title": "Responsive Design in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=srvUrASNj0s",
+          "duration": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_14",
+          "title": "Media Queries Explained",
+          "url": "https://www.youtube.com/watch?v=2KL-z9A56SQ",
+          "duration": 18,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_7",
+      "title": "JavaScript Basics",
+      "order": 7,
+      "videos": [
+        {
+          "id": "vid_15",
+          "title": "JavaScript in 10 Minutes",
+          "url": "https://www.youtube.com/watch?v=upDLs1sn7g4",
+          "duration": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_16",
+          "title": "JavaScript Crash Course",
+          "url": "https://www.youtube.com/watch?v=hdI2bqOjy3c",
+          "duration": 100,
+          "difficulty": 2,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_17",
+          "title": "JS Full Beginner Guide",
+          "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+          "duration": 60,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_8",
+      "title": "DOM Manipulation",
+      "order": 8,
+      "videos": [
+        {
+          "id": "vid_18",
+          "title": "DOM Basics in 15 Minutes",
+          "url": "https://www.youtube.com/watch?v=0ik6X4DJKCc",
+          "duration": 15,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_19",
+          "title": "JavaScript DOM Crash Course",
+          "url": "https://www.youtube.com/watch?v=5fb2aPlgoys",
+          "duration": 60,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_9",
+      "title": "Debugging & Dev Tools",
+      "order": 9,
+      "videos": [
+        {
+          "id": "vid_20",
+          "title": "Chrome DevTools Basics",
+          "url": "https://www.youtube.com/watch?v=x4q86IjJFag",
+          "duration": 30,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_21",
+          "title": "Debugging JavaScript for Beginners",
+          "url": "https://www.youtube.com/watch?v=H0XScE08hy8",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "videos": [
+        {
+          "id": "vid_22",
+          "title": "Build a Landing Page",
+          "url": "https://www.youtube.com/watch?v=gYzHS-n2gqU",
+          "duration": 120,
+          "difficulty": 2,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_23",
+          "title": "Simple Website Project",
+          "url": "https://www.youtube.com/watch?v=3JluqTojuME",
+          "duration": 60,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

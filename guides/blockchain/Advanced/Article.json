@@ -1,0 +1,76 @@
+{
+  "domain": "blockchain",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_adv_1",
+      "title": "Consensus Mechanisms",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Consensus Mechanisms — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Consensus Mechanisms — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_2",
+      "title": "DeFi and Tokenization",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "DeFi and Tokenization — Reference Guide",
+          "url": "https://ethereum.org/en/developers/docs/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "DeFi and Tokenization — Further Reading",
+          "url": "https://docs.openzeppelin.com/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_3",
+      "title": "Blockchain Security",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Blockchain Security — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Blockchain Security — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

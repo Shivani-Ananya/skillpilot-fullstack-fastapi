@@ -1,0 +1,12 @@
+{
+  "name": "skillpilot",
+  "version": "1.0.0",
+  "description": "Static UI files — served by FastAPI (backend/main.py), not Express or Node.",
+  "private": true,
+  "scripts": {
+    "start": "node -e \"console.log('No Express/Node API. From backend folder run: uvicorn main:app --reload --host 127.0.0.1 --port 8000\\nThen open http://127.0.0.1:8000/login.html')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

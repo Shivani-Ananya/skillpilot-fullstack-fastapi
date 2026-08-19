@@ -1,0 +1,245 @@
+{
+  "domain": "web_development",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_int_1",
+      "title": "Advanced JavaScript (ES6+)",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "JavaScript ES6 Features",
+          "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_2",
+          "title": "Closures Explained",
+          "url": "https://www.youtube.com/watch?v=3a0I8ICR1Vg",
+          "duration": 18,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_3",
+          "title": "Async JavaScript (Promises & Async/Await)",
+          "url": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+          "duration": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_2",
+      "title": "DOM Deep Dive & Events",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_4",
+          "title": "Advanced DOM Manipulation",
+          "url": "https://www.youtube.com/watch?v=y17RuWkWdn8",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Event Delegation in JavaScript",
+          "url": "https://www.youtube.com/watch?v=ZiVYzU0O3W8",
+          "duration": 15,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_3",
+      "title": "Git & GitHub",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_6",
+          "title": "Git & GitHub Crash Course",
+          "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+          "duration": 70,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_7",
+          "title": "Git Branching Explained",
+          "url": "https://www.youtube.com/watch?v=QV0kVNvkMxc",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_4",
+      "title": "Advanced CSS & UI",
+      "order": 4,
+      "videos": [
+        {
+          "id": "vid_8",
+          "title": "CSS Animations & Transitions",
+          "url": "https://www.youtube.com/watch?v=zHUpx90NerM",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_9",
+          "title": "Modern CSS Techniques",
+          "url": "https://www.youtube.com/watch?v=1Rs2ND1ryYc",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_5",
+      "title": "APIs & Fetch",
+      "order": 5,
+      "videos": [
+        {
+          "id": "vid_10",
+          "title": "Fetch API Crash Course",
+          "url": "https://www.youtube.com/watch?v=Oive66jrwBs",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_11",
+          "title": "Working with REST APIs",
+          "url": "https://www.youtube.com/watch?v=GZvSYJDk-us",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_6",
+      "title": "Error Handling & Debugging",
+      "order": 6,
+      "videos": [
+        {
+          "id": "vid_12",
+          "title": "JavaScript Error Handling",
+          "url": "https://www.youtube.com/watch?v=cFTFtuEQ-10",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_13",
+          "title": "Debugging JavaScript Like a Pro",
+          "url": "https://www.youtube.com/watch?v=H0XScE08hy8",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_7",
+      "title": "React Basics",
+      "order": 7,
+      "videos": [
+        {
+          "id": "vid_14",
+          "title": "React JS Crash Course",
+          "url": "https://www.youtube.com/watch?v=w7ejDZ8SWv8",
+          "duration": 90,
+          "difficulty": 2,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_15",
+          "title": "React Components & Props",
+          "url": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_8",
+      "title": "State Management Basics",
+      "order": 8,
+      "videos": [
+        {
+          "id": "vid_16",
+          "title": "React State Explained",
+          "url": "https://www.youtube.com/watch?v=35lXWvCuM8o",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_17",
+          "title": "Lifting State Up in React",
+          "url": "https://www.youtube.com/watch?v=5LrDIWkK_Bc",
+          "duration": 20,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_9",
+      "title": "Authentication Basics",
+      "order": 9,
+      "videos": [
+        {
+          "id": "vid_18",
+          "title": "JWT Authentication Explained",
+          "url": "https://www.youtube.com/watch?v=7Q17ubqLfaM",
+          "duration": 25,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_19",
+          "title": "Login System with JavaScript",
+          "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_10",
+      "title": "Intermediate Project",
+      "order": 10,
+      "videos": [
+        {
+          "id": "vid_20",
+          "title": "Build a React App with API",
+          "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+          "duration": 120,
+          "difficulty": 3,
+          "energy_required": "high"
+        },
+        {
+          "id": "vid_21",
+          "title": "Task Manager App (Frontend)",
+          "url": "https://www.youtube.com/watch?v=3PHXvlpOkf4",
+          "duration": 60,
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    }
+  ]
+}

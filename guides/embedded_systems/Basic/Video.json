@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_bas_1",
+      "title": "Embedded Systems Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Embedded Systems Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Embedded+Systems+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "Embedded Systems Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Embedded+Systems+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_2",
+      "title": "Microcontrollers and GPIO",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Microcontrollers and GPIO — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Microcontrollers+and+GPIO+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "Microcontrollers and GPIO — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Microcontrollers+and+GPIO+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_3",
+      "title": "Embedded C Basics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Embedded C Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Embedded+C+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "Embedded C Basics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Embedded+C+Basics+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

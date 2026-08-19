@@ -1,0 +1,82 @@
+{
+  "domain": "iot",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_adv_1",
+      "title": "IoT Security",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "IoT Security Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of iot security.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of iot security",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "iot security",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_2",
+      "title": "Industrial IoT",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Industrial IoT Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of industrial iot.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of industrial iot",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "industrial iot",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_3",
+      "title": "AI at the Edge",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "AI at the Edge Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of ai at the edge.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of ai at the edge",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ai at the edge",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

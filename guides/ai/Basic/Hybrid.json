@@ -1,0 +1,106 @@
+{
+  "domain": "ai",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ai_bas_1",
+      "title": "Artificial Intelligence Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Artificial Intelligence Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Artificial Intelligence Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Artificial+Intelligence+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Artificial Intelligence Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of artificial intelligence fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "artificial intelligence fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_bas_2",
+      "title": "Search and Problem Solving",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Search and Problem Solving — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Search and Problem Solving — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Search+and+Problem+Solving+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Search and Problem Solving Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of search and problem solving",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "search and problem solving",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_bas_3",
+      "title": "Knowledge Representation",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Knowledge Representation — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Knowledge Representation — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Knowledge+Representation+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Knowledge Representation Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of knowledge representation",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "knowledge representation",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

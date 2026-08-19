@@ -1,0 +1,76 @@
+{
+  "domain": "networking",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_bas_1",
+      "title": "Networking Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Networking Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Networking+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "Networking Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Networking+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_bas_2",
+      "title": "OSI and TCP/IP Models",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "OSI and TCP/IP Models — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=OSI+and+TCP/IP+Models+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "OSI and TCP/IP Models — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=OSI+and+TCP/IP+Models+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_bas_3",
+      "title": "IP Addressing and Subnetting",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "IP Addressing and Subnetting — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IP+Addressing+and+Subnetting+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "IP Addressing and Subnetting — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=IP+Addressing+and+Subnetting+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

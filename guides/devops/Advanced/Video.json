@@ -1,0 +1,106 @@
+{
+  "domain": "devops",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "devops_adv_1",
+      "title": "Kubernetes and Container Orchestration",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Kubernetes and Container Orchestration — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Kubernetes and Container Orchestration — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Kubernetes+and+Container+Orchestration+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Kubernetes and Container Orchestration Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of kubernetes and container orchestration",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "kubernetes and container orchestration",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_adv_2",
+      "title": "DevSecOps",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "DevSecOps — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "DevSecOps — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=DevSecOps+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "DevSecOps Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of devsecops",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "devsecops",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_adv_3",
+      "title": "Site Reliability Engineering",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Site Reliability Engineering — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Site Reliability Engineering — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Site+Reliability+Engineering+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Site Reliability Engineering Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of site reliability engineering",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "site reliability engineering",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

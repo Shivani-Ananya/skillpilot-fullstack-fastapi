@@ -1,0 +1,12 @@
+{
+  "id": "robotics",
+  "name": "Robotics",
+  "desc": "ROS, control systems, automation, computer vision",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83e\udd16"
+}

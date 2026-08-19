@@ -1,0 +1,127 @@
+{
+  "domain": "networking",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_adv_1",
+      "title": "Advanced Routing",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Advanced Routing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Advanced+Routing+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of advanced routing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Advanced Routing — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to advanced routing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Advanced Routing Mini Project",
+          "goal": "apply advanced routing through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of advanced routing",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_2",
+      "title": "Software Defined Networking",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Software Defined Networking — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Software+Defined+Networking+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of software defined networking",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Software Defined Networking — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to software defined networking",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Software Defined Networking Mini Project",
+          "goal": "apply software defined networking through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of software defined networking",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_3",
+      "title": "Network Monitoring and Automation",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Network Monitoring and Automation — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Network+Monitoring+and+Automation+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of network monitoring and automation",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Network Monitoring and Automation — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to network monitoring and automation",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Network Monitoring and Automation Mini Project",
+          "goal": "apply network monitoring and automation through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of network monitoring and automation",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

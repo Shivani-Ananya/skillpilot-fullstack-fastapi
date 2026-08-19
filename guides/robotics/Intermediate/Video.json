@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_int_1",
+      "title": "Robot Kinematics",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Robot Kinematics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Kinematics+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Robot Kinematics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Robot+Kinematics+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_2",
+      "title": "Computer Vision for Robots",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Computer Vision for Robots — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Computer+Vision+for+Robots+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Computer Vision for Robots — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Computer+Vision+for+Robots+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_int_3",
+      "title": "ROS Fundamentals",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "ROS Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=ROS+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "ROS Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=ROS+Fundamentals+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

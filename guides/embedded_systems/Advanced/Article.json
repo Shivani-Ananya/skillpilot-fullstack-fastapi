@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_adv_1",
+      "title": "Embedded Linux",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Embedded Linux — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Embedded Linux — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_2",
+      "title": "Real-Time System Design",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Real-Time System Design — Reference Guide",
+          "url": "https://www.freertos.org/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Real-Time System Design — Further Reading",
+          "url": "https://www.kernel.org/doc/html/latest/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_adv_3",
+      "title": "Embedded System Security",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Embedded System Security — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Embedded System Security — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

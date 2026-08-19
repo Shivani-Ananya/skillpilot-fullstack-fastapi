@@ -1,0 +1,106 @@
+{
+  "domain": "cloud",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "cloud_bas_1",
+      "title": "Cloud Computing Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Cloud Computing Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Cloud Computing Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Computing+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Cloud Computing Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of cloud computing fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "cloud computing fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_bas_2",
+      "title": "Virtualization and Containers",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Virtualization and Containers — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Virtualization and Containers — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Virtualization+and+Containers+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Virtualization and Containers Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of virtualization and containers",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "virtualization and containers",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_bas_3",
+      "title": "Cloud Storage and Databases",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Cloud Storage and Databases — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Cloud Storage and Databases — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Storage+and+Databases+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Cloud Storage and Databases Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of cloud storage and databases",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "cloud storage and databases",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

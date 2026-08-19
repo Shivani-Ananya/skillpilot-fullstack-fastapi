@@ -1,0 +1,76 @@
+{
+  "domain": "blockchain",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_adv_1",
+      "title": "Consensus Mechanisms",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Consensus Mechanisms — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Consensus+Mechanisms+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Consensus Mechanisms — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Consensus+Mechanisms+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_2",
+      "title": "DeFi and Tokenization",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "DeFi and Tokenization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=DeFi+and+Tokenization+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "DeFi and Tokenization — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=DeFi+and+Tokenization+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_3",
+      "title": "Blockchain Security",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Blockchain Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Blockchain+Security+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Blockchain Security — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Blockchain+Security+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SkillPilot · Alive Dashboard — Dusty Blue</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FFFDFA;
+            font-family: 'Inter', sans-serif;
+            color: #1F3B4C;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* FOCUS MODE (fullscreen blur) */
+        body.focus-active .app-wrapper,
+        body.focus-active .doodles-bg {
+            filter: blur(12px);
+            pointer-events: none;
+            transition: filter 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+        body.focus-active {
+            overflow: hidden;
+        }
+        .focus-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(31, 59, 76, 0.75);
+            backdrop-filter: blur(18px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeInScale 0.3s ease-out;
+        }
+        @keyframes fadeInScale {
+            0% { opacity: 0; backdrop-filter: blur(0px); }
+            100% { opacity: 1; backdrop-filter: blur(18px); }
+        }
+        .focus-card {
+            background: #FFFDFA;
+            border-radius: 3rem;
+            max-width: 600px;
+            width: 90%;
+            padding: 2.2rem;
+            text-align: center;
+            box-shadow: 0 40px 70px -20px rgba(0,0,0,0.4);
+        }
+        .focus-timer {
+            font-family: 'Inter', monospace;
+            font-size: 5rem;
+            font-weight: 800;
+            background: #1F3B4C;
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 4rem;
+            color: #FFFDFA;
+            letter-spacing: 6px;
+            margin: 1rem 0;
+        }
+        .focus-btn {
+            background: #F0F4F9;
+            border: none;
+            padding: 0.7rem 1.6rem;
+            border-radius: 3rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .focus-btn-primary { background: #6C8DAA; color: white; }
+        .focus-btn-exit { background: transparent; border: 1.5px solid #6C8DAA; color: #6C8DAA; }
+
+        /* DOODLES BG */
+        .doodles-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .doodle {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+        }
+        @keyframes floatDoodle {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(3deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .doodle.float {
+            animation: floatDoodle 12s infinite ease-in-out;
+        }
+
+        .app-wrapper {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ========= SIDEBAR with LOGO (topmost) ========= */
+        .sidebar {
+            width: 80px;
+            background: rgba(255, 253, 250, 0.88);
+            backdrop-filter: blur(14px);
+            border-right: 1px solid #C2D5E6;
+            transition: width 0.35s ease;
+            overflow-x: hidden;
+            white-space: nowrap;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 30;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 1rem 0 1rem 0;
+            box-shadow: 4px 0 18px rgba(108, 141, 170, 0.08);
+        }
+
+        .sidebar:hover {
+            width: 250px;
+            background: rgba(255, 253, 250, 0.96);
+        }
+
+        /* ---- Logo component (fixed at top, dual-state crossfade) ---- */
+        .sidebar-logo {
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin-top: 12px;
+            margin-bottom: 0;
+            height: 120px;
+            min-height: 120px;
+            overflow: visible;
+        }
+
+        .logo-collapsed,
+        .logo-expanded {
+            position: absolute;
+            object-fit: contain;
+            transition:
+                opacity 0.5s ease,
+                transform 0.5s ease;
+        }
+
+        .logo-collapsed {
+            width: 90px;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .logo-expanded {
+            width: 190px;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-collapsed {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-expanded {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Navigation container — fills remaining space, centers nav items vertically */
+        .sidebar-nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.7rem 1.4rem;
+            border-radius: 2.5rem;
+            color: #1F3B4C;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            opacity: 0.8;
+            width: 100%;
+            margin: 0.2rem 0;
+            position: relative;
+        }
+        .sidebar:hover .nav-item {
+            justify-content: flex-start;
+        }
+        .nav-item .nav-icon {
+            font-size: 1.2rem;
+            min-width: 28px;
+            text-align: center;
+        }
+        .nav-item:hover .nav-icon {
+            transform: scale(1.1);
+            color: #6C8DAA;
+        }
+        .nav-item .nav-label {
+            font-size: 0.9rem;
+            opacity: 0;
+            transform: translateX(-8px);
+            transition: opacity 0.25s ease, transform 0.2s ease;
+        }
+        .sidebar:hover .nav-label {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .nav-item.active {
+            background: #6C8DAA;
+            color: white;
+            opacity: 1;
+            box-shadow: 0 8px 18px rgba(108,141,170,0.3);
+        }
+        .nav-item.active::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 4px;
+            height: 60%;
+            background: #FFFFFF;
+            border-radius: 4px;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 0 8px rgba(255,255,255,0.6);
+        }
+
+        /* MAIN LAYOUT */
+        .main-dashboard {
+            flex: 1;
+            display: flex;
+            padding: 2rem 2rem 2rem 2rem;
+            gap: 2rem;
+            max-width: 1600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        .left-panel {
+            flex: 7;
+            min-width: 280px;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            transition: all 0.2s ease;
+        }
+        .right-panel {
+            flex: 3;
+            min-width: 280px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #leftPanelDefaultContent {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        #expandedTaskContainer {
+            display: none;
+            width: 100%;
+            flex: 1;
+            min-height: 100%;
+            animation: contentFadeIn 0.3s ease forwards;
+        }
+        @keyframes contentFadeIn {
+            0% { opacity: 0; transform: translateY(6px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cards */
+        .hero-card {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(8px);
+            border-radius: 2.2rem;
+            padding: 2rem 2rem;
+            border: 1px solid #C2D5E6;
+            box-shadow: 0 20px 35px -12px rgba(31, 59, 76, 0.12);
+            transition: transform 0.3s ease;
+        }
+        .greeting h2 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #1F3B4C, #6C8DAA);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .handwrite {
+            font-family: 'Covered By Your Grace', cursive;
+            font-size: 1.6rem;
+            color: #6C8DAA;
+            margin-top: 0.2rem;
+        }
+        .hero-stats { display: flex; gap: 1rem; margin-top: 1.2rem; }
+        .badge-glow {
+            background: rgba(108,141,170,0.12);
+            backdrop-filter: blur(4px);
+            border-radius: 60px;
+            padding: 0.4rem 1.2rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            border: 0.5px solid rgba(108,141,170,0.4);
+            display: inline-block;
+        }
+
+        .depth-card {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(8px);
+            border-radius: 1.8rem;
+            border: 1px solid #C2D5E6;
+            padding: 1.5rem;
+            transition: all 0.25s ease;
+        }
+        .depth-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 22px 30px -14px rgba(108,141,170,0.2);
+        }
+        .stats-mini-grid { display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+        .stat-mini-card {
+            background: #FFFDFA;
+            border-radius: 1.5rem;
+            padding: 0.8rem 1rem;
+            flex: 1;
+            text-align: center;
+            border: 1px solid #C2D5E6;
+        }
+        .stat-mini-card .stat-number { font-size: 1.7rem; font-weight: 800; color: #6C8DAA; }
+        .progress-bar-upgraded {
+            background: #EFF3F6;
+            border-radius: 60px;
+            height: 12px;
+            overflow: hidden;
+            margin: 0.8rem 0;
+        }
+        .progress-fill-glow {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #6C8DAA, #8FABB8);
+            border-radius: 60px;
+            transition: width 0.9s cubic-bezier(0.22, 0.97, 0.36, 1);
+        }
+
+        /* ROADMAP */
+        .roadmap-visual-wrap { margin-top: 1rem; }
+        .roadmap-track {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            position: relative;
+        }
+        .roadmap-track::before {
+            content: '';
+            position: absolute;
+            top: 22px;
+            left: 22px;
+            right: 22px;
+            height: 3px;
+            background: linear-gradient(90deg, #6C8DAA 33%, #C2D5E6 33%);
+            border-radius: 4px;
+            z-index: 0;
+        }
+        .roadmap-node-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1;
+            z-index: 1;
+        }
+        .roadmap-node {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #FFFDFA;
+            border: 3px solid #C2D5E6;
+        }
+        .roadmap-node.completed { background: #6C8DAA; border-color: #6C8DAA; color: white; }
+        .roadmap-node.current {
+            background: #FFFDFA;
+            border-color: #6C8DAA;
+            box-shadow: 0 0 0 5px rgba(108,141,170,0.18);
+            animation: pulseNode 2s infinite;
+        }
+        @keyframes pulseNode {
+            0% { box-shadow: 0 0 0 4px rgba(108,141,170,0.15); }
+            100% { box-shadow: 0 0 0 8px rgba(108,141,170,0.08); }
+        }
+        .roadmap-progress-row {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-top: 1rem;
+        }
+        .roadmap-progress-bar {
+            flex: 1;
+            background: #EFF3F6;
+            border-radius: 40px;
+            height: 6px;
+            overflow: hidden;
+        }
+        .roadmap-progress-fill {
+            width: 33%;
+            height: 100%;
+            background: linear-gradient(90deg, #6C8DAA, #8FABB8);
+        }
+
+        /* Burnout card */
+        .score-card {
+            background: rgba(255, 253, 250, 0.96);
+            border-radius: 1.8rem;
+            padding: 1.2rem;
+            text-align: center;
+            border: 1px solid #C2D5E6;
+        }
+        .burnout-score-circle {
+            width: 80px; height: 80px;
+            background: #FFFDFA;
+            border-radius: 50%;
+            margin: 0 auto 0.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #6C8DAA;
+            border: 2px solid #C2D5E6;
+        }
+        .burnout-meter-bg {
+            background: #EFF3F6;
+            border-radius: 50px;
+            height: 8px;
+            width: 100%;
+            margin-top: 0.7rem;
+        }
+        .burnout-fill-score {
+            height: 8px;
+            border-radius: 50px;
+            width: 0%;
+            transition: width 0.5s;
+            background: #6C8DAA;
+        }
+
+        /* TASK CARDS */
+        .right-panel .depth-card {
+            overflow: visible;
+        }
+        #tasksListRender {
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .task-card {
+            background: #FFFDFA;
+            border-radius: 1.4rem;
+            padding: 1rem 1.2rem;
+            margin-bottom: 1rem;
+            border: 1px solid #C2D5E6;
+            border-left-width: 5px;
+            transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            position: relative;
+            overflow: visible;
+        }
+        .task-card:hover {
+            transform: rotate(0.6deg) scale(1.01);
+            box-shadow: 0 18px 28px -12px rgba(31, 59, 76, 0.2), 0 0 0 1px #6C8DAA;
+        }
+        .task-card.priority-high  { border-left-color: #6C8DAA; background: rgba(108,141,170,0.04); }
+        .task-card.priority-medium{ border-left-color: #8FABB8; }
+        .task-card.priority-low   { border-left-color: #C2D5E6; }
+        .task-card.current-highlight {
+            background: #F9FCFE;
+            box-shadow: 0 0 0 2px #6C8DAA, 0 12px 22px -10px rgba(108,141,170,0.3);
+            animation: focusDusty 1.8s infinite alternate;
+        }
+        @keyframes focusDusty {
+            0% { box-shadow: 0 0 0 2px rgba(108,141,170,0.45); }
+            100% { box-shadow: 0 0 0 4px rgba(108,141,170,0.7); }
+        }
+        .task-progress-wrap {
+            margin-top: 0.65rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .task-progress-bar-bg {
+            flex: 1;
+            background: #EFF3F6;
+            border-radius: 40px;
+            height: 6px;
+            overflow: hidden;
+        }
+        .task-progress-fill {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #6C8DAA, #8FABB8);
+            border-radius: 40px;
+            transition: width 0.25s ease;
+        }
+        .task-progress-percent {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: #6C8DAA;
+            min-width: 38px;
+            text-align: right;
+        }
+        .task-meta {
+            font-size: 0.75rem;
+            color: #5B7C99;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            align-items: center;
+        }
+
+        /* EXPANDED VIEW */
+        .expanded-detail-card {
+            background: #FFFDFA;
+            border-radius: 2rem;
+            padding: 1.8rem;
+            box-shadow: 0 24px 48px -12px rgba(0,0,0,0.12);
+            border: 1px solid #C2D5E6;
+            height: 100%;
+        }
+        .expanded-detail-card .modal-split {
+            display: flex;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+        .expanded-detail-card .modal-info { flex: 2; min-width: 220px; }
+        .expanded-detail-card .modal-action {
+            flex: 1.2;
+            background: rgba(255, 253, 250, 0.7);
+            border-radius: 1.8rem;
+            padding: 1.5rem;
+            border: 1px solid #C2D5E6;
+        }
+        .expanded-detail-card .modal-title {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: #1F3B4C;
+        }
+        .btn-action {
+            background: #F0F4F9;
+            border: none;
+            padding: 0.6rem 1rem;
+            border-radius: 2.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-primary { background: #6C8DAA; color: white; }
+        .btn-outline { background: transparent; border: 1.5px solid #6C8DAA; color: #6C8DAA; }
+        .close-expanded {
+            background: none;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            color: #6C8DAA;
+            margin-bottom: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-weight: 600;
+            padding: 0.4rem 0.8rem;
+            border-radius: 2rem;
+        }
+        .task-clone {
+            position: fixed;
+            z-index: 1050;
+            background: #FFFDFA;
+            border-radius: 1.4rem;
+            box-shadow: 0 30px 50px -15px rgba(31, 59, 76, 0.3);
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.05);
+            pointer-events: none;
+            border-left: 5px solid #6C8DAA;
+            overflow: hidden;
+        }
+
+        @media (max-width: 850px) {
+            .main-dashboard { flex-direction: column; }
+            .left-panel, .right-panel { flex: auto; }
+            .expanded-detail-card .modal-split { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<div class="doodles-bg" id="doodlesContainer"></div>
+<div class="app-wrapper">
+    <div class="sidebar">
+            <!-- LOGO AT THE TOPMOST -->
+            <div class="sidebar-logo">
+                <img src="Logo-2.png" alt="SkillPilot Icon" class="logo-collapsed">
+                <img src="Logo-1.png" alt="SkillPilot Logo" class="logo-expanded">
+            </div>
+
+        <!-- NAVIGATION ITEMS (rest, vertically centered) -->
+        <div class="sidebar-nav">
+            <div class="nav-item active" onclick="window.location.href='dashboard.html'"><span class="nav-icon"><i class="fas fa-tachometer-alt"></i></span><span class="nav-label">Dashboard</span></div>
+            <div class="nav-item" onclick="window.location.href='planner.html'"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-label">Planner</span></div>
+            <div class="nav-item" onclick="window.location.href='roadmap.html'"><span class="nav-icon"><i class="fas fa-map"></i></span><span class="nav-label">Roadmap</span></div>
+            <div class="nav-item" onclick="window.location.href='reports.html'"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-label">Reports</span></div>
+            <div class="nav-item" onclick="window.location.href='profile.html'"><span class="nav-icon"><i class="fas fa-user-circle"></i></span><span class="nav-label">Profile</span></div>
+        </div>
+    </div>
+
+    <div class="main-dashboard">
+        <div class="left-panel" id="leftPanel">
+            <div id="leftPanelDefaultContent">
+                <div class="hero-card">
+                    <div class="greeting">
+                        <h2><span id="greetingLead">Good evening</span>, <span id="greetingName">…</span></h2>
+                        <div class="handwrite">your focused space ✧</div>
+                        <div class="hero-stats">
+                            <div class="badge-glow"><i class="fas fa-fire"></i> Streak: <span id="streakCount">0</span> days</div>
+                            <div class="badge-glow"><i class="fas fa-chart-line"></i> Today: <span id="todayCompletionPercent">0</span>%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="depth-card">
+                    <h3><i class="fas fa-chart-simple"></i> Today's progress</h3>
+                    <div class="progress-bar-upgraded"><div class="progress-fill-glow" id="primaryProgressFill"></div></div>
+                    <div class="stats-mini-grid">
+                        <div class="stat-mini-card"><i class="fas fa-check-circle"></i><div><span class="stat-number" id="tasksCompletedNum">0</span><span style="font-size:0.8rem;"> / <span id="totalTasksNum">0</span></span></div><div style="font-size:0.7rem;">tasks done</div></div>
+                        <div class="stat-mini-card"><i class="fas fa-hourglass-half"></i><div><span class="stat-number" id="studyTimeSpan">0h 0m</span></div><div style="font-size:0.7rem;">focused</div></div>
+                        <div class="stat-mini-card"><i class="fas fa-chart-simple"></i><div><span class="stat-number" id="weeklyConsistencySpan">0</span><span style="font-size:0.8rem;">%</span></div><div style="font-size:0.7rem;">consistency</div></div>
+                    </div>
+                </div>
+                <div class="depth-card">
+                    <h3><i class="fas fa-map-signs"></i> Learning roadmap</h3>
+                    <div id="humanRoadmapContainer" class="roadmap-visual-wrap"></div>
+                    <div style="font-size:0.75rem; margin-top:0.8rem;"><i class="fas fa-flag-checkered"></i> Next up: <span id="nextMilestoneHuman">…</span></div>
+                </div>
+                <div class="depth-card">
+                    <h3><i class="fas fa-heartbeat"></i> Burnout score</h3>
+                    <div class="score-card" id="burnoutScoreCard">
+                        <div class="burnout-score-circle" id="burnoutScoreValue">0</div>
+                        <div class="burnout-message" id="burnoutScoreMsg">✨ Feeling balanced</div>
+                        <div class="burnout-meter-bg"><div class="burnout-fill-score" id="burnoutScoreFill"></div></div>
+                        <div id="burnoutAiSuggestion" style="margin-top:0.8rem; font-size:0.75rem;"><i class="fas fa-robot"></i> 💡 Listen to your energy — small breaks help</div>
+                    </div>
+                </div>
+            </div>
+            <div id="expandedTaskContainer" style="flex:1; display:none;"></div>
+        </div>
+
+        <div class="right-panel">
+            <div class="depth-card" style="flex:1; display:flex; flex-direction:column;">
+                <h3 id="todayPlanTitle"><i class="fas fa-list-check"></i> Today's Plan</h3>
+                <div id="tasksListRender" style="margin-top:1rem; flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:0.75rem;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/dashboard-app.js"></script>
+</body>
+</html>

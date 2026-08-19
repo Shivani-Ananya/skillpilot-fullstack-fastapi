@@ -1,0 +1,12 @@
+{
+  "id": "Web_dev",
+  "name": "Web Development",
+  "desc": "Frontend, Backend, APIs, modern frameworks",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basics",
+    "Intermediate"
+  ],
+  "icon": "\ud83c\udf10"
+}

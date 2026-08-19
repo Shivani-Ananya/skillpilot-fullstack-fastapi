@@ -1,0 +1,357 @@
+{
+  "domain": "web_development",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_int_1",
+      "title": "Advanced JavaScript",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "ES6 Features Overview",
+          "url": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+          "duration": 20,
+          "difficulty": 2,
+          "goal": "understand modern JS syntax",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Closures Explained",
+          "url": "https://www.freecodecamp.org/news/closures-in-javascript/",
+          "read_time": 20,
+          "difficulty": 3,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Async Data Loader",
+          "goal": "apply async logic",
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_2",
+      "title": "DOM Deep Dive & Events",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Advanced DOM Manipulation",
+          "url": "https://www.youtube.com/watch?v=y17RuWkWdn8",
+          "duration": 30,
+          "difficulty": 2,
+          "goal": "understand DOM deeply",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Event Delegation Guide",
+          "url": "https://www.freecodecamp.org/news/event-delegation-javascript/",
+          "read_time": 15,
+          "difficulty": 3,
+          "goal": "optimize event handling",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Dynamic List Manager",
+          "goal": "apply DOM logic",
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_3",
+      "title": "Git & GitHub",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Git & GitHub Crash Course",
+          "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+          "duration": 70,
+          "difficulty": 2,
+          "goal": "learn workflow",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Git Workflow Guide",
+          "url": "https://www.atlassian.com/git/tutorials",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "understand collaboration",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Collaborative Repo Setup",
+          "goal": "apply version control",
+          "difficulty": 2,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_4",
+      "title": "Advanced CSS & UI",
+      "order": 4,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "CSS Animations Tutorial",
+          "url": "https://www.youtube.com/watch?v=zHUpx90NerM",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "learn animations",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "CSS Animations Guide (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations",
+          "read_time": 20,
+          "difficulty": 2,
+          "goal": "deepen understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Animated Landing Page",
+          "goal": "apply UI concepts",
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_5",
+      "title": "APIs & Fetch",
+      "order": 5,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Fetch API Crash Course",
+          "url": "https://www.youtube.com/watch?v=Oive66jrwBs",
+          "duration": 20,
+          "difficulty": 2,
+          "goal": "understand API calls",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Fetch API Docs (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+          "read_time": 20,
+          "difficulty": 2,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Weather App",
+          "goal": "apply API integration",
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_6",
+      "title": "Error Handling & Debugging",
+      "order": 6,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Error Handling in JS",
+          "url": "https://www.youtube.com/watch?v=cFTFtuEQ-10",
+          "duration": 20,
+          "difficulty": 2,
+          "goal": "learn error handling",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Debugging JavaScript",
+          "url": "https://www.freecodecamp.org/news/debugging-javascript/",
+          "read_time": 15,
+          "difficulty": 2,
+          "goal": "improve debugging",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Bug Fixing Challenge",
+          "goal": "apply debugging",
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_7",
+      "title": "React Basics",
+      "order": 7,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "React Crash Course",
+          "url": "https://www.youtube.com/watch?v=w7ejDZ8SWv8",
+          "duration": 90,
+          "difficulty": 2,
+          "goal": "learn components",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "React Docs (Learn)",
+          "url": "https://react.dev/learn",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "React To-Do App",
+          "goal": "apply React basics",
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_8",
+      "title": "State Management",
+      "order": 8,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "React State Explained",
+          "url": "https://www.youtube.com/watch?v=35lXWvCuM8o",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand state",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Sharing State Between Components",
+          "url": "https://react.dev/learn/sharing-state-between-components",
+          "read_time": 15,
+          "difficulty": 3,
+          "goal": "deep state flow",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Multi-Component State App",
+          "goal": "apply state management",
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_9",
+      "title": "Authentication Basics",
+      "order": 9,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "JWT Authentication Explained",
+          "url": "https://www.youtube.com/watch?v=7Q17ubqLfaM",
+          "duration": 25,
+          "difficulty": 3,
+          "goal": "understand auth flow",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "JWT Introduction",
+          "url": "https://jwt.io/introduction",
+          "read_time": 15,
+          "difficulty": 3,
+          "goal": "deep understanding",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Login System with Token",
+          "goal": "apply authentication",
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_int_10",
+      "title": "Intermediate Project",
+      "order": 10,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "React App with API",
+          "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+          "duration": 120,
+          "difficulty": 3,
+          "goal": "see full integration",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Build Web App Guide",
+          "url": "https://www.freecodecamp.org/news/how-to-build-a-web-app/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reference architecture",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Full Dashboard App",
+          "goal": "final integration",
+          "difficulty": 3,
+          "energy_required": "high"
+        }
+      ]
+    }
+  ]
+}

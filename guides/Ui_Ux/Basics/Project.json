@@ -1,0 +1,214 @@
+{
+  "domain": "ui_ux",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_basic_1",
+      "title": "UI vs UX Understanding",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Analyze a Popular App",
+          "description": "Pick an app and identify UI elements vs UX decisions",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "requirements": [
+            "list UI components",
+            "identify UX flow",
+            "note good and bad design"
+          ],
+          "skills_covered": ["ui vs ux", "analysis"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_2",
+      "title": "Design Thinking",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Design Thinking Exercise",
+          "description": "Solve a simple problem using design thinking steps",
+          "difficulty": 1,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "requirements": [
+            "define user problem",
+            "create simple solution idea",
+            "outline design steps"
+          ],
+          "skills_covered": ["design thinking"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_3",
+      "title": "User Research",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Create User Persona",
+          "description": "Design a persona for a target user group",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "requirements": [
+            "define user goals",
+            "identify pain points",
+            "create persona profile"
+          ],
+          "skills_covered": ["user research"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_4",
+      "title": "Information Architecture",
+      "order": 4,
+      "projects": [
+        {
+          "id": "proj_4",
+          "title": "Create User Flow",
+          "description": "Design a user flow for a simple app (login, checkout, etc.)",
+          "difficulty": 1,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "requirements": [
+            "map user steps",
+            "create flow diagram"
+          ],
+          "skills_covered": ["user flow", "structure"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_5",
+      "title": "Wireframing",
+      "order": 5,
+      "projects": [
+        {
+          "id": "proj_5",
+          "title": "Low-Fidelity Wireframe",
+          "description": "Create a wireframe for a simple app screen",
+          "difficulty": 1,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "requirements": [
+            "draw layout",
+            "focus on structure not design"
+          ],
+          "skills_covered": ["wireframing"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_6",
+      "title": "UI Design Basics",
+      "order": 6,
+      "projects": [
+        {
+          "id": "proj_6",
+          "title": "Design UI Screen",
+          "description": "Convert wireframe into visual UI with colors and typography",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "requirements": [
+            "apply color palette",
+            "use typography",
+            "maintain hierarchy"
+          ],
+          "skills_covered": ["ui design"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_7",
+      "title": "Figma Basics",
+      "order": 7,
+      "projects": [
+        {
+          "id": "proj_7",
+          "title": "Recreate UI in Figma",
+          "description": "Design a UI screen using Figma tools",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "requirements": [
+            "use frames",
+            "use components",
+            "apply auto layout"
+          ],
+          "skills_covered": ["figma"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_8",
+      "title": "Prototyping",
+      "order": 8,
+      "projects": [
+        {
+          "id": "proj_8",
+          "title": "Clickable Prototype",
+          "description": "Create a basic interactive prototype in Figma",
+          "difficulty": 1,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "requirements": [
+            "link screens",
+            "add transitions"
+          ],
+          "skills_covered": ["prototyping"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_9",
+      "title": "Usability Principles",
+      "order": 9,
+      "projects": [
+        {
+          "id": "proj_9",
+          "title": "UX Audit",
+          "description": "Evaluate an app using usability principles",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "requirements": [
+            "apply heuristics",
+            "identify usability issues"
+          ],
+          "skills_covered": ["usability"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "projects": [
+        {
+          "id": "proj_10",
+          "title": "App Redesign Project",
+          "description": "Redesign an existing app with improved UX",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "requirements": [
+            "research user needs",
+            "create wireframes",
+            "design UI",
+            "build prototype"
+          ],
+          "skills_covered": ["full ux process"]
+        }
+      ]
+    }
+  ]
+}

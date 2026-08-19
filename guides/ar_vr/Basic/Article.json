@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_bas_1",
+      "title": "AR and VR Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "AR and VR Fundamentals — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "AR and VR Fundamentals — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_2",
+      "title": "3D Graphics Basics",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "3D Graphics Basics — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "3D Graphics Basics — Further Reading",
+          "url": "https://developer.apple.com/augmented-reality/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_3",
+      "title": "Unity XR Basics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Unity XR Basics — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Unity XR Basics — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

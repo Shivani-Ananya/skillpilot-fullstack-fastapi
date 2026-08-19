@@ -1,0 +1,106 @@
+{
+  "domain": "ui_ux",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ui_ux_int_1",
+      "title": "User Research and Personas",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "User Research and Personas — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "User Research and Personas — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=User+Research+and+Personas+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "User Research and Personas Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of user research and personas",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "user research and personas",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_int_2",
+      "title": "Wireframing and Prototyping",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Wireframing and Prototyping — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Wireframing and Prototyping — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Wireframing+and+Prototyping+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Wireframing and Prototyping Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of wireframing and prototyping",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "wireframing and prototyping",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_int_3",
+      "title": "Design Systems and Components",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Design Systems and Components — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Design Systems and Components — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Design+Systems+and+Components+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Design Systems and Components Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of design systems and components",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "design systems and components",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

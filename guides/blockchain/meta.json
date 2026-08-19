@@ -1,0 +1,12 @@
+{
+  "id": "blockchain",
+  "name": "Blockchain",
+  "desc": "Smart contracts, Ethereum, Solidity, Web3",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\u26d3\ufe0f"
+}

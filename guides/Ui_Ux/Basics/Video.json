@@ -1,0 +1,237 @@
+{
+  "domain": "ui_ux",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_basic_1",
+      "title": "Introduction to UI vs UX",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "UI vs UX Design Explained",
+          "url": "https://www.youtube.com/watch?v=3Y7KU3bXn1E",
+          "duration": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_2",
+          "title": "What is UX Design?",
+          "url": "https://www.youtube.com/watch?v=Ovj4hFxko7c",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_2",
+      "title": "Design Thinking Process",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Design Thinking Explained",
+          "url": "https://www.youtube.com/watch?v=_r0VX-aU_T8",
+          "duration": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "UX Design Process Full Overview",
+          "url": "https://www.youtube.com/watch?v=9BdtGjoIN4E",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_3",
+      "title": "User Research Basics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_5",
+          "title": "User Research Basics for UX",
+          "url": "https://www.youtube.com/watch?v=Ovj4hFxko7c",
+          "duration": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "User Personas Explained",
+          "url": "https://www.youtube.com/watch?v=u44pBnAn7cM",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_4",
+      "title": "Information Architecture",
+      "order": 4,
+      "videos": [
+        {
+          "id": "vid_7",
+          "title": "Information Architecture Basics",
+          "url": "https://www.youtube.com/watch?v=K5lYjQ8x0X8",
+          "duration": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_8",
+          "title": "User Flow & Sitemap Design",
+          "url": "https://www.youtube.com/watch?v=3q3FV65ZrUs",
+          "duration": 18,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_5",
+      "title": "Wireframing",
+      "order": 5,
+      "videos": [
+        {
+          "id": "vid_9",
+          "title": "Wireframing for Beginners",
+          "url": "https://www.youtube.com/watch?v=qpH7-KFWZRI",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_10",
+          "title": "Low Fidelity vs High Fidelity Wireframes",
+          "url": "https://www.youtube.com/watch?v=8v0k2kRrQ9Q",
+          "duration": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_6",
+      "title": "UI Design Basics",
+      "order": 6,
+      "videos": [
+        {
+          "id": "vid_11",
+          "title": "UI Design Basics (Color, Typography)",
+          "url": "https://www.youtube.com/watch?v=ZbrzdMaumNk",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_12",
+          "title": "Visual Hierarchy Explained",
+          "url": "https://www.youtube.com/watch?v=U2C4zv1k6bQ",
+          "duration": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_7",
+      "title": "Figma Basics",
+      "order": 7,
+      "videos": [
+        {
+          "id": "vid_13",
+          "title": "Figma Tutorial for Beginners",
+          "url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8",
+          "duration": 30,
+          "difficulty": 1,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_14",
+          "title": "Figma Components & Auto Layout",
+          "url": "https://www.youtube.com/watch?v=1pW_sk-2y40",
+          "duration": 20,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_8",
+      "title": "Prototyping",
+      "order": 8,
+      "videos": [
+        {
+          "id": "vid_15",
+          "title": "Figma Prototyping Basics",
+          "url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8",
+          "duration": 15,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_16",
+          "title": "Interactive Prototypes Explained",
+          "url": "https://www.youtube.com/watch?v=4W4LvJnNegY",
+          "duration": 18,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_9",
+      "title": "Usability Principles",
+      "order": 9,
+      "videos": [
+        {
+          "id": "vid_17",
+          "title": "Usability Heuristics Explained",
+          "url": "https://www.youtube.com/watch?v=4b7wF6kC6mE",
+          "duration": 12,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_18",
+          "title": "Good vs Bad UI Design",
+          "url": "https://www.youtube.com/watch?v=3R7Zp9lq8wQ",
+          "duration": 10,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "videos": [
+        {
+          "id": "vid_19",
+          "title": "UI/UX Case Study Walkthrough",
+          "url": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_20",
+          "title": "Design a Mobile App in Figma",
+          "url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8",
+          "duration": 40,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

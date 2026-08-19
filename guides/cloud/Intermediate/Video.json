@@ -1,0 +1,106 @@
+{
+  "domain": "cloud",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "cloud_int_1",
+      "title": "AWS Azure and Google Cloud Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "AWS Azure and Google Cloud Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "AWS Azure and Google Cloud Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AWS+Azure+and+Google+Cloud+Fundamentals+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "AWS Azure and Google Cloud Fundamentals Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of aws azure and google cloud fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "aws azure and google cloud fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_int_2",
+      "title": "Cloud Networking",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Cloud Networking — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Cloud Networking — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Networking+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Cloud Networking Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of cloud networking",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "cloud networking",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_int_3",
+      "title": "Cloud IAM and Security",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Cloud IAM and Security — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Cloud IAM and Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+IAM+and+Security+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Cloud IAM and Security Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of cloud iam and security",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "cloud iam and security",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

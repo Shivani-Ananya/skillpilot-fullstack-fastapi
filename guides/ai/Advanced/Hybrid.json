@@ -1,0 +1,106 @@
+{
+  "domain": "ai",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ai_adv_1",
+      "title": "Generative AI",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Generative AI — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Generative AI — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Generative+AI+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Generative AI Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of generative ai",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "generative ai",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_adv_2",
+      "title": "Large Language Models",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Large Language Models — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Large Language Models — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Large+Language+Models+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Large Language Models Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of large language models",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "large language models",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_adv_3",
+      "title": "AI Ethics and Responsible AI",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "AI Ethics and Responsible AI — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "AI Ethics and Responsible AI — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AI+Ethics+and+Responsible+AI+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "AI Ethics and Responsible AI Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of ai ethics and responsible ai",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "ai ethics and responsible ai",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

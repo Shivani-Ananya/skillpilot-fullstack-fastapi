@@ -1,0 +1,76 @@
+{
+  "domain": "game_development",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_int_1",
+      "title": "2D Physics and Gameplay",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "2D Physics and Gameplay — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "2D Physics and Gameplay — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_int_2",
+      "title": "3D Game Development",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "3D Game Development — Reference Guide",
+          "url": "https://docs.godotengine.org/en/stable/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "3D Game Development — Further Reading",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_int_3",
+      "title": "Game UI and Audio",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Game UI and Audio — Reference Guide",
+          "url": "https://learn.unity.com/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Game UI and Audio — Further Reading",
+          "url": "https://docs.unity3d.com/Manual/index.html",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

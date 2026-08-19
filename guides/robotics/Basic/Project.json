@@ -1,0 +1,82 @@
+{
+  "domain": "robotics",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_bas_1",
+      "title": "Robotics Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Robotics Fundamentals Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of robotics fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of robotics fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "robotics fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_2",
+      "title": "Robot Sensors and Actuators",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Robot Sensors and Actuators Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of robot sensors and actuators.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of robot sensors and actuators",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "robot sensors and actuators",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_3",
+      "title": "Arduino Robotics",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Arduino Robotics Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of arduino robotics.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of arduino robotics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "arduino robotics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "domain": "robotics",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_adv_1",
+      "title": "Autonomous Navigation",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Autonomous Navigation Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of autonomous navigation.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of autonomous navigation",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "autonomous navigation",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_2",
+      "title": "Robot Path Planning",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Robot Path Planning Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of robot path planning.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of robot path planning",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "robot path planning",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_3",
+      "title": "Multi-Robot Systems",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Multi-Robot Systems Mini Project",
+          "description": "Build a practical Robotics project applying the core concepts of multi-robot systems.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of multi-robot systems",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "multi-robot systems",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

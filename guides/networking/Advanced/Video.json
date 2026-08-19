@@ -1,0 +1,76 @@
+{
+  "domain": "networking",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_adv_1",
+      "title": "Advanced Routing",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Advanced Routing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Advanced+Routing+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Advanced Routing — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Advanced+Routing+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_2",
+      "title": "Software Defined Networking",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Software Defined Networking — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Software+Defined+Networking+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Software Defined Networking — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Software+Defined+Networking+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_3",
+      "title": "Network Monitoring and Automation",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Network Monitoring and Automation — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Network+Monitoring+and+Automation+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Network Monitoring and Automation — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Network+Monitoring+and+Automation+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

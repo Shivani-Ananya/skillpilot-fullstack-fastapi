@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_adv_1",
+      "title": "Autonomous Navigation",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Autonomous Navigation — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Autonomous Navigation — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_2",
+      "title": "Robot Path Planning",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Robot Path Planning — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Robot Path Planning — Further Reading",
+          "url": "https://navigation.ros.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_3",
+      "title": "Multi-Robot Systems",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Multi-Robot Systems — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Multi-Robot Systems — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

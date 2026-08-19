@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_int_1",
+      "title": "Timers Interrupts and PWM",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Timers Interrupts and PWM — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Timers+Interrupts+and+PWM+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Timers Interrupts and PWM — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Timers+Interrupts+and+PWM+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_2",
+      "title": "UART SPI and I2C",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "UART SPI and I2C — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=UART+SPI+and+I2C+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "UART SPI and I2C — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=UART+SPI+and+I2C+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_int_3",
+      "title": "RTOS Fundamentals",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "RTOS Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=RTOS+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "RTOS Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=RTOS+Fundamentals+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

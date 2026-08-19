@@ -1,0 +1,76 @@
+{
+  "domain": "embedded_systems",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "embedded_systems_bas_1",
+      "title": "Embedded Systems Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Embedded Systems Fundamentals — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Embedded Systems Fundamentals — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_2",
+      "title": "Microcontrollers and GPIO",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Microcontrollers and GPIO — Reference Guide",
+          "url": "https://www.freertos.org/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Microcontrollers and GPIO — Further Reading",
+          "url": "https://www.kernel.org/doc/html/latest/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "embedded_systems_bas_3",
+      "title": "Embedded C Basics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Embedded C Basics — Reference Guide",
+          "url": "https://www.arm.com/architecture",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Embedded C Basics — Further Reading",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

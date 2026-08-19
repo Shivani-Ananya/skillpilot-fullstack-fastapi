@@ -1,0 +1,127 @@
+{
+  "domain": "robotics",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_adv_1",
+      "title": "Autonomous Navigation",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Autonomous Navigation — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Autonomous+Navigation+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of autonomous navigation",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Autonomous Navigation — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to autonomous navigation",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Autonomous Navigation Mini Project",
+          "goal": "apply autonomous navigation through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of autonomous navigation",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_2",
+      "title": "Robot Path Planning",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Robot Path Planning — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Path+Planning+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of robot path planning",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Robot Path Planning — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to robot path planning",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Robot Path Planning Mini Project",
+          "goal": "apply robot path planning through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of robot path planning",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_3",
+      "title": "Multi-Robot Systems",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Multi-Robot Systems — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Multi-Robot+Systems+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "goal": "understand the fundamentals of multi-robot systems",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Multi-Robot Systems — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 30,
+          "difficulty": 3,
+          "goal": "reinforce concepts related to multi-robot systems",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Multi-Robot Systems Mini Project",
+          "goal": "apply multi-robot systems through a practical implementation",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of multi-robot systems",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

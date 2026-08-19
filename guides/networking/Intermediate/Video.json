@@ -1,0 +1,76 @@
+{
+  "domain": "networking",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_int_1",
+      "title": "Routing and Switching",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Routing and Switching — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Routing+and+Switching+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Routing and Switching — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Routing+and+Switching+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_2",
+      "title": "DNS DHCP and NAT",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "DNS DHCP and NAT — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=DNS+DHCP+and+NAT+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "DNS DHCP and NAT — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=DNS+DHCP+and+NAT+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_3",
+      "title": "Network Security Fundamentals",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Network Security Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Network+Security+Fundamentals+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Network Security Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Network+Security+Fundamentals+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

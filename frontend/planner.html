@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SkillPilot · Planner</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Covered+By+Your+Grace&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FFFDFA;
+            font-family: 'Inter', sans-serif;
+            color: #1F3B4C;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .doodles-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .doodle {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @keyframes floatDoodle {
+            0% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-12px) rotate(3deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        .doodle.float {
+            animation: floatDoodle 12s infinite ease-in-out;
+        }
+
+        .app-wrapper {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ========= SIDEBAR with LOGO (topmost) ========= */
+        .sidebar {
+            width: 80px;
+            background: rgba(255, 253, 250, 0.88);
+            backdrop-filter: blur(14px);
+            border-right: 1px solid #C2D5E6;
+            transition: width 0.35s ease;
+            overflow-x: hidden;
+            white-space: nowrap;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 30;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 1rem 0 1rem 0;
+            box-shadow: 4px 0 18px rgba(108, 141, 170, 0.08);
+        }
+
+        .sidebar:hover {
+            width: 250px;
+            background: rgba(255, 253, 250, 0.96);
+        }
+
+        /* ---- Logo component (fixed at top, dual-state crossfade) ---- */
+        .sidebar-logo {
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin-top: 12px;
+            margin-bottom: 0;
+            height: 120px;
+            min-height: 120px;
+            overflow: visible;
+        }
+
+        .logo-collapsed,
+        .logo-expanded {
+            position: absolute;
+            object-fit: contain;
+            transition:
+                opacity 0.5s ease,
+                transform 0.5s ease;
+        }
+
+        .logo-collapsed {
+            width: 90px;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .logo-expanded {
+            width: 190px;
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-collapsed {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        .sidebar:hover .logo-expanded {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Navigation container — vertically centered in remaining space */
+        .sidebar-nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            gap: 0.25rem;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 1rem;
+            padding: 0.7rem 1.4rem;
+            border-radius: 2.5rem;
+            color: #1F3B4C;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            opacity: 0.8;
+            width: 100%;
+            margin: 0.2rem 0;
+            position: relative;
+        }
+
+        .nav-item .nav-icon {
+            font-size: 1.2rem;
+            min-width: 28px;
+            text-align: center;
+        }
+
+        .nav-item:hover .nav-icon {
+            transform: scale(1.1);
+            color: #6C8DAA;
+        }
+
+        .nav-item .nav-label {
+            font-size: 0.9rem;
+            opacity: 0;
+            transform: translateX(-8px);
+            transition: opacity 0.25s ease, transform 0.2s ease;
+        }
+
+        .sidebar:hover .nav-label {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .nav-item.active {
+            background: #6C8DAA;
+            color: white;
+            opacity: 1;
+            box-shadow: 0 8px 18px rgba(108, 141, 170, 0.3);
+        }
+
+        .nav-item.active::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 4px;
+            height: 60%;
+            background: #FFFFFF;
+            border-radius: 4px;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+        }
+
+
+        .planner-main {
+            flex: 1;
+            padding: 1.8rem 2rem 2rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .header-card {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(8px);
+            border-radius: 2rem;
+            padding: 1.2rem 2rem;
+            border: 1px solid #C2D5E6;
+            box-shadow: 0 12px 24px -12px rgba(31, 59, 76, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .mini-logo-icon {
+            font-size: 1.8rem;
+            color: #6C8DAA;
+        }
+
+        .handwritten {
+            font-family: 'Covered By Your Grace', cursive;
+            color: #6C8DAA;
+            font-size: 1rem;
+        }
+
+        .nav-buttons {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .nav-btn {
+            background: #F0F4F9;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+            color: #1F3B4C;
+        }
+
+        .nav-btn:hover {
+            background: #6C8DAA;
+            color: white;
+            transform: scale(0.96);
+        }
+
+        .today-btn {
+            background: #6C8DAA;
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .today-btn:hover {
+            background: #4F6F8F;
+        }
+
+        #monthYearDisplay {
+            font-weight: 700;
+            font-size: 1.3rem;
+            background: rgba(108, 141, 170, 0.1);
+            padding: 0.2rem 1rem;
+            border-radius: 3rem;
+        }
+
+        .calendar-container {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(8px);
+            border-radius: 2rem;
+            border: 1px solid #C2D5E6;
+            padding: 1.8rem;
+            box-shadow: 0 18px 30px -12px rgba(31, 59, 76, 0.08);
+        }
+
+        .calendar-weekdays {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            margin-bottom: 1rem;
+            padding: 0.5rem 0;
+            text-align: center;
+            font-weight: 700;
+            color: #5B7C99;
+            border-bottom: 1px solid #C2D5E6;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 6px;
+        }
+
+        .calendar-day {
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 1.5rem;
+            min-height: 110px;
+            padding: 0.6rem;
+            transition: all 0.2s ease;
+            border: 1px solid #E2EDF5;
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+            position: relative;
+        }
+
+        .calendar-day.editable:hover {
+            transform: translateY(-2px);
+            background: #FFFDFA;
+            border-color: #6C8DAA;
+            box-shadow: 0 8px 18px rgba(108, 141, 170, 0.15);
+            cursor: pointer;
+        }
+
+        .calendar-day.past-date {
+            background: #F4F7FA;
+            cursor: default;
+            opacity: 0.85;
+        }
+
+        .calendar-day.past-date:hover {
+            transform: none;
+            border-color: #E2EDF5;
+            box-shadow: none;
+        }
+
+        .day-number {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #1F3B4C;
+        }
+
+        .other-month .day-number {
+            opacity: 0.45;
+            color: #8FABB8;
+        }
+
+        .today-border {
+            border: 2px solid #6C8DAA;
+        }
+
+        .task-badge {
+            font-size: 0.7rem;
+            background: #EFF3F6;
+            padding: 0.2rem 0.4rem;
+            border-radius: 1rem;
+            display: inline-block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+            margin-top: 0.2rem;
+            color: #1F3B4C;
+            font-weight: 500;
+            border-left: 3px solid #6C8DAA;
+            transition: all 0.1s;
+            cursor: pointer;
+        }
+
+        .task-badge:hover {
+            background: #E2EDF5;
+        }
+
+        .past-date .task-badge {
+            opacity: 0.7;
+            border-left-color: #A0B8C8;
+        }
+
+        .more-badge {
+            font-size: 0.65rem;
+            color: #6C8DAA;
+            font-weight: 600;
+        }
+
+        .footer-bar {
+            margin-top: 2rem;
+            background: rgba(255, 253, 250, 0.85);
+            backdrop-filter: blur(8px);
+            border-radius: 2rem;
+            padding: 1rem 1.8rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border: 1px solid #C2D5E6;
+        }
+
+        .insight-bubble {
+            background: #F0F4F9;
+            padding: 0.3rem 1rem;
+            border-radius: 3rem;
+            font-size: 0.85rem;
+        }
+
+        .add-sample-btn {
+            background: #6C8DAA;
+            color: white;
+            border: none;
+            padding: 0.4rem 1.2rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .add-sample-btn:hover {
+            background: #4F6F8F;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(31, 59, 76, 0.7);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            visibility: hidden;
+            opacity: 0;
+            transition: all 0.2s ease;
+        }
+
+        .modal-overlay.show {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: #FFFDFA;
+            border-radius: 2rem;
+            max-width: 520px;
+            width: 90%;
+            padding: 1.5rem;
+            border: 1px solid #C2D5E6;
+            box-shadow: 0 30px 50px -20px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .modal-title {
+            font-weight: 800;
+            font-size: 1.3rem;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #8FABB8;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.6rem 1rem;
+            border-radius: 1.2rem;
+            border: 1px solid #C2D5E6;
+            background: #FFFFFF;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-input:disabled {
+            background: #F0F4F9;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+
+        textarea.form-input {
+            resize: vertical;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .past-warning {
+            background: #FEF2E8;
+            border-left: 4px solid #D4A373;
+            padding: 0.7rem;
+            border-radius: 1rem;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            color: #9B6A3C;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.8rem;
+            margin-top: 1.2rem;
+        }
+
+        .btn-save {
+            background: #6C8DAA;
+            color: white;
+            border: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-save.disabled-btn {
+            background: #C2D5E6;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .btn-delete {
+            background: transparent;
+            border: 1px solid #C2D5E6;
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            cursor: pointer;
+        }
+
+        .btn-delete.disabled-del {
+            opacity: 0.4;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        @media (max-width: 800px) {
+            .calendar-day {
+                min-height: 80px;
+            }
+
+            .planner-main {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="doodles-bg" id="doodlesContainer"></div>
+
+    <div class="app-wrapper">
+        <div class="sidebar">
+            <!-- LOGO AT THE TOPMOST -->
+            <div class="sidebar-logo">
+                <img src="Logo-2.png" alt="SkillPilot Icon" class="logo-collapsed">
+                <img src="Logo-1.png" alt="SkillPilot Logo" class="logo-expanded">
+            </div>
+
+            <!-- NAVIGATION ITEMS (rest, vertically centered) -->
+            <div class="sidebar-nav">
+                <div class="nav-item" onclick="window.location.href='dashboard.html'"><span class="nav-icon"><i class="fas fa-tachometer-alt"></i></span><span class="nav-label">Dashboard</span></div>
+                <div class="nav-item active" onclick="window.location.href='planner.html'"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-label">Planner</span></div>
+                <div class="nav-item" onclick="window.location.href='roadmap.html'"><span class="nav-icon"><i class="fas fa-map"></i></span><span class="nav-label">Roadmap</span></div>
+                <div class="nav-item" onclick="window.location.href='reports.html'"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-label">Reports</span></div>
+                <div class="nav-item" onclick="window.location.href='profile.html'"><span class="nav-icon"><i class="fas fa-user-circle"></i></span><span class="nav-label">Profile</span></div>
+            </div>
+        </div>
+
+        <div class="planner-main">
+            <div class="header-card">
+                <div class="header-left">
+                    <i class="fas fa-calendar-alt mini-logo-icon"></i>
+                    <span class="handwritten">view past · plan future</span>
+                </div>
+                <div class="nav-buttons">
+                    <button id="prevMonthBtn" class="nav-btn"><i class="fas fa-chevron-left"></i> Prev</button>
+                    <span id="monthYearDisplay" class="font-semibold">April 2026</span>
+                    <button id="nextMonthBtn" class="nav-btn">Next <i class="fas fa-chevron-right"></i></button>
+                    <button id="todayBtn" class="today-btn"><i class="fas fa-calendar-week"></i> Today</button>
+                </div>
+            </div>
+
+            <div class="calendar-container">
+                <div class="calendar-weekdays">
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                    <div>Sun</div>
+                </div>
+                <div id="calendarGrid" class="calendar-grid"></div>
+            </div>
+
+            <div class="footer-bar">
+                <div class="handwritten"><i class="fas fa-lock"></i> Past dates: VIEW ONLY · Today & future: fully
+                    editable</div>
+                <div id="insightMessage" class="insight-bubble"><i class="fas fa-calendar-day"></i> April 28, 2026 —
+                    focus forward</div>
+                <button id="addFutureSampleBtn" class="add-sample-btn"><i class="fas fa-plus-circle"></i> Add sample
+                    (future)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="taskModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalTitle">Task</h3>
+                <button onclick="closeModal()" class="modal-close">✕</button>
+            </div>
+            <div id="modalDynamicBody" class="modal-body"></div>
+            <div class="modal-footer">
+                <button id="modalSaveBtn" class="btn-save">Save</button>
+                <button id="modalDeleteBtn" class="btn-delete">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script>
+        function generateDoodles() {
+            const container = document.getElementById('doodlesContainer');
+            if (!container) return;
+            const doodleShapes = [
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M5 12v5c0 1.5 3 3 7 3s7-1.5 7-3v-5"/><path d="M5 12v3c0 1.5 3 3 7 3s7-1.5 7-3v-3"/></svg>`,
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16v12H4z"/><path d="M8 6v12"/><path d="M12 6v12"/><path d="M16 6v12"/></svg>`,
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="2"/><path d="M12 6c-2.5 0-4.5 1-6 2.5S4 12 4 12c0 0 1 3 3 4.5s3.5 2.5 6 2.5 4.5-1 6-2.5 3-4.5 3-4.5-1-3-3-4.5S14.5 6 12 6z"/></svg>`,
+                `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>`
+            ];
+            const doodleColors = ['#1F3B4C', '#5B7C99', '#6C8DAA', '#C2D5E6'];
+            for (let i = 0; i < 38; i++) {
+                const div = document.createElement('div');
+                div.className = `doodle ${Math.random() > 0.65 ? 'float' : ''}`;
+                const size = 24 + Math.random() * 64;
+                div.style.cssText = `left:${Math.random() * 100}%; top:${Math.random() * 100}%; width:${size}px; height:${size}px; color:${doodleColors[Math.floor(Math.random() * doodleColors.length)]}; opacity:0.1; transform:rotate(${(Math.random() - 0.5) * 35}deg); animation-delay:${Math.random() * 12}s;`;
+                div.innerHTML = doodleShapes[Math.floor(Math.random() * doodleShapes.length)];
+                container.appendChild(div);
+            }
+        }
+        // ---- Auth guard: redirect unauthenticated users immediately ----
+        // Reuses the same pattern as dashboard-app.js getAuthHeaders()
+        if (!localStorage.getItem('authToken')) {
+            window.location.href = 'login.html';
+        }
+
+        // ---- Shimmer keyframe for loading skeleton (injected once) ----
+        (function () {
+            const s = document.createElement('style');
+            s.textContent = '@keyframes shimmer{0%,100%{opacity:1}50%{opacity:0.4}}';
+            document.head.appendChild(s);
+        })();
+
+        // ---- Toast notification ----
+        // Exact same implementation as login.js showMessage() — same colors,
+        // same timing, same pill style. No new design introduced.
+        function showMessage(message, isError = false) {
+            const existing = document.querySelector('.custom-toast-msg');
+            if (existing) existing.remove();
+            const toast = document.createElement('div');
+            toast.className = 'custom-toast-msg';
+            toast.style.cssText = [
+                'position:fixed', 'bottom:24px', 'left:50%',
+                'transform:translateX(-50%)',
+                `background-color:${isError ? '#1F3B4C' : '#6C8DAA'}`,
+                'color:#FFFDFA', 'padding:10px 22px', 'border-radius:60px',
+                "font-family:'Inter',sans-serif", 'font-size:0.8rem',
+                'font-weight:500', 'backdrop-filter:blur(12px)',
+                'z-index:9999', 'box-shadow:0 6px 14px rgba(0,0,0,0.1)'
+            ].join(';');
+            toast.innerText = message;
+            document.body.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 400);
+            }, 2800);
+        }
+
+        generateDoodles();
+
+        let tasks = [];
+        let currentDisplayDate = new Date();
+        let currentEditingTaskId = null;
+        let currentModalDate = null;
+        let currentIsPastTask = false;
+
+        function getTodayKey() {
+            const d = new Date();
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${y}-${m}-${day}`;
+        }
+
+        function isPastDate(dateStr) {
+            const todayStr = getTodayKey();
+            return dateStr < todayStr;
+        }
+
+        function generateId() { return Date.now() + Math.random() * 10000; }
+
+        // ---- API bridge ----
+        const _apiBase = () => (window.SkillPilotConfig && window.SkillPilotConfig.apiBaseUrl) || '';
+        const _token  = () => localStorage.getItem('authToken') || localStorage.getItem('access_token');
+        const _authHdr = () => ({ 'Authorization': `Bearer ${_token()}`, 'Content-Type': 'application/json' });
+
+        const PlannerApi = {
+            async list() {
+                const r = await fetch(`${_apiBase()}/api/v1/tasks`, { headers: _authHdr() });
+                if (!r.ok) throw new Error('list failed');
+                return r.json();
+            },
+            async create(payload) {
+                const r = await fetch(`${_apiBase()}/api/v1/tasks`, {
+                    method: 'POST', headers: _authHdr(), body: JSON.stringify(payload)
+                });
+                if (!r.ok) throw new Error('create failed');
+                return r.json();
+            },
+            async update(id, payload) {
+                const r = await fetch(`${_apiBase()}/api/v1/tasks/${id}`, {
+                    method: 'PUT', headers: _authHdr(), body: JSON.stringify(payload)
+                });
+                if (!r.ok) throw new Error('update failed');
+                return r.json();
+            },
+            async remove(id) {
+                const r = await fetch(`${_apiBase()}/api/v1/tasks/${id}`, {
+                    method: 'DELETE', headers: _authHdr()
+                });
+                if (r.status !== 204 && !r.ok) throw new Error('delete failed');
+            }
+        };
+
+        // Map backend TaskOut → local task shape.
+        // Returns null for tasks with no assigned_date — those are roadmap-seeded
+        // learning tasks that belong to the dashboard view only.
+        // PostgreSQL is the single source of truth; both pages share user_tasks.
+        function apiToLocal(t) {
+            if (!t.assigned_date) return null;
+            return {
+                id:          t.id,
+                _apiId:      t.id,
+                title:       t.title,
+                description: t.description || '',
+                duration:    t.time_estimate || 30,
+                priority:    t.priority ? t.priority.charAt(0).toUpperCase() + t.priority.slice(1) : 'Medium',
+                category:    t.topic || t.domain || 'General',
+                resources:   Array.isArray(t.resources) ? t.resources.map(r => r.url || r.name || '').join(', ') : '',
+                deadline:    t.assigned_date,
+                status:      t.status || 'pending',
+            };
+        }
+
+        // Map local task shape → backend TaskCreate/TaskUpdate payload
+        function localToApi(task) {
+            return {
+                title:         task.title,
+                description:   task.description || null,
+                time_estimate: parseInt(task.duration) || 30,
+                priority:      (task.priority || 'medium').toLowerCase(),
+                topic:         task.category || 'General',
+                assigned_date: task.deadline || getTodayKey(),
+            };
+        }
+
+        function saveTasks() {
+            localStorage.setItem('skillpilot_planner_fixed_final', JSON.stringify(tasks));
+        }
+
+        async function loadTasks() {
+            // Loading skeleton: reuses .calendar-day CSS class, no new styles
+            const grid = document.getElementById('calendarGrid');
+            if (grid) {
+                grid.innerHTML = Array.from({ length: 35 }, () =>
+                    '<div class="calendar-day" style="animation:shimmer 1.2s ease-in-out infinite;">'
+                    + '<div class="day-number" style="width:22px;height:14px;background:#E2EDF5;border-radius:4px;"></div>'
+                    + '</div>'
+                ).join('');
+            }
+
+            if (_token()) {
+                try {
+                    const apiTasks = await PlannerApi.list();
+                    // filter(Boolean) removes nulls returned by apiToLocal for
+                    // roadmap tasks that have no assigned_date (dashboard's concern).
+                    tasks = apiTasks.map(apiToLocal).filter(Boolean);
+                    saveTasks();
+                    renderCalendar();
+                    updateInsight();
+                    return;
+                } catch (err) {
+                    console.warn('Planner API unavailable, falling back to cache:', err);
+                    showMessage('⚠️ Could not reach server. Showing cached data.', true);
+                }
+            }
+
+            // Offline fallback: show cached tasks only — no hardcoded demo data
+            const stored = localStorage.getItem('skillpilot_planner_fixed_final');
+            if (stored) {
+                try { tasks = JSON.parse(stored); } catch (_) { tasks = []; }
+            } else {
+                tasks = [];
+            }
+            renderCalendar();
+            updateInsight();
+        }
+
+        function updateInsight() {
+            const msgDiv = document.getElementById('insightMessage');
+            const today = getTodayKey();
+            const todayObj = new Date();
+            const options = { month: 'long', day: 'numeric', year: 'numeric' };
+            const readableDate = todayObj.toLocaleDateString('en-US', options);
+            msgDiv.innerHTML = `<i class="fas fa-calendar-day"></i> ${readableDate} — focus forward`;
+        }
+
+        function renderCalendar() {
+            const year = currentDisplayDate.getFullYear();
+            const month = currentDisplayDate.getMonth();
+            const firstDay = new Date(year, month, 1);
+            let startWeekday = firstDay.getDay();
+            let startOffset = startWeekday === 0 ? 6 : startWeekday - 1;
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+            const prevMonthDays = new Date(year, month, 0).getDate();
+
+            const grid = document.getElementById('calendarGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+            let cellCount = 0;
+            const todayKey = getTodayKey();
+
+            for (let i = 0; i < startOffset; i++) {
+                const prevDateNum = prevMonthDays - startOffset + i + 1;
+                let dateStr = `${year}-${String(month).padStart(2, '0')}-${String(prevDateNum).padStart(2, '0')}`;
+                if (month === 0) dateStr = `${year - 1}-12-${String(prevDateNum).padStart(2, '0')}`;
+                const dayTasks = tasks.filter(t => t.deadline === dateStr);
+                const isPast = isPastDate(dateStr);
+                const cell = createDayCell(prevDateNum, true, dateStr, dayTasks, todayKey, isPast);
+                grid.appendChild(cell);
+                cellCount++;
+            }
+
+            for (let d = 1; d <= daysInMonth; d++) {
+                const dateStr = `${year}-${String(month + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                const dayTasks = tasks.filter(t => t.deadline === dateStr);
+                const isPast = isPastDate(dateStr);
+                const cell = createDayCell(d, false, dateStr, dayTasks, todayKey, isPast);
+                grid.appendChild(cell);
+                cellCount++;
+            }
+
+            const remaining = 42 - cellCount;
+            for (let i = 1; i <= remaining; i++) {
+                let nextMonth = month + 2;
+                let nextYear = year;
+                if (nextMonth > 12) { nextMonth = 1; nextYear = year + 1; }
+                let dateStr = `${nextYear}-${String(nextMonth).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
+                const dayTasks = tasks.filter(t => t.deadline === dateStr);
+                const isPast = isPastDate(dateStr);
+                const cell = createDayCell(i, true, dateStr, dayTasks, todayKey, isPast);
+                grid.appendChild(cell);
+            }
+
+            const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+            document.getElementById('monthYearDisplay').innerText = `${monthNames[month]} ${year}`;
+        }
+
+        function createDayCell(dayNum, isOtherMonth, fullDateStr, dayTasks, todayKey, isPast) {
+            const cell = document.createElement('div');
+            cell.className = 'calendar-day';
+            if (isOtherMonth) cell.classList.add('other-month');
+            if (isPast) {
+                cell.classList.add('past-date');
+            } else {
+                cell.classList.add('editable');
+            }
+            if (fullDateStr === todayKey && !isOtherMonth) {
+                cell.classList.add('today-border');
+            }
+
+            const daySpan = document.createElement('div');
+            daySpan.className = 'day-number';
+            daySpan.innerText = dayNum;
+            cell.appendChild(daySpan);
+
+            const taskContainer = document.createElement('div');
+            taskContainer.style.display = 'flex';
+            taskContainer.style.flexDirection = 'column';
+            taskContainer.style.gap = '4px';
+            const maxDisplay = 2;
+
+            dayTasks.slice(0, maxDisplay).forEach(t => {
+                const badge = document.createElement('div');
+                badge.className = 'task-badge';
+                badge.innerText = t.title.length > 22 ? t.title.slice(0, 20) + '..' : t.title;
+                badge.title = t.title;
+                badge.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    openTaskModal(t.id, isPast);
+                });
+                taskContainer.appendChild(badge);
+            });
+
+            if (dayTasks.length > maxDisplay) {
+                const more = document.createElement('div');
+                more.className = 'more-badge';
+                more.innerText = `+${dayTasks.length - maxDisplay} more`;
+                taskContainer.appendChild(more);
+            }
+            cell.appendChild(taskContainer);
+
+            cell.addEventListener('click', (e) => {
+                if (e.target.classList.contains('task-badge')) return;
+                if (isPast) {
+                    const msg = document.getElementById('insightMessage');
+                    const orig = msg.innerHTML;
+                    msg.innerHTML = '<i class="fas fa-ban"></i> Cannot add tasks to past dates · view only 🔒';
+                    setTimeout(() => { msg.innerHTML = orig; }, 2000);
+                    return;
+                }
+                openAddTaskForDate(fullDateStr);
+            });
+            return cell;
+        }
+
+        function openTaskModal(taskId, isPastDateFlag) {
+            const task = tasks.find(t => t.id == taskId);
+            if (!task) return;
+            currentEditingTaskId = task.id;
+            currentModalDate = task.deadline;
+            currentIsPastTask = isPastDateFlag;
+
+            if (isPastDateFlag) {
+                renderViewOnlyModal(task);
+            } else {
+                renderEditableModal(task);
+            }
+            document.getElementById('taskModal').classList.add('show');
+        }
+
+        function renderViewOnlyModal(task) {
+            const modalBody = document.getElementById('modalDynamicBody');
+            modalBody.innerHTML = `
+            <div class="past-warning"><i class="fas fa-lock"></i> This task is from a past date (${task.deadline}). You can VIEW but NOT edit or delete.</div>
+            <div class="form-group"><label class="form-label">Title</label><input type="text" class="form-input" value="${escapeHtml(task.title)}" disabled></div>
+            <div class="form-group"><label class="form-label">Description</label><textarea rows="2" class="form-input" disabled>${escapeHtml(task.description || '')}</textarea></div>
+            <div class="form-group"><label class="form-label">Duration (min)</label><input type="text" class="form-input" value="${task.duration || 30}" disabled></div>
+            <div class="form-group"><label class="form-label">Priority</label><input type="text" class="form-input" value="${task.priority || 'Medium'}" disabled></div>
+            <div class="form-group"><label class="form-label">Category</label><input type="text" class="form-input" value="${escapeHtml(task.category || '')}" disabled></div>
+            <div class="form-group"><label class="form-label">Deadline</label><input type="text" class="form-input" value="${task.deadline}" disabled></div>
+            <div class="form-group"><label class="form-label">Resources</label><input type="text" class="form-input" value="${escapeHtml(task.resources || '')}" disabled></div>
+        `;
+
+            const saveBtn = document.getElementById('modalSaveBtn');
+            const deleteBtn = document.getElementById('modalDeleteBtn');
+            saveBtn.classList.add('disabled-btn');
+            saveBtn.disabled = true;
+            deleteBtn.classList.add('disabled-del');
+            deleteBtn.disabled = true;
+            document.getElementById('modalTitle').innerText = 'View Task (Past - Read Only)';
+        }
+
+        function renderEditableModal(task) {
+            const isCompleted = (task.status || '').toLowerCase() === 'completed';
+            const modalBody = document.getElementById('modalDynamicBody');
+            modalBody.innerHTML = `
+            <div class="form-group"><label class="form-label">Title</label><input type="text" id="editTitle" class="form-input" value="${escapeHtml(task.title)}"></div>
+            <div class="form-group"><label class="form-label">Description</label><textarea id="editDesc" rows="2" class="form-input">${escapeHtml(task.description || '')}</textarea></div>
+            <div class="form-group"><label class="form-label">Duration (min)</label><input type="number" id="editDuration" class="form-input" value="${task.duration || 30}"></div>
+            <div class="form-group"><label class="form-label">Priority</label><select id="editPriority" class="form-input"><option ${task.priority === 'Low' ? 'selected' : ''}>Low</option><option ${task.priority === 'Medium' ? 'selected' : ''}>Medium</option><option ${task.priority === 'High' ? 'selected' : ''}>High</option></select></div>
+            <div class="form-group"><label class="form-label">Category</label><input type="text" id="editCategory" class="form-input" value="${escapeHtml(task.category || '')}"></div>
+            <div class="form-group"><label class="form-label">Deadline</label><input type="date" id="editDeadline" class="form-input" value="${task.deadline}"></div>
+            <div class="form-group"><label class="form-label">Resources</label><input type="text" id="editResources" class="form-input" value="${escapeHtml(task.resources || '')}"></div>
+            <div class="form-group" style="display:flex;align-items:center;gap:0.6rem;background:#F0F4F9;border-radius:1.2rem;padding:0.6rem 1rem;">
+                <input type="checkbox" id="editCompleted" style="width:18px;height:18px;accent-color:#6C8DAA;cursor:pointer;" ${isCompleted ? 'checked' : ''}>
+                <label for="editCompleted" class="form-label" style="margin:0;cursor:pointer;">Mark as Completed</label>
+            </div>
+        `;
+
+            const saveBtn = document.getElementById('modalSaveBtn');
+            const deleteBtn = document.getElementById('modalDeleteBtn');
+            saveBtn.classList.remove('disabled-btn');
+            saveBtn.disabled = false;
+            deleteBtn.classList.remove('disabled-del');
+            deleteBtn.disabled = false;
+
+            // Instant completion toggle — syncs to PostgreSQL immediately without
+            // waiting for the Save button. Same PUT endpoint the dashboard uses.
+            document.getElementById('editCompleted').addEventListener('change', async (e) => {
+                const newStatus = e.target.checked ? 'completed' : 'pending';
+                try {
+                    await PlannerApi.update(task.id, { status: newStatus });
+                    const idx = tasks.findIndex(t => t.id == task.id);
+                    if (idx !== -1) {
+                        tasks[idx] = { ...tasks[idx], status: newStatus };
+                        saveTasks();
+                        renderCalendar();
+                        updateInsight();
+                    }
+                    showMessage(e.target.checked ? '✅ Task marked complete' : '↩️ Task marked pending', false);
+                } catch (err) {
+                    showMessage('❌ Could not update task status', true);
+                    e.target.checked = !e.target.checked; // revert on failure
+                }
+            });
+
+            saveBtn.onclick = () => saveCurrentTask();
+            deleteBtn.onclick = () => deleteCurrentTask();
+            document.getElementById('modalTitle').innerText = 'Edit Task';
+        }
+
+        function openAddTaskForDate(dateStr) {
+            if (isPastDate(dateStr)) {
+                const msgDiv = document.getElementById('insightMessage');
+                const original = msgDiv.innerHTML;
+                msgDiv.innerHTML = '<i class="fas fa-hourglass-start"></i> Past dates are locked · plan for today & future';
+                setTimeout(() => { msgDiv.innerHTML = original; }, 2000);
+                return;
+            }
+            currentEditingTaskId = null;
+            currentModalDate = dateStr;
+            currentIsPastTask = false;
+
+            const modalBody = document.getElementById('modalDynamicBody');
+            modalBody.innerHTML = `
+            <div class="form-group"><label class="form-label">Title</label><input type="text" id="editTitle" class="form-input" placeholder="Enter task title"></div>
+            <div class="form-group"><label class="form-label">Description</label><textarea id="editDesc" rows="2" class="form-input" placeholder="Task description"></textarea></div>
+            <div class="form-group"><label class="form-label">Duration (min)</label><input type="number" id="editDuration" class="form-input" value="30"></div>
+            <div class="form-group"><label class="form-label">Priority</label><select id="editPriority" class="form-input"><option>Low</option><option selected>Medium</option><option>High</option></select></div>
+            <div class="form-group"><label class="form-label">Category</label><input type="text" id="editCategory" class="form-input" placeholder="study, work, personal"></div>
+            <div class="form-group"><label class="form-label">Deadline</label><input type="date" id="editDeadline" class="form-input" value="${dateStr}"></div>
+            <div class="form-group"><label class="form-label">Resources</label><input type="text" id="editResources" class="form-input" placeholder="links, notes"></div>
+        `;
+
+            const saveBtn = document.getElementById('modalSaveBtn');
+            const deleteBtn = document.getElementById('modalDeleteBtn');
+            saveBtn.classList.remove('disabled-btn');
+            saveBtn.disabled = false;
+            deleteBtn.classList.add('disabled-del');
+            deleteBtn.disabled = true;
+
+            saveBtn.onclick = () => saveCurrentTask();
+            document.getElementById('modalTitle').innerText = 'New Task';
+            document.getElementById('taskModal').classList.add('show');
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.replace(/[&<>]/g, function (m) {
+                if (m === '&') return '&amp;';
+                if (m === '<') return '&lt;';
+                if (m === '>') return '&gt;';
+                return m;
+            });
+        }
+
+        async function saveCurrentTask() {
+            if (currentIsPastTask) { closeModal(); return; }
+            if (!currentModalDate) return;
+
+            const title = document.getElementById('editTitle').value.trim();
+            if (!title) { alert('Task title required'); return; }
+            const deadline = document.getElementById('editDeadline').value;
+            if (!deadline) { alert('Select a deadline'); return; }
+            if (isPastDate(deadline) && deadline !== getTodayKey()) {
+                alert('Cannot set a task on a past date. Please choose today or a future date.');
+                return;
+            }
+
+            const taskData = {
+                title,
+                description: document.getElementById('editDesc').value,
+                duration:    parseInt(document.getElementById('editDuration').value) || 30,
+                priority:    document.getElementById('editPriority').value,
+                category:    document.getElementById('editCategory').value,
+                resources:   document.getElementById('editResources').value,
+                deadline
+            };
+
+            const saveBtn = document.getElementById('modalSaveBtn');
+            saveBtn.disabled = true;
+            saveBtn.textContent = 'Saving…';
+
+            try {
+                if (currentEditingTaskId && _token()) {
+                    // UPDATE
+                    const apiId = currentEditingTaskId;
+                    const updated = await PlannerApi.update(apiId, localToApi({...taskData}));
+                    const local = apiToLocal(updated);
+                    const idx = tasks.findIndex(t => t.id == apiId);
+                    if (idx !== -1) tasks[idx] = { ...tasks[idx], ...local };
+                } else if (!currentEditingTaskId && _token()) {
+                    // CREATE via API
+                    const created = await PlannerApi.create(localToApi(taskData));
+                    tasks.push(apiToLocal(created));
+                } else if (currentEditingTaskId) {
+                    // Offline UPDATE
+                    const idx = tasks.findIndex(t => t.id == currentEditingTaskId);
+                    if (idx !== -1) tasks[idx] = { ...tasks[idx], ...taskData };
+                } else {
+                    // Offline CREATE
+                    tasks.push({ id: generateId(), ...taskData });
+                }
+            } catch (err) {
+                console.warn('API save failed, saving locally:', err);
+                if (currentEditingTaskId) {
+                    const idx = tasks.findIndex(t => t.id == currentEditingTaskId);
+                    if (idx !== -1) tasks[idx] = { ...tasks[idx], ...taskData };
+                } else {
+                    tasks.push({ id: generateId(), ...taskData });
+                }
+            }
+
+            saveTasks();
+            renderCalendar();
+            updateInsight();
+            closeModal();
+        }
+
+        async function deleteCurrentTask() {
+            if (currentIsPastTask) { closeModal(); return; }
+            if (currentEditingTaskId && currentModalDate && !isPastDate(currentModalDate)) {
+                if (confirm('Are you sure you want to delete this task?')) {
+                    const apiId = currentEditingTaskId;
+                    if (_token()) {
+                        try { await PlannerApi.remove(apiId); } catch(e) { console.warn('API delete failed:', e); }
+                    }
+                    tasks = tasks.filter(t => t.id != apiId);
+                    saveTasks();
+                    renderCalendar();
+                    updateInsight();
+                }
+            }
+            closeModal();
+        }
+
+        function closeModal() {
+            document.getElementById('taskModal').classList.remove('show');
+            currentEditingTaskId = null;
+            currentModalDate = null;
+            currentIsPastTask = false;
+        }
+        window.closeModal = closeModal;
+
+        document.getElementById('prevMonthBtn').addEventListener('click', () => { currentDisplayDate.setMonth(currentDisplayDate.getMonth() - 1); renderCalendar(); });
+        document.getElementById('nextMonthBtn').addEventListener('click', () => { currentDisplayDate.setMonth(currentDisplayDate.getMonth() + 1); renderCalendar(); });
+        document.getElementById('todayBtn').addEventListener('click', () => { currentDisplayDate = new Date(); renderCalendar(); });
+        // Opens the real add-task modal pre-filled for 3 days from now.
+        // No fake/hardcoded tasks — creation goes straight to the backend.
+        document.getElementById('addFutureSampleBtn').addEventListener('click', () => {
+            const futureDate = new Date(Date.now() + 3 * 86400000).toISOString().slice(0, 10);
+            openAddTaskForDate(futureDate);
+        });
+
+        loadTasks();
+    </script>
+</body>
+
+</html>

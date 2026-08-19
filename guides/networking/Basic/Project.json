@@ -1,0 +1,82 @@
+{
+  "domain": "networking",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_bas_1",
+      "title": "Networking Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Networking Fundamentals Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of networking fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of networking fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "networking fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_bas_2",
+      "title": "OSI and TCP/IP Models",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "OSI and TCP/IP Models Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of osi and tcp/ip models.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of osi and tcp/ip models",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "osi and tcp/ip models",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_bas_3",
+      "title": "IP Addressing and Subnetting",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "IP Addressing and Subnetting Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of ip addressing and subnetting.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of ip addressing and subnetting",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ip addressing and subnetting",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "devops",
+  "name": "DevOps",
+  "desc": "CI/CD, Docker, Kubernetes, infrastructure as code",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\u2699\ufe0f"
+}

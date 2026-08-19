@@ -1,0 +1,167 @@
+{
+  "domain": "web_development",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_adv_1",
+      "title": "Advanced JavaScript",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Event Loop Visualizer",
+          "description": "Build a visualization tool that demonstrates call stack, event loop, and async queue",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["event loop", "async behavior", "execution context"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_2",
+      "title": "Design Patterns",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Design Pattern Library",
+          "description": "Implement common JS design patterns (Singleton, Factory, Observer) in a reusable library",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["design patterns", "modular design"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_3",
+      "title": "Frontend Architecture",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Scalable Frontend Architecture Setup",
+          "description": "Design and implement folder structure and modular architecture for a large app",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "skills_covered": ["architecture", "scalability"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_4",
+      "title": "Advanced React",
+      "order": 4,
+      "projects": [
+        {
+          "id": "proj_4",
+          "title": "Performance Optimized React App",
+          "description": "Optimize a React app using memoization, lazy loading, and code splitting",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "skills_covered": ["performance optimization", "react"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_5",
+      "title": "State Management",
+      "order": 5,
+      "projects": [
+        {
+          "id": "proj_5",
+          "title": "Complex State Management System",
+          "description": "Build an app using Redux or similar with normalized global state",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "skills_covered": ["redux", "state architecture"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_6",
+      "title": "System Design",
+      "order": 6,
+      "projects": [
+        {
+          "id": "proj_6",
+          "title": "Frontend System Design Case Study",
+          "description": "Design a scalable frontend for a high-traffic app (dashboard, e-commerce, etc.)",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["system design", "scalability"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_7",
+      "title": "Web Security",
+      "order": 7,
+      "projects": [
+        {
+          "id": "proj_7",
+          "title": "Secure Authentication System",
+          "description": "Implement authentication with secure token handling and protection against XSS/CSRF",
+          "difficulty": 3,
+          "estimated_time": 180,
+          "energy_required": "high",
+          "skills_covered": ["security", "authentication"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_8",
+      "title": "Testing",
+      "order": 8,
+      "projects": [
+        {
+          "id": "proj_8",
+          "title": "Test Suite for Web App",
+          "description": "Write unit and integration tests for an existing app using Jest or similar",
+          "difficulty": 3,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["testing", "jest"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_9",
+      "title": "CI/CD & Deployment",
+      "order": 9,
+      "projects": [
+        {
+          "id": "proj_9",
+          "title": "CI/CD Pipeline Setup",
+          "description": "Set up automated build, test, and deployment pipeline using GitHub Actions",
+          "difficulty": 3,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["ci/cd", "deployment"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_adv_10",
+      "title": "Production-Level Project",
+      "order": 10,
+      "projects": [
+        {
+          "id": "proj_10",
+          "title": "Full Production Web App",
+          "description": "Build a scalable app with performance optimization, authentication, and deployment",
+          "difficulty": 3,
+          "estimated_time": 360,
+          "energy_required": "high",
+          "skills_covered": ["full system integration"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "domain": "ui_ux",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_inter_1",
+      "title": "Design Systems",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "What is a Design System?",
+          "url": "https://www.youtube.com/watch?v=J_jZq6y8Bvc",
+          "duration": 15,
+          "difficulty": 2,
+          "goal": "understand reusable components",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "project",
+          "title": "Build a UI Kit",
+          "goal": "create reusable elements",
+          "difficulty": 2,
+          "energy_required": "high",
+          "requirements": [
+            "create typography scale",
+            "build button variants"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_inter_2",
+      "title": "Prototyping",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "article",
+          "title": "Advanced Prototyping in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/360040314193-Prototyping-in-Figma",
+          "read_time": 20,
+          "difficulty": 2,
+          "goal": "learn interactions",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "project",
+          "title": "Interactive Mockup",
+          "goal": "link screens together",
+          "difficulty": 2,
+          "energy_required": "high",
+          "requirements": [
+            "add hover states",
+            "link minimum 3 screens"
+          ]
+        }
+      ]
+    }
+  ]
+}

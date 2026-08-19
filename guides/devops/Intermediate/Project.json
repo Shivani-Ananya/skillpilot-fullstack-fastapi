@@ -1,0 +1,106 @@
+{
+  "domain": "devops",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "devops_int_1",
+      "title": "CI CD Pipelines",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "CI CD Pipelines — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "CI CD Pipelines — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=CI+CD+Pipelines+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "CI CD Pipelines Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of ci cd pipelines",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "ci cd pipelines",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_int_2",
+      "title": "Docker and Containerization",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Docker and Containerization — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Docker and Containerization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Docker+and+Containerization+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Docker and Containerization Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of docker and containerization",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "docker and containerization",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "devops_int_3",
+      "title": "Infrastructure as Code",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Infrastructure as Code — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Infrastructure as Code — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Infrastructure+as+Code+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Infrastructure as Code Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of infrastructure as code",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "infrastructure as code",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

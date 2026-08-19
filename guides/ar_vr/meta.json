@@ -1,0 +1,12 @@
+{
+  "id": "ar_vr",
+  "name": "AR/VR",
+  "desc": "Spatial computing, Unity, 3D interaction",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83e\udd7d"
+}

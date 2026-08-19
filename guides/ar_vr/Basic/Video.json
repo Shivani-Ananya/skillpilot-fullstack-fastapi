@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_bas_1",
+      "title": "AR and VR Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "AR and VR Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AR+and+VR+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "AR and VR Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=AR+and+VR+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_2",
+      "title": "3D Graphics Basics",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "3D Graphics Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=3D+Graphics+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "3D Graphics Basics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=3D+Graphics+Basics+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_3",
+      "title": "Unity XR Basics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Unity XR Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Unity+XR+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "Unity XR Basics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Unity+XR+Basics+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

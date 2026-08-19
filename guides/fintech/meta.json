@@ -1,0 +1,12 @@
+{
+  "id": "fintech",
+  "name": "FinTech",
+  "desc": "Payments, blockchain, algorithmic trading",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83d\udcb0"
+}

@@ -1,0 +1,106 @@
+{
+  "domain": "ai",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ai_int_1",
+      "title": "Machine Learning Foundations",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Machine Learning Foundations — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Machine Learning Foundations — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Machine+Learning+Foundations+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Machine Learning Foundations Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of machine learning foundations",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "machine learning foundations",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_int_2",
+      "title": "Natural Language Processing",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Natural Language Processing — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Natural Language Processing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Natural+Language+Processing+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Natural Language Processing Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of natural language processing",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "natural language processing",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ai_int_3",
+      "title": "Computer Vision",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Computer Vision — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Computer Vision — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Computer+Vision+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Computer Vision Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of computer vision",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "computer vision",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

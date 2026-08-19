@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_bas_1",
+      "title": "IoT Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "IoT Fundamentals — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "IoT Fundamentals — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_2",
+      "title": "Sensors and Actuators",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Sensors and Actuators — Reference Guide",
+          "url": "https://aws.amazon.com/iot/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Sensors and Actuators — Further Reading",
+          "url": "https://azure.microsoft.com/en-us/products/azure-iot/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_3",
+      "title": "ESP32 and ESP8266",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "ESP32 and ESP8266 — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "ESP32 and ESP8266 — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

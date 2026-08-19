@@ -1,0 +1,76 @@
+{
+  "domain": "networking",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_adv_1",
+      "title": "Advanced Routing",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Advanced Routing — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Advanced Routing — Further Reading",
+          "url": "https://www.rfc-editor.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_2",
+      "title": "Software Defined Networking",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Software Defined Networking — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Software Defined Networking — Further Reading",
+          "url": "https://opennetworking.org/sdn-definition/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_3",
+      "title": "Network Monitoring and Automation",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Network Monitoring and Automation — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Network Monitoring and Automation — Further Reading",
+          "url": "https://www.rfc-editor.org/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

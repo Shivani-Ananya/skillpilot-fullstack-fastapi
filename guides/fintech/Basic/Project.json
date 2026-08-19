@@ -1,0 +1,82 @@
+{
+  "domain": "fintech",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_bas_1",
+      "title": "FinTech Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "FinTech Fundamentals Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of fintech fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of fintech fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "fintech fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_2",
+      "title": "Digital Payments",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Digital Payments Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of digital payments.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of digital payments",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "digital payments",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_3",
+      "title": "Personal Finance Technology",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Personal Finance Technology Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of personal finance technology.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of personal finance technology",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "personal finance technology",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

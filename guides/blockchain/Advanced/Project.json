@@ -1,0 +1,82 @@
+{
+  "domain": "blockchain",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_adv_1",
+      "title": "Consensus Mechanisms",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Consensus Mechanisms Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of consensus mechanisms.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of consensus mechanisms",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "consensus mechanisms",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_2",
+      "title": "DeFi and Tokenization",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "DeFi and Tokenization Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of defi and tokenization.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of defi and tokenization",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "defi and tokenization",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_adv_3",
+      "title": "Blockchain Security",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Blockchain Security Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of blockchain security.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of blockchain security",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "blockchain security",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

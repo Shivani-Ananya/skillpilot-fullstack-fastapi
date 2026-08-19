@@ -1,0 +1,82 @@
+{
+  "domain": "blockchain",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_bas_1",
+      "title": "Blockchain Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Blockchain Fundamentals Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of blockchain fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of blockchain fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "blockchain fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_bas_2",
+      "title": "Cryptography and Hashing",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Cryptography and Hashing Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of cryptography and hashing.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of cryptography and hashing",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "cryptography and hashing",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_bas_3",
+      "title": "Wallets and Transactions",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Wallets and Transactions Mini Project",
+          "description": "Build a practical Blockchain project applying the core concepts of wallets and transactions.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of wallets and transactions",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "wallets and transactions",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

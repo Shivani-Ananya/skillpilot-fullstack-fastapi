@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_adv_1",
+      "title": "IoT Security",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "IoT Security — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IoT+Security+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "IoT Security — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=IoT+Security+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_2",
+      "title": "Industrial IoT",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Industrial IoT — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Industrial+IoT+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Industrial IoT — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Industrial+IoT+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_adv_3",
+      "title": "AI at the Edge",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "AI at the Edge — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AI+at+the+Edge+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "AI at the Edge — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=AI+at+the+Edge+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

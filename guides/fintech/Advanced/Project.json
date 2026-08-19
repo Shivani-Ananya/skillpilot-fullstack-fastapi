@@ -1,0 +1,82 @@
+{
+  "domain": "fintech",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_adv_1",
+      "title": "Algorithmic Trading",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Algorithmic Trading Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of algorithmic trading.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of algorithmic trading",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "algorithmic trading",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_2",
+      "title": "Risk Analytics",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Risk Analytics Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of risk analytics.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of risk analytics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "risk analytics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_adv_3",
+      "title": "RegTech and Financial Security",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "RegTech and Financial Security Mini Project",
+          "description": "Build a practical FinTech project applying the core concepts of regtech and financial security.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of regtech and financial security",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "regtech and financial security",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

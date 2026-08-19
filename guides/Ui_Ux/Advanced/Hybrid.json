@@ -1,0 +1,65 @@
+{
+  "domain": "ui_ux",
+  "level": "advanced",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "uiux_adv_1",
+      "title": "Micro-Interactions",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Mastering Micro-Interactions",
+          "url": "https://www.youtube.com/watch?v=F3x0K4j919M",
+          "duration": 20,
+          "difficulty": 3,
+          "goal": "understand state changes",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "project",
+          "title": "Smart Component Animations",
+          "goal": "create complex variants",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "animate loading states",
+            "add easing curves"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "uiux_adv_2",
+      "title": "Accessibility & Inclusive Design",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "article",
+          "title": "WCAG Guidelines for Designers",
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "read_time": 25,
+          "difficulty": 3,
+          "goal": "learn a11y standards",
+          "energy_required": "high"
+        },
+        {
+          "step": 2,
+          "type": "project",
+          "title": "A11y Audit",
+          "goal": "fix accessibility issues",
+          "difficulty": 3,
+          "energy_required": "high",
+          "requirements": [
+            "ensure 4.5:1 contrast",
+            "support keyboard nav layout"
+          ]
+        }
+      ]
+    }
+  ]
+}

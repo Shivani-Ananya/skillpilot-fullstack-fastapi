@@ -1,0 +1,12 @@
+{
+  "id": "data_science",
+  "name": "Data Science",
+  "desc": "Data analysis, visualization, SQL, pandas",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83d\udcc8"
+}

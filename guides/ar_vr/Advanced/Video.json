@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_adv_1",
+      "title": "Spatial Computing",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Spatial Computing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Spatial+Computing+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Spatial Computing — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Spatial+Computing+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_2",
+      "title": "Advanced XR Development",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Advanced XR Development — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Advanced+XR+Development+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Advanced XR Development — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Advanced+XR+Development+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_3",
+      "title": "XR Performance Optimization",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "XR Performance Optimization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=XR+Performance+Optimization+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "XR Performance Optimization — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=XR+Performance+Optimization+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

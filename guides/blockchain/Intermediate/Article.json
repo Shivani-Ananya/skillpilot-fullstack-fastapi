@@ -1,0 +1,76 @@
+{
+  "domain": "blockchain",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "blockchain_int_1",
+      "title": "Ethereum and Smart Contracts",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Ethereum and Smart Contracts — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Ethereum and Smart Contracts — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_2",
+      "title": "Solidity Programming",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Solidity Programming — Reference Guide",
+          "url": "https://ethereum.org/en/developers/docs/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Solidity Programming — Further Reading",
+          "url": "https://docs.openzeppelin.com/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "blockchain_int_3",
+      "title": "Decentralized Applications",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Decentralized Applications — Reference Guide",
+          "url": "https://ethereum.org/en/learn/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Decentralized Applications — Further Reading",
+          "url": "https://docs.soliditylang.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

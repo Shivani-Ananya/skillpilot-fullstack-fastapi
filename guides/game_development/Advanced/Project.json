@@ -1,0 +1,82 @@
+{
+  "domain": "game_development",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "game_development_adv_1",
+      "title": "Advanced Game Architecture",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Advanced Game Architecture Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of advanced game architecture.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of advanced game architecture",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "advanced game architecture",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_2",
+      "title": "Multiplayer Networking",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Multiplayer Networking Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of multiplayer networking.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of multiplayer networking",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "multiplayer networking",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "game_development_adv_3",
+      "title": "Game Optimization",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Game Optimization Mini Project",
+          "description": "Build a practical Game_Development project applying the core concepts of game optimization.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of game optimization",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "game optimization",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

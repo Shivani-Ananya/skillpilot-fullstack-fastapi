@@ -1,0 +1,76 @@
+{
+  "domain": "fintech",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_bas_1",
+      "title": "FinTech Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "FinTech Fundamentals — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "FinTech Fundamentals — Further Reading",
+          "url": "https://www.npci.org.in/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_2",
+      "title": "Digital Payments",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Digital Payments — Reference Guide",
+          "url": "https://www.investor.gov/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Digital Payments — Further Reading",
+          "url": "https://www.nist.gov/cybersecurity",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_3",
+      "title": "Personal Finance Technology",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Personal Finance Technology — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Personal Finance Technology — Further Reading",
+          "url": "https://www.npci.org.in/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

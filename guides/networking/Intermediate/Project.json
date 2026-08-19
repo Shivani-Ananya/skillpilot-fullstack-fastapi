@@ -1,0 +1,82 @@
+{
+  "domain": "networking",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_int_1",
+      "title": "Routing and Switching",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Routing and Switching Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of routing and switching.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of routing and switching",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "routing and switching",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_2",
+      "title": "DNS DHCP and NAT",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "DNS DHCP and NAT Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of dns dhcp and nat.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of dns dhcp and nat",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "dns dhcp and nat",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_3",
+      "title": "Network Security Fundamentals",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Network Security Fundamentals Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of network security fundamentals.",
+          "difficulty": 2,
+          "estimated_time": 180,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of network security fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "network security fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

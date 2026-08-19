@@ -1,0 +1,127 @@
+{
+  "domain": "iot",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_bas_1",
+      "title": "IoT Fundamentals",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "IoT Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IoT+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of iot fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "IoT Fundamentals — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to iot fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "IoT Fundamentals Mini Project",
+          "goal": "apply iot fundamentals through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of iot fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_2",
+      "title": "Sensors and Actuators",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Sensors and Actuators — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Sensors+and+Actuators+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of sensors and actuators",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Sensors and Actuators — Reference Guide",
+          "url": "https://aws.amazon.com/iot/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to sensors and actuators",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Sensors and Actuators Mini Project",
+          "goal": "apply sensors and actuators through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of sensors and actuators",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_3",
+      "title": "ESP32 and ESP8266",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "ESP32 and ESP8266 — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=ESP32+and+ESP8266+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of esp32 and esp8266",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "ESP32 and ESP8266 — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to esp32 and esp8266",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "ESP32 and ESP8266 Mini Project",
+          "goal": "apply esp32 and esp8266 through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of esp32 and esp8266",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "domain": "data_science",
+  "level": "intermediate",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "data_science_int_1",
+      "title": "Data Cleaning and Exploratory Analysis",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Data Cleaning and Exploratory Analysis — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Data Cleaning and Exploratory Analysis — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Data+Cleaning+and+Exploratory+Analysis+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Data Cleaning and Exploratory Analysis Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of data cleaning and exploratory analysis",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "data cleaning and exploratory analysis",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_int_2",
+      "title": "Data Visualization",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Data Visualization — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "Data Visualization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "Data Visualization Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of data visualization",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "data visualization",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "data_science_int_3",
+      "title": "SQL for Data Analysis",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "SQL for Data Analysis — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 25
+        },
+        "video": {
+          "title": "SQL for Data Analysis — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=SQL+for+Data+Analysis+tutorial",
+          "duration": 25
+        },
+        "project": {
+          "title": "SQL for Data Analysis Mini Project",
+          "estimated_time": 180,
+          "requirements": [
+            "Apply the concepts of sql for data analysis",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 2,
+      "energy_required": "medium",
+      "skills_covered": [
+        "sql for data analysis",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

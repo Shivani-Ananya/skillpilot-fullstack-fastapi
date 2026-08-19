@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "advanced",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_adv_1",
+      "title": "Autonomous Navigation",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Autonomous Navigation — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Autonomous+Navigation+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Autonomous Navigation — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Autonomous+Navigation+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_2",
+      "title": "Robot Path Planning",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Robot Path Planning — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Path+Planning+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Robot Path Planning — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Robot+Path+Planning+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_adv_3",
+      "title": "Multi-Robot Systems",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Multi-Robot Systems — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Multi-Robot+Systems+tutorial",
+          "duration": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Multi-Robot Systems — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Multi-Robot+Systems+project+tutorial",
+          "duration": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

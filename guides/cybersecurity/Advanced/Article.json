@@ -1,0 +1,106 @@
+{
+  "domain": "cybersecurity",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "cybersecurity_adv_1",
+      "title": "Threat Modeling",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Threat Modeling — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Threat Modeling — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Threat+Modeling+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Threat Modeling Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of threat modeling",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "threat modeling",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_adv_2",
+      "title": "Incident Response",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Incident Response — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Incident Response — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Incident+Response+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Incident Response Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of incident response",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "incident response",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cybersecurity_adv_3",
+      "title": "Security Architecture and Zero Trust",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Security Architecture and Zero Trust — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Security Architecture and Zero Trust — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Security+Architecture+and+Zero+Trust+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Security Architecture and Zero Trust Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of security architecture and zero trust",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "security architecture and zero trust",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

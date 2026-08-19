@@ -1,0 +1,127 @@
+{
+  "domain": "fintech",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_bas_1",
+      "title": "FinTech Fundamentals",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "FinTech Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=FinTech+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of fintech fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "FinTech Fundamentals — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to fintech fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "FinTech Fundamentals Mini Project",
+          "goal": "apply fintech fundamentals through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of fintech fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_2",
+      "title": "Digital Payments",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Digital Payments — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Digital+Payments+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of digital payments",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Digital Payments — Reference Guide",
+          "url": "https://www.investor.gov/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to digital payments",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Digital Payments Mini Project",
+          "goal": "apply digital payments through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of digital payments",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_bas_3",
+      "title": "Personal Finance Technology",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Personal Finance Technology — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Personal+Finance+Technology+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of personal finance technology",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Personal Finance Technology — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to personal finance technology",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Personal Finance Technology Mini Project",
+          "goal": "apply personal finance technology through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of personal finance technology",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

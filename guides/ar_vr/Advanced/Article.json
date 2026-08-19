@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "advanced",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_adv_1",
+      "title": "Spatial Computing",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Spatial Computing — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Spatial Computing — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_2",
+      "title": "Advanced XR Development",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Advanced XR Development — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Advanced XR Development — Further Reading",
+          "url": "https://developer.apple.com/augmented-reality/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_3",
+      "title": "XR Performance Optimization",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "XR Performance Optimization — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 30,
+          "difficulty": 3,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "XR Performance Optimization — Further Reading",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/",
+          "read_time": 35,
+          "difficulty": 3,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

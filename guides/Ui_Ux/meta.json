@@ -1,0 +1,13 @@
+{
+  "id": "Ui_Ux",
+  "name": "UI/UX Design",
+  "desc": "User research, prototyping, design systems",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Basics",
+    "Intermediate"
+  ],
+  "icon": "\ud83c\udfa8"
+}

@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "basic",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_bas_1",
+      "title": "Robotics Fundamentals",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Robotics Fundamentals — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_4",
+          "title": "Robotics Fundamentals — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_2",
+      "title": "Robot Sensors and Actuators",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Robot Sensors and Actuators — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_5",
+          "title": "Robot Sensors and Actuators — Further Reading",
+          "url": "https://navigation.ros.org/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_3",
+      "title": "Arduino Robotics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Arduino Robotics — Reference Guide",
+          "url": "https://www.ros.org/",
+          "read_time": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "art_6",
+          "title": "Arduino Robotics — Further Reading",
+          "url": "https://docs.ros.org/",
+          "read_time": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

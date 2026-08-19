@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_int_1",
+      "title": "MQTT and IoT Communication",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "MQTT and IoT Communication — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=MQTT+and+IoT+Communication+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "MQTT and IoT Communication — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=MQTT+and+IoT+Communication+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_2",
+      "title": "IoT Cloud Platforms",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "IoT Cloud Platforms — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IoT+Cloud+Platforms+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "IoT Cloud Platforms — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=IoT+Cloud+Platforms+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_3",
+      "title": "Edge Computing",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Edge Computing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Edge+Computing+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Edge Computing — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Edge+Computing+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

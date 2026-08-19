@@ -1,0 +1,82 @@
+{
+  "domain": "networking",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_adv_1",
+      "title": "Advanced Routing",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Advanced Routing Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of advanced routing.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of advanced routing",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "advanced routing",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_2",
+      "title": "Software Defined Networking",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Software Defined Networking Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of software defined networking.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of software defined networking",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "software defined networking",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_adv_3",
+      "title": "Network Monitoring and Automation",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Network Monitoring and Automation Mini Project",
+          "description": "Build a practical Networking project applying the core concepts of network monitoring and automation.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of network monitoring and automation",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "network monitoring and automation",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

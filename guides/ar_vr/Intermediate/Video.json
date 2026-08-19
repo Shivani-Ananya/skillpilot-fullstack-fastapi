@@ -1,0 +1,76 @@
+{
+  "domain": "ar_vr",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_int_1",
+      "title": "AR Tracking and Anchors",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "AR Tracking and Anchors — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AR+Tracking+and+Anchors+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "AR Tracking and Anchors — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=AR+Tracking+and+Anchors+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_2",
+      "title": "VR Interaction Design",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "VR Interaction Design — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=VR+Interaction+Design+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "VR Interaction Design — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=VR+Interaction+Design+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_int_3",
+      "title": "XR User Interfaces",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "XR User Interfaces — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=XR+User+Interfaces+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "XR User Interfaces — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=XR+User+Interfaces+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

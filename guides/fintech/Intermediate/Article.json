@@ -1,0 +1,76 @@
+{
+  "domain": "fintech",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_int_1",
+      "title": "Banking APIs and Open Banking",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Banking APIs and Open Banking — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Banking APIs and Open Banking — Further Reading",
+          "url": "https://www.npci.org.in/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_2",
+      "title": "Fraud Detection",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "Fraud Detection — Reference Guide",
+          "url": "https://www.investor.gov/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "Fraud Detection — Further Reading",
+          "url": "https://www.nist.gov/cybersecurity",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_3",
+      "title": "Financial Data Analytics",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Financial Data Analytics — Reference Guide",
+          "url": "https://www.rbi.org.in/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Financial Data Analytics — Further Reading",
+          "url": "https://www.npci.org.in/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

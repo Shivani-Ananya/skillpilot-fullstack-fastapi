@@ -1,0 +1,12 @@
+{
+  "id": "embedded_systems",
+  "name": "Embedded Systems",
+  "desc": "Microcontrollers, RTOS, firmware, electronics",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\ud83d\udd0c"
+}

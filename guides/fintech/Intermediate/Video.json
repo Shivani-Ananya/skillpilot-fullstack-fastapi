@@ -1,0 +1,76 @@
+{
+  "domain": "fintech",
+  "level": "intermediate",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "fintech_int_1",
+      "title": "Banking APIs and Open Banking",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Banking APIs and Open Banking — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Banking+APIs+and+Open+Banking+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_4",
+          "title": "Banking APIs and Open Banking — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Banking+APIs+and+Open+Banking+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_2",
+      "title": "Fraud Detection",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Fraud Detection — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Fraud+Detection+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_5",
+          "title": "Fraud Detection — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Fraud+Detection+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "fintech_int_3",
+      "title": "Financial Data Analytics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Financial Data Analytics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Financial+Data+Analytics+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "vid_6",
+          "title": "Financial Data Analytics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Financial+Data+Analytics+project+tutorial",
+          "duration": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

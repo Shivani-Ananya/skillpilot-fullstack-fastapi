@@ -1,0 +1,82 @@
+{
+  "domain": "ar_vr",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_bas_1",
+      "title": "AR and VR Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "AR and VR Fundamentals Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of ar and vr fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of ar and vr fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "ar and vr fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_2",
+      "title": "3D Graphics Basics",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "3D Graphics Basics Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of 3d graphics basics.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of 3d graphics basics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "3d graphics basics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_3",
+      "title": "Unity XR Basics",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "Unity XR Basics Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of unity xr basics.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of unity xr basics",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "unity xr basics",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

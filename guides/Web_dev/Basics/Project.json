@@ -1,0 +1,212 @@
+{
+  "domain": "web_development",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "wd_basic_1",
+      "title": "Internet & How Websites Work",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Explain Website Flow Diagram",
+          "description": "Create a simple diagram showing how browser, server, and internet interact",
+          "difficulty": 1,
+          "estimated_time": 30,
+          "energy_required": "low",
+          "skills_covered": ["client-server", "http basics"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_2",
+      "title": "HTML Basics",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Personal Profile Page",
+          "description": "Create a basic HTML page with headings, paragraphs, images, and links",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["html structure", "tags"]
+        },
+        {
+          "id": "proj_3",
+          "title": "Simple Blog Layout",
+          "description": "Design a static blog page using semantic HTML",
+          "difficulty": 2,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "skills_covered": ["semantic html"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_3",
+      "title": "HTML Forms & Inputs",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_4",
+          "title": "Login Form",
+          "description": "Build a login form with input fields and validation",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["forms", "input types"]
+        },
+        {
+          "id": "proj_5",
+          "title": "Registration Form",
+          "description": "Create a complete signup form with multiple fields",
+          "difficulty": 2,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "skills_covered": ["form validation"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_4",
+      "title": "CSS Basics",
+      "order": 4,
+      "projects": [
+        {
+          "id": "proj_6",
+          "title": "Styled Profile Page",
+          "description": "Add colors, fonts, and spacing to your profile page",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["css styling", "fonts"]
+        },
+        {
+          "id": "proj_7",
+          "title": "Card Design UI",
+          "description": "Create a card component with box model and styling",
+          "difficulty": 2,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "skills_covered": ["box model"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_5",
+      "title": "CSS Layout (Flexbox & Grid)",
+      "order": 5,
+      "projects": [
+        {
+          "id": "proj_8",
+          "title": "Flexbox Navbar",
+          "description": "Build a responsive navigation bar using flexbox",
+          "difficulty": 2,
+          "estimated_time": 90,
+          "energy_required": "medium",
+          "skills_covered": ["flexbox"]
+        },
+        {
+          "id": "proj_9",
+          "title": "Grid Gallery",
+          "description": "Create an image gallery using CSS Grid",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["css grid"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_6",
+      "title": "Responsive Design",
+      "order": 6,
+      "projects": [
+        {
+          "id": "proj_10",
+          "title": "Responsive Landing Page",
+          "description": "Make a webpage responsive using media queries",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["media queries"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_7",
+      "title": "JavaScript Basics",
+      "order": 7,
+      "projects": [
+        {
+          "id": "proj_11",
+          "title": "Simple Calculator",
+          "description": "Build a calculator using JavaScript functions",
+          "difficulty": 2,
+          "estimated_time": 120,
+          "energy_required": "medium",
+          "skills_covered": ["js functions", "logic"]
+        },
+        {
+          "id": "proj_12",
+          "title": "Counter App",
+          "description": "Create a counter with increment/decrement buttons",
+          "difficulty": 1,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["variables", "events"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_8",
+      "title": "DOM Manipulation",
+      "order": 8,
+      "projects": [
+        {
+          "id": "proj_13",
+          "title": "To-Do List App",
+          "description": "Add, delete and mark tasks using DOM manipulation",
+          "difficulty": 2,
+          "estimated_time": 150,
+          "energy_required": "medium",
+          "skills_covered": ["dom", "event handling"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_9",
+      "title": "Debugging & Dev Tools",
+      "order": 9,
+      "projects": [
+        {
+          "id": "proj_14",
+          "title": "Fix Broken Website",
+          "description": "Debug a page with errors using DevTools",
+          "difficulty": 2,
+          "estimated_time": 60,
+          "energy_required": "low",
+          "skills_covered": ["debugging"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "wd_basic_10",
+      "title": "Mini Project",
+      "order": 10,
+      "projects": [
+        {
+          "id": "proj_15",
+          "title": "Complete Portfolio Website",
+          "description": "Build a full website using HTML, CSS, and JavaScript",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "skills_covered": ["full integration"]
+        }
+      ]
+    }
+  ]
+}

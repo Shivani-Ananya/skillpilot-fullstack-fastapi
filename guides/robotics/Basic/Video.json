@@ -1,0 +1,76 @@
+{
+  "domain": "robotics",
+  "level": "basic",
+  "learning_type": "video",
+  "roadmap": [
+    {
+      "subtopic_id": "robotics_bas_1",
+      "title": "Robotics Fundamentals",
+      "order": 1,
+      "videos": [
+        {
+          "id": "vid_1",
+          "title": "Robotics Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robotics+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_4",
+          "title": "Robotics Fundamentals — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Robotics+Fundamentals+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_2",
+      "title": "Robot Sensors and Actuators",
+      "order": 2,
+      "videos": [
+        {
+          "id": "vid_2",
+          "title": "Robot Sensors and Actuators — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Robot+Sensors+and+Actuators+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_5",
+          "title": "Robot Sensors and Actuators — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Robot+Sensors+and+Actuators+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "robotics_bas_3",
+      "title": "Arduino Robotics",
+      "order": 3,
+      "videos": [
+        {
+          "id": "vid_3",
+          "title": "Arduino Robotics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Arduino+Robotics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "energy_required": "low"
+        },
+        {
+          "id": "vid_6",
+          "title": "Arduino Robotics — Practical Tutorial",
+          "url": "https://www.youtube.com/results?search_query=Arduino+Robotics+project+tutorial",
+          "duration": 25,
+          "difficulty": 1,
+          "energy_required": "low"
+        }
+      ]
+    }
+  ]
+}

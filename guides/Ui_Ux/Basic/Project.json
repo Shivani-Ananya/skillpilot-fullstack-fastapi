@@ -1,0 +1,106 @@
+{
+  "domain": "ui_ux",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "ui_ux_bas_1",
+      "title": "UI UX Fundamentals",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "UI UX Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "UI UX Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=UI+UX+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "UI UX Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of ui ux fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "ui ux fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_bas_2",
+      "title": "Design Principles and Visual Hierarchy",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Design Principles and Visual Hierarchy — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Design Principles and Visual Hierarchy — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Design+Principles+and+Visual+Hierarchy+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Design Principles and Visual Hierarchy Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of design principles and visual hierarchy",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "design principles and visual hierarchy",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "ui_ux_bas_3",
+      "title": "Figma Fundamentals",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Figma Fundamentals — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 20
+        },
+        "video": {
+          "title": "Figma Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Figma+Fundamentals+tutorial",
+          "duration": 20
+        },
+        "project": {
+          "title": "Figma Fundamentals Mini Project",
+          "estimated_time": 120,
+          "requirements": [
+            "Apply the concepts of figma fundamentals",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 1,
+      "energy_required": "low",
+      "skills_covered": [
+        "figma fundamentals",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

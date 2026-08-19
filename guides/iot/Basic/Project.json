@@ -1,0 +1,82 @@
+{
+  "domain": "iot",
+  "level": "basic",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_bas_1",
+      "title": "IoT Fundamentals",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "IoT Fundamentals Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of iot fundamentals.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of iot fundamentals",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "iot fundamentals",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_2",
+      "title": "Sensors and Actuators",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Sensors and Actuators Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of sensors and actuators.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of sensors and actuators",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "sensors and actuators",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_bas_3",
+      "title": "ESP32 and ESP8266",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "ESP32 and ESP8266 Mini Project",
+          "description": "Build a practical IoT project applying the core concepts of esp32 and esp8266.",
+          "difficulty": 1,
+          "estimated_time": 120,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of esp32 and esp8266",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "esp32 and esp8266",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}

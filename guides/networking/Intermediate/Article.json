@@ -1,0 +1,76 @@
+{
+  "domain": "networking",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "networking_int_1",
+      "title": "Routing and Switching",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "Routing and Switching — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "Routing and Switching — Further Reading",
+          "url": "https://www.rfc-editor.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_2",
+      "title": "DNS DHCP and NAT",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "DNS DHCP and NAT — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "DNS DHCP and NAT — Further Reading",
+          "url": "https://opennetworking.org/sdn-definition/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "networking_int_3",
+      "title": "Network Security Fundamentals",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Network Security Fundamentals — Reference Guide",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13769-5.html",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Network Security Fundamentals — Further Reading",
+          "url": "https://www.rfc-editor.org/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

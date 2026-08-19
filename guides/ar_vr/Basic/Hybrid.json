@@ -1,0 +1,127 @@
+{
+  "domain": "ar_vr",
+  "level": "basic",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_bas_1",
+      "title": "AR and VR Fundamentals",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "AR and VR Fundamentals — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=AR+and+VR+Fundamentals+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of ar and vr fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "AR and VR Fundamentals — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to ar and vr fundamentals",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "AR and VR Fundamentals Mini Project",
+          "goal": "apply ar and vr fundamentals through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of ar and vr fundamentals",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_2",
+      "title": "3D Graphics Basics",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "3D Graphics Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=3D+Graphics+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of 3d graphics basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "3D Graphics Basics — Reference Guide",
+          "url": "https://developers.google.com/ar",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to 3d graphics basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "3D Graphics Basics Mini Project",
+          "goal": "apply 3d graphics basics through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of 3d graphics basics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_bas_3",
+      "title": "Unity XR Basics",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Unity XR Basics — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Unity+XR+Basics+tutorial",
+          "duration": 20,
+          "difficulty": 1,
+          "goal": "understand the fundamentals of unity xr basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Unity XR Basics — Reference Guide",
+          "url": "https://docs.unity3d.com/Manual/XR.html",
+          "read_time": 20,
+          "difficulty": 1,
+          "goal": "reinforce concepts related to unity xr basics",
+          "energy_required": "low"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Unity XR Basics Mini Project",
+          "goal": "apply unity xr basics through a practical implementation",
+          "difficulty": 1,
+          "energy_required": "low",
+          "requirements": [
+            "implement the core concepts of unity xr basics",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

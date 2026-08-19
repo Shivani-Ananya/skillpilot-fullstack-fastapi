@@ -1,0 +1,127 @@
+{
+  "domain": "iot",
+  "level": "intermediate",
+  "learning_type": "mixed",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_int_1",
+      "title": "MQTT and IoT Communication",
+      "order": 1,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "MQTT and IoT Communication — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=MQTT+and+IoT+Communication+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of mqtt and iot communication",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "MQTT and IoT Communication — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to mqtt and iot communication",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "MQTT and IoT Communication Mini Project",
+          "goal": "apply mqtt and iot communication through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of mqtt and iot communication",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_2",
+      "title": "IoT Cloud Platforms",
+      "order": 2,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "IoT Cloud Platforms — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=IoT+Cloud+Platforms+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of iot cloud platforms",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "IoT Cloud Platforms — Reference Guide",
+          "url": "https://aws.amazon.com/iot/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to iot cloud platforms",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "IoT Cloud Platforms Mini Project",
+          "goal": "apply iot cloud platforms through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of iot cloud platforms",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_3",
+      "title": "Edge Computing",
+      "order": 3,
+      "steps": [
+        {
+          "step": 1,
+          "type": "video",
+          "title": "Edge Computing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Edge+Computing+tutorial",
+          "duration": 25,
+          "difficulty": 2,
+          "goal": "understand the fundamentals of edge computing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 2,
+          "type": "article",
+          "title": "Edge Computing — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "goal": "reinforce concepts related to edge computing",
+          "energy_required": "medium"
+        },
+        {
+          "step": 3,
+          "type": "project",
+          "title": "Edge Computing Mini Project",
+          "goal": "apply edge computing through a practical implementation",
+          "difficulty": 2,
+          "energy_required": "medium",
+          "requirements": [
+            "implement the core concepts of edge computing",
+            "test the implementation",
+            "document the result"
+          ]
+        }
+      ]
+    }
+  ]
+}

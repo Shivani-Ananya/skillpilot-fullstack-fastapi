@@ -1,0 +1,76 @@
+{
+  "domain": "iot",
+  "level": "intermediate",
+  "learning_type": "article",
+  "roadmap": [
+    {
+      "subtopic_id": "iot_int_1",
+      "title": "MQTT and IoT Communication",
+      "order": 1,
+      "articles": [
+        {
+          "id": "art_1",
+          "title": "MQTT and IoT Communication — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_4",
+          "title": "MQTT and IoT Communication — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_2",
+      "title": "IoT Cloud Platforms",
+      "order": 2,
+      "articles": [
+        {
+          "id": "art_2",
+          "title": "IoT Cloud Platforms — Reference Guide",
+          "url": "https://aws.amazon.com/iot/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_5",
+          "title": "IoT Cloud Platforms — Further Reading",
+          "url": "https://azure.microsoft.com/en-us/products/azure-iot/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    },
+    {
+      "subtopic_id": "iot_int_3",
+      "title": "Edge Computing",
+      "order": 3,
+      "articles": [
+        {
+          "id": "art_3",
+          "title": "Edge Computing — Reference Guide",
+          "url": "https://docs.arduino.cc/",
+          "read_time": 25,
+          "difficulty": 2,
+          "energy_required": "medium"
+        },
+        {
+          "id": "art_6",
+          "title": "Edge Computing — Further Reading",
+          "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/",
+          "read_time": 30,
+          "difficulty": 2,
+          "energy_required": "medium"
+        }
+      ]
+    }
+  ]
+}

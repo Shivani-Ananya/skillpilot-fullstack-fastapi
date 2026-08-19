@@ -1,0 +1,106 @@
+{
+  "domain": "cloud",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "cloud_adv_1",
+      "title": "Cloud Architecture",
+      "order": 1,
+      "resources": {
+        "article": {
+          "title": "Cloud Architecture — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Cloud Architecture — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Architecture+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Cloud Architecture Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of cloud architecture",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "cloud architecture",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_adv_2",
+      "title": "Serverless Computing",
+      "order": 2,
+      "resources": {
+        "article": {
+          "title": "Serverless Computing — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Serverless Computing — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Serverless+Computing+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Serverless Computing Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of serverless computing",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "serverless computing",
+        "problem solving",
+        "implementation"
+      ]
+    },
+    {
+      "subtopic_id": "cloud_adv_3",
+      "title": "Cloud Cost Optimization",
+      "order": 3,
+      "resources": {
+        "article": {
+          "title": "Cloud Cost Optimization — Reference Guide",
+          "url": "https://developer.mozilla.org/",
+          "read_time": 30
+        },
+        "video": {
+          "title": "Cloud Cost Optimization — Concept Walkthrough",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Cost+Optimization+tutorial",
+          "duration": 30
+        },
+        "project": {
+          "title": "Cloud Cost Optimization Mini Project",
+          "estimated_time": 240,
+          "requirements": [
+            "Apply the concepts of cloud cost optimization",
+            "Test the implementation",
+            "Document the result"
+          ]
+        }
+      },
+      "difficulty": 3,
+      "energy_required": "high",
+      "skills_covered": [
+        "cloud cost optimization",
+        "problem solving",
+        "implementation"
+      ]
+    }
+  ]
+}

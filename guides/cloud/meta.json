@@ -1,0 +1,12 @@
+{
+  "id": "cloud",
+  "name": "Cloud Computing",
+  "desc": "AWS, Azure, GCP, serverless architecture",
+  "color": "#4A6E87",
+  "levels": [
+    "Advanced",
+    "Basic",
+    "Intermediate"
+  ],
+  "icon": "\u2601\ufe0f"
+}

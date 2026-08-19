@@ -1,0 +1,82 @@
+{
+  "domain": "ar_vr",
+  "level": "advanced",
+  "learning_type": "project",
+  "roadmap": [
+    {
+      "subtopic_id": "ar_vr_adv_1",
+      "title": "Spatial Computing",
+      "order": 1,
+      "projects": [
+        {
+          "id": "proj_1",
+          "title": "Spatial Computing Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of spatial computing.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of spatial computing",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "spatial computing",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_2",
+      "title": "Advanced XR Development",
+      "order": 2,
+      "projects": [
+        {
+          "id": "proj_2",
+          "title": "Advanced XR Development Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of advanced xr development.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of advanced xr development",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "advanced xr development",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "ar_vr_adv_3",
+      "title": "XR Performance Optimization",
+      "order": 3,
+      "projects": [
+        {
+          "id": "proj_3",
+          "title": "XR Performance Optimization Mini Project",
+          "description": "Build a practical ARVR project applying the core concepts of xr performance optimization.",
+          "difficulty": 3,
+          "estimated_time": 240,
+          "energy_required": "high",
+          "requirements": [
+            "implement the core concepts of xr performance optimization",
+            "document the architecture and workflow",
+            "test the solution with sample inputs"
+          ],
+          "skills_covered": [
+            "xr performance optimization",
+            "problem solving",
+            "implementation"
+          ]
+        }
+      ]
+    }
+  ]
+}
